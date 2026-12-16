@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>박성민 · Technical Artist 포트폴리오</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="박성민 · Technical Artist 포트폴리오">
+<meta property="og:image" content="img/gsr_front_tile.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f3f4f6;--panel:#ffffff;--ink:#15171b;--mut:#5d636e;--line:#e2e5ea;--teal:#15171b;--cla:#15171b;--hu:#9aa1ad;--soft:#f7f8fa;--acc:#2f6bff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "IBM Plex Sans KR","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;padding:0 16px}
+a{color:var(--teal);text-underline-offset:3px}
+.w{max-width:1200px;margin:0 auto}
+h1,h2,h3{font-family:"Noto Sans KR","IBM Plex Sans KR","Malgun Gothic",sans-serif;margin:0;line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(36px,5.6vw,54px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(27px,3.6vw,38px);font-weight:800;letter-spacing:-.015em}
+h3{font-size:21px;font-weight:700}
+h4{margin:0;font-size:16px;font-weight:700}
+p{margin:0}ul,ol{margin:0;padding-left:1.25em;display:grid;gap:6px}
+img{max-width:100%;display:block}
+b{font-weight:600}
+.mut{color:var(--mut)}.sm{font-size:14.5px}
+.tab{display:inline-block;background:var(--cla);color:#04121a;font-weight:700;font-size:14px;padding:3px 10px}
+/* 위 */
+.top{padding:44px 0 30px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:36px;align-items:center}
+.lead{font-size:21px;margin-top:14px;max-width:32ch;font-weight:500}
+.lead b{color:var(--cla);font-weight:700}
+.intro{margin-top:14px;color:var(--mut);max-width:60ch}
+.now{margin-top:16px;display:inline-flex;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:8px 12px;font-size:15px}
+.now i{width:9px;height:9px;border-radius:50%;background:var(--teal);flex:none}
+.top figure{margin:0}
+.collage{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:1fr;gap:10px;height:460px}
+.collage figure{position:relative;overflow:hidden;background:#000;margin:0;display:block}
+.collage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.collage .c-real,.collage .c-key{grid-row:auto;grid-column:auto}
+.collage .c-real img{object-position:50% 50%}.collage .c-gsr img{object-position:53% 30%!important}.collage .c-key img{object-position:center 20%}.collage .c-gsr img{object-position:center 25%}.collage .c-ecl img{object-position:30% 40%}
+.collage figure span .cg{display:block;font-size:.72em;font-weight:500;opacity:.8;margin-bottom:2px}
+.collage span{position:absolute;left:0;bottom:0;padding:16px 10px 6px;width:100%;font-size:13px;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.collage .ph{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#9ba0aa;font-size:14px;background:linear-gradient(135deg,#1d2a33,#14161b)}
+@media (max-width:880px){.collage{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}.collage figure{aspect-ratio:4/3}.collage .c-real,.collage .c-key{grid-row:auto;grid-column:auto}}
+.top figure img{width:100%;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--mut);line-height:1.5;margin-top:6px}
+.nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.nums div{padding:16px 14px 16px 0;display:grid;gap:2px}
+.nums b{font-family:"Noto Sans KR",sans-serif;font-size:26px;font-weight:800;color:var(--teal);font-variant-numeric:tabular-nums}
+.nums span{font-size:14px;color:var(--mut)}
+nav{display:flex;gap:6px;overflow-x:auto;padding:12px 0;border-bottom:1px solid var(--line);background:var(--bg)}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+nav a:hover,nav a:focus-visible{border-color:var(--teal);color:var(--teal);outline:none}
+@media (min-width:900px){nav{position:sticky;top:0;z-index:5}}
+/* 공통 */
+section{padding:56px 0 8px;display:grid;gap:24px}
+.head{display:grid;gap:8px;max-width:78ch}
+.head .k{font-weight:700;color:var(--cla);font-size:15px}
+.head p{color:var(--mut)}
+.band{background:var(--soft);margin:40px calc(50% - 50vw) 0;padding:8px calc(50vw - 50%) 48px}
+.card{background:var(--panel);border:1px solid var(--line);padding:18px 20px;display:grid;gap:10px;align-content:start}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+figure{margin:0;display:grid;align-content:start}
+figure img{width:100%;height:auto;border:1px solid var(--line);background:var(--panel)}
+.crop img{aspect-ratio:4/3;object-fit:cover}
+.span{grid-column:1/-1}
+.g1{display:grid;gap:10px}
+.shots img{aspect-ratio:4/5;object-fit:cover;object-position:top}
+#assets h3{margin-top:10px}
+.figs{display:flex;flex-wrap:wrap;border-top:1px solid var(--line)}
+.figs div{flex:1 1 170px;padding:12px 16px 12px 0;display:grid;gap:2px}
+.figs b{font-family:"Noto Sans KR",sans-serif;font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.figs b.c{color:var(--cla)}
+.figs span{font-size:14px;color:var(--mut)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:26px;align-items:start;padding-top:22px;border-top:1px solid var(--line)}
+.case.rev{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.txt{display:grid;gap:12px}
+.tag{font-size:13.5px;color:var(--mut);font-weight:500}
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(s);background:var(--teal);color:#04121a;font-weight:700;font-size:13px;text-align:center;height:22px;line-height:22px;border-radius:2px}
+.learn{background:var(--panel);border-left:4px solid var(--cla);padding:12px 16px;display:grid;gap:6px;font-size:15px}
+/* 흐름 */
+.flow{display:grid;gap:10px}
+.lane{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:stretch}
+.lane>b{font-size:14.5px;align-self:center}
+.chain{display:flex;flex-wrap:wrap;gap:6px}
+.chain span{flex:1 1 112px;background:var(--panel);border:1px solid var(--line);padding:8px 10px;font-size:14px;line-height:1.35}
+.chain span i{display:block;font-style:normal;color:var(--mut);font-size:12.5px;margin-top:2px}
+.chain .ai{box-shadow:inset 0 -3px 0 var(--teal)}
+.chain .hu{box-shadow:inset 0 -3px 0 var(--hu)}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mut)}
+.key i{display:inline-block;width:14px;height:4px;vertical-align:middle;margin-right:6px}
+/* 장르 */
+.genre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hero-wide{margin:0}.hero-wide img{width:100%;height:auto;border:0}
+.genre .noimg{aspect-ratio:16/10;display:grid;place-content:center;text-align:center;background:linear-gradient(135deg,#2a2f3a,#161a22);color:#fff;font-weight:700;font-size:22px;padding:0}
+.genre .noimg small{display:block;font-size:13px;font-weight:500;color:#b9c0cc;margin-top:4px}
+.live{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px;align-items:start;margin-top:8px}
+.live video{width:100%;max-height:600px;background:#000;border:1px solid var(--line)}
+@media (max-width:700px){.live{grid-template-columns:minmax(0,1fr)}}
+.genre a{text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);display:grid}
+.genre a:hover{border-color:var(--teal)}
+.genre img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.genre div{padding:12px 14px;display:grid;gap:4px}
+.genre span{font-size:14px;color:var(--mut)}
+/* 표 */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--panel)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mut);font-weight:600;border-bottom:1px solid var(--line)}
+td.when{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mut)}
+tr.cur td{background:var(--soft)}
+details{border-top:1px solid var(--line);padding:4px 0}
+details>summary{cursor:pointer;font-weight:600;padding:8px 0;color:var(--teal)}
+details>summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.edge{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}
+.edge div{padding:14px 16px;display:grid;gap:4px;background:var(--panel)}
+.edge div+div{border-left:1px solid var(--line)}
+pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;font-size:13.5px;line-height:1.55;overflow-x:auto;margin:0;font-family:"IBM Plex Sans KR",Consolas,monospace}
+.pill{display:inline-block;font-size:12.5px;padding:1px 8px;border:1px solid var(--line);border-radius:999px;color:var(--mut);margin-right:4px}
+footer{margin-top:60px;padding:18px 0 48px;border-top:1px solid var(--line);font-size:14px;color:var(--mut);display:grid;gap:4px}
+@media (max-width:880px){
+.top,.case,.case.rev,.g2{grid-template-columns:minmax(0,1fr)}
+.g3,.genre{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.edge{grid-template-columns:minmax(0,1fr)}.edge div+div{border-left:0;border-top:1px solid var(--line)}
+.lane{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){.g3,.genre{grid-template-columns:minmax(0,1fr)}table{font-size:13.5px}}
+
+body,h1,h2,h3,h4,p,li,td,span{word-break:keep-all;overflow-wrap:break-word}
+.top{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:start}
+.sess .vs{background:#1f1f1f;border-radius:12px;padding:12px 14px;font:13.5px/1.2 "Segoe UI",system-ui,sans-serif;color:#ccc;display:grid;gap:2px;max-width:340px}
+.sess img+.vs{display:none}
+.vs-h{font-weight:700;color:#bbb;padding:6px 4px;display:flex;justify-content:space-between}.vs-h span{background:#3a3a3a;border-radius:999px;padding:1px 8px;font-size:12px}
+.vs-r{display:flex;align-items:center;gap:10px;padding:7px 4px 7px 18px}.vs-r i{width:9px;height:9px;border-radius:50%;background:#555}.vs-r i.on{background:#e8744f}.vs-r em{margin-left:auto;font-style:normal;color:#888;font-size:12.5px}
+/* ── 밝은 카드형 (choiyosup 레이아웃 + 예전 PDF 톤) ── */
+body{background:#f3f4f6 linear-gradient(#e9ebef 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#e9ebef 1px,transparent 1px) 0 0/24px 24px;background-color:#f3f4f6;padding:0}
+@media (min-width:1100px){body{display:grid;grid-template-columns:280px minmax(0,1fr)}}
+.sb{background:#fff;border-right:1px solid var(--line);padding:26px 22px;display:grid;gap:16px;align-content:start}
+@media (min-width:1100px){.sb{position:sticky;top:0;height:100vh;overflow-y:auto}}
+.sb .me{display:flex;gap:12px;align-items:center}
+.sb .me img{width:52px;height:52px;border-radius:12px;object-fit:cover;object-position:center 20%;border:0}
+.sb .me b{display:block;font-size:15.5px}.sb .me span{font-size:13px;color:var(--mut)}
+.sb-intro{font-size:14px;color:var(--mut);line-height:1.6}
+.sb-tags{list-style:none;padding:0;margin:0;display:grid;gap:0;font-size:13.5px}
+.sb-tags li{padding:7px 0;border-top:1px solid var(--line)}.sb-tags li:last-child{border-bottom:1px solid var(--line)}
+.sb-now{font-size:13.5px;display:flex;gap:8px;align-items:center;font-weight:600}
+.sb-now i{width:8px;height:8px;border-radius:50%;background:#22c55e}
+.sb nav{display:grid;gap:2px;position:static;padding:0;border:0;background:none;overflow:visible}
+.sb nav a{border:0;border-radius:8px;background:none;padding:6px 10px;font-size:14px;font-weight:500;color:var(--mut)}
+.sb nav a:hover,.sb nav a:focus-visible{background:#f1f3f6;color:var(--ink)}
+.sb-alt{font-size:13.5px;color:var(--ink);font-weight:600;text-decoration:none}
+.w{max-width:1180px;padding:24px 28px 40px;margin:0 auto;width:100%}
+.top,section,.nums{background:#fff;border:1px solid var(--line);border-radius:20px;padding:36px 40px;margin-top:20px}
+.top{margin-top:0;border-bottom:1px solid var(--line)}
+.nums{padding:8px 24px}
+.nums b{color:var(--ink)}
+.band{background:none;margin:0;padding:0}
+.band>section{margin-top:20px}
+section{gap:22px}
+.tab{background:var(--ink);color:#fff;border-radius:999px;padding:3px 12px;font-size:13px}
+h1.hello{font-size:clamp(30px,3.6vw,42px);line-height:1.25;margin-top:14px;font-weight:800;letter-spacing:-.02em}
+h1.hello em{font-style:normal;color:var(--acc)}h1.hello strong{font-weight:900;text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:-2px;text-decoration-color:#cfe0ff;text-decoration-skip-ink:none}
+.lead{font-size:18px}.lead b{color:var(--ink)}
+.gtabs{display:flex;flex-wrap:wrap;gap:18px 26px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.gtabs a{text-decoration:none;color:var(--ink);display:grid;gap:1px}.gtabs b{font-size:15px}.gtabs span{font-size:12.5px;color:var(--mut)}
+.gtabs a:hover b{color:var(--acc)}
+.head .k{color:var(--mut);font-size:13.5px;font-weight:600;letter-spacing:.01em}
+.card,.edge div,.chain span,pre,table,.learn{background:var(--soft)}
+.card,.genre a,figure img,.collage figure,.live video{border-radius:12px}
+figure img{border:1px solid var(--line)}
+.collage figure{border-radius:12px}
+.genre a{background:#fff}
+.steps li::before{background:var(--ink);color:#fff;border-radius:50%}
+.chain .ai{box-shadow:inset 0 -3px 0 var(--acc)}
+.key i[style*="--teal"]{background:var(--acc)!important}
+a{color:var(--acc)}
+.take{margin:6px 0 0;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:clamp(17px,1.8vw,20px);color:var(--ink);font-weight:500}
+.take b{font-weight:800}
+footer{border-top:0;margin-top:20px}
+@media (max-width:1099px){.sb{border-right:0;border-bottom:1px solid var(--line)}.sb nav{display:flex;flex-wrap:wrap}}
+@media (max-width:700px){.top,section,.nums{padding:24px 18px;border-radius:14px}.w{padding:12px}}
+
+.top{grid-template-columns:minmax(0,1fr)!important;gap:30px}
+@media (min-width:900px){.top>div:first-child{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:48px;align-items:start}
+.top>div:first-child>.tab{grid-column:1/-1;justify-self:start}
+.top>div:first-child>h1{grid-column:1;grid-row:2/6;margin-top:18px}
+.top>div:first-child>.gtabs,.top>div:first-child>.intro,.top>div:first-child>.now{grid-column:2}
+.top>div:first-child>.gtabs{margin-top:18px;border-top:0;padding-top:0}}
+@media (max-width:899px){.collage{grid-template-columns:1fr 1fr;height:auto}.collage figure{aspect-ratio:3/4}}
+.tallcap figure a{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:10px}.tallcap figure a img{width:100%;height:100%;object-fit:cover;object-position:top}
+.g6{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.g6 figcaption{font-size:12px}
+.uflow{margin:10px 0 4px}.uflow summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--mut);padding:6px 0}
+.keys{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:0}
+.keys li{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px;align-items:baseline}
+.keys li:last-child{border-bottom:1px solid var(--line)}
+.keys b{font-weight:700}.keys span{color:var(--mut);font-size:14px}
+/* 개편 */
+.hello{font-size:clamp(24px,2.15vw,31px)!important;line-height:1.28!important;letter-spacing:-.03em!important;word-break:keep-all}
+.hello em,.hello strong{letter-spacing:inherit}
+.c-ecl img{object-position:50% 30%!important}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tools .card h4{margin:0 0 8px}.tools .card h4 small{font-weight:600;color:var(--mut);margin-left:6px}
+.tools li{margin:3px 0}.tools li i{font-style:normal;font-size:12px;color:var(--mut);margin-left:4px}
+.tools li a{color:var(--acc);text-decoration:none;font-size:12px;margin-left:4px}
+@media (max-width:880px){.tools{grid-template-columns:minmax(0,1fr)}}
+.who{display:inline-block;font-size:12px;font-weight:700;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.who.d{background:#15171b;color:#fff}.who.a{background:#e6edff;color:#1f4fd1}.who.g{background:#fff1e0;color:#a35a00}
+.abc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.abc .card h4 b{display:inline-grid;place-content:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;margin-right:8px;font-size:14px}
+.abc .card p{font-size:14.5px}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:14px;color:var(--mut);align-items:center}
+.legend .who{margin-left:0;margin-right:4px}
+.pg{font-family:"Noto Sans KR",sans-serif;font-weight:800;color:var(--acc);margin-right:6px}
+.status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.status .card h4 small{font-weight:600;color:var(--mut);margin-left:6px}
+.appx{border-style:dashed}
+@media (max-width:880px){.abc,.status{grid-template-columns:minmax(0,1fr)}}
+/* 가독성 정리 (GPT 피드백 12-16) */
+:root{--ink:#202124;--mut:#73777D;--line:#E5E7EB;--acc:#3975D7;--soft:#F7F8FA}
+body{background-color:#F4F5F7;font-size:16px;line-height:1.62;color:var(--ink)}
+@media (min-width:1100px){body{grid-template-columns:248px minmax(0,1fr)}}
+.w{max-width:1220px}
+.top,section,.nums{padding:40px 44px}
+section{gap:28px}
+h2{font-size:clamp(26px,2.6vw,32px);line-height:1.25}
+h3{font-size:21px;line-height:1.3}
+.head{max-width:72ch;gap:10px}
+.head p{font-size:16.5px;color:#3c4043}
+.sm{font-size:15px;line-height:1.6}
+figcaption{font-size:13px;line-height:1.5}
+.tag{font-size:13px}
+table{font-size:14.5px}
+.card{padding:20px 22px}
+.g2{gap:20px}.g3{gap:18px}
+.steps li{font-size:15px;padding:9px 0}
+.sb nav a{font-size:14.5px;padding:7px 10px}
+.sb nav a.on{background:#eef3fc;color:var(--acc);font-weight:700}
+.sb nav{gap:1px}
+.sb nav .grp{display:block;font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.03em;padding:14px 10px 4px;border-top:1px solid var(--line);margin-top:6px}
+.sb nav .grp:first-child{border-top:0;margin-top:0;padding-top:2px}
+.sb nav a{display:flex;gap:8px;align-items:baseline}
+.sb nav a i{font-style:normal;font-size:12px;font-weight:700;color:#a0a5ad;min-width:18px;font-variant-numeric:tabular-nums}
+.sb nav a.on i{color:var(--acc)}
+.docshots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.docshots figure a{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:12px;border:1px solid var(--line);background:#fff}
+.docshots figure img{width:100%;height:100%;object-fit:cover;object-position:top center;border:0;border-radius:0}
+.docshots figure a:hover{border-color:var(--acc)}
+.docshots figcaption{font-size:14px;margin-top:8px;color:var(--ink)}
+@media (max-width:700px){.docshots{grid-template-columns:minmax(0,1fr)}}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,12,16,.88);display:none;place-items:center;padding:28px;cursor:zoom-out}
+.lb.on{display:grid}
+.lb img{max-width:96vw;max-height:88vh;width:auto;height:auto;border:0;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.5);background:#111}
+.lb p{position:fixed;left:0;right:0;bottom:14px;text-align:center;color:#e8eaed;font-size:14px;margin:0;padding:0 20px}
+.lb .x{position:fixed;top:14px;right:20px;color:#fff;font-size:30px;line-height:1;font-weight:300}
+.w figure img{cursor:zoom-in}.collage img{cursor:default}
+@media print{.lb{display:none!important}}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
+.kpi b{display:block;font:800 30px/1.1 "Noto Sans KR",sans-serif;color:var(--acc);font-variant-numeric:tabular-nums}
+.kpi span{display:block;font-size:14px;color:var(--mut);margin-top:6px}
+@media (max-width:700px){.kpi{grid-template-columns:minmax(0,1fr)}.top,section,.nums{padding:24px 18px}}
+.w figure video{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#000}.w figure video.crop{aspect-ratio:4/3;object-fit:cover}</style>
+</head>
+<body>
+<aside class="sb">
+  <div class="me"><div><b>박성민 Park Seongmin</b><span>Technical Artist · Seoul</span></div></div>
+  <p class="sb-intro">캐릭터 모델러 → 그래픽 팀장(스타트업 15인 미만 팀) → TA. AI를 제작 파이프라인의 부품으로 넣고, 엔진 · 툴 자동화를 같이 설계한다.</p>
+  <ul class="sb-tags"><li>AI 제작 파이프라인 · 팀 운영</li><li>Unity URP · Unreal 5</li><li>Shader · Tool · DCC 자동화</li><li>Claude Code · Codex · MCP</li></ul>
+  <p class="sb-now"><i aria-hidden="true"></i>엔픽셀 「이클립스 더 어웨이크닝」 TA</p>
+  <nav aria-label="섹션">
+  <span class="grp">개요</span><a href="#ai"><i>01</i>AI × TA 개요</a><span class="grp">AI 운영 · 자동화</span><a href="#c"><i>02</i>C · 회사 AI 운영</a><a href="#b"><i>03</i>B · 엔진 · 개발 자동화</a><span class="grp">AI 생성 에셋</span><a href="#a2d"><i>04</i>A · 2D 생성 파이프라인</a><a href="#a3d"><i>05</i>A · 3D 생성 파이프라인</a><span class="grp">액션 · FX</span><a href="#action"><i>06</i>액션 툴</a><a href="#fx"><i>07</i>액션 연출 · FX</a><span class="grp">TA 툴</span><a href="#tools"><i>08</i>TA 툴 모음</a><span class="grp">그래픽 · 최적화</span><a href="#shader"><i>09</i>셰이더 · 3D 툰</a><a href="#shader2"><i>10</i>셰이더 · 2.5D · UI</a><a href="#opt"><i>11</i>최적화</a><a href="#ue"><i>12</i>Unreal · 진행 중</a><span class="grp">캐릭터 · DCC</span><a href="#pipe"><i>13</i>캐릭터 · Spine2D → 3D</a><a href="#pipe2"><i>14</i>캐릭터 · DCC 툴</a><span class="grp">이력 · 자료</span><a href="#career"><i>15</i>경력 · 기술</a><a href="#art"><i>16</i>실사 · 아트</a><a href="#appx"><i>+</i>부록</a>
+</nav>
+  
+</aside>
+<div class="w">
+<header class="top">
+  <div>
+    <span class="tab">Technical Artist · 2020 ~ 2026</span>
+    <h1 class="hello">안녕하세요!<br>AI를 <em>제작 파이프라인</em>에 넣고,<br>그래픽 · 툴 자동화를 같이 설계하는<br>테크니컬 아티스트 <strong>박성민</strong>입니다.</h1>
+    
+    <ul class="keys">
+      <li><b>라이브 · 신작 병렬 메인 TA</b><span>GSR → GSI(키링키우기) · 태스크바 키링키우기 — 캐릭터 파이프라인 · 셰이더 · 최적화 · 아트 툴</span></li>
+      <li><b>AI로 팀이 직접 만드는 구조</b><span>규칙 MD → 팀원이 Claude로 툴 · UI 제작 · 주간 리포트 자동화</span></li>
+      <li><b>작업자를 위한 툴</b><span>UI 레이어 시스템 · 액션 툴 · 캐릭터 세팅 툴</span></li>
+      <li><b>사람이 정하고 AI가 반복</b><span>기준 · 판정 · 커밋은 사람, 초안 · 일괄 · 집계는 AI — 회사와 개인 모두 같은 경계</span></li>
+      <li><b>걸어온 길</b><span>캐릭터 모델러 → 그래픽 팀장(스타트업 15인 미만 팀) → TA</span></li>
+    </ul>
+    <div class="now"><i aria-hidden="true"></i><span><b>지금</b> — 엔픽셀 「이클립스 더 어웨이크닝」 TA · UE 5.6.1</span></div>
+  </div>
+  <div class="collage" aria-label="해 온 작업 네 갈래">
+    <figure class="c-real"><img src="img/old_665.jpg" alt="직접 만든 실사 인물 모델링 — 얼굴 · 상반신 여러 각도" width="436" height="286"><span>3D 실사 모델러 출신</span></figure>
+    <figure class="c-gsr"><img src="img/gsr_front_tile.jpg" alt="서브컬처 3D 툰 여성 캐릭터 정면" width="540" height="956"><span><small class="cg">그랑사가 IP 3D 턴제 게임</small>GSR · 서브컬처 3D</span></figure>
+    <figure class="c-key"><img src="img/gsi_keyring_combo.jpg" alt="키링키우기 전투 화면" width="540" height="965"><span><small class="cg">방치형 2.5D 게임</small>키링키우기</span></figure>
+    <figure class="c-ecl"><img src="img/eclipse_key.jpg" alt="이클립스 더 어웨이크닝" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'이클립스 더 어웨이크닝 · UE 5.6.1'}))"><span>이클립스 더 어웨이크닝 · 지금 <small style="display:block;opacity:.7;font-weight:400;font-size:11px">© Smilegate · NPIXEL</small></span></figure>
+  </div>
+</header>
+<div class="nums">
+  <div><b>4개 파트 · 11명</b><span>GSI 아트팀 AI 작업 환경 운영</span></div>
+  <div><b>179편</b><span>아트팀 규칙 문서 볼트 (GSI 156 · TBK 23)</span></div>
+  <div><b>63,594줄</b><span>액션 툴 재설계 · 오너 운영</span></div>
+  <div><b>MCP 2종</b><span>Unity MCP 운영 · 언리얼 MCP 제작</span></div>
+  <div><b>6년+</b><span>2020.10 ~ 지금 · 강의 3년 병행</span></div>
+</div>
+
+<!-- 01 AI 개요 -->
+<section id="ai">
+  <div class="head"><span class="k"><span class="pg">01</span>AI × TA 개요</span>
+  <h2>AI는 완성품이 아니라 파이프라인의 한 칸이다</h2>
+  <p>반복 작업과 초벌은 AI가, 기준 · 판정 · 확인은 사람이 한다. 이 경계를 회사 아트팀에 깔아 운영했고(C), 엔진 · 툴을 AI가 직접 만지게 연결했고(B), 2D · 3D 에셋 제작 단계에 생성 AI를 넣었다(A). 파란 줄은 AI가 맡는 칸, 회색 줄은 사람이 정하는 칸이다.</p></div>
+  <div class="abc">
+    <div class="card"><h4><b>C</b>AI Production System</h4><p>팀이 AI로 일하는 구조 — 규칙 문서 볼트, 안전 규칙, 팀원 툴 파이프라인, 주간 · 월간 자동 리포트. <a href="#c">02</a></p></div>
+    <div class="card"><h4><b>B</b>AI-assisted Engineering</h4><p>에이전트를 엔진 · DCC에 연결 — Unity MCP · CLI, 직접 만든 언리얼 MCP, 툴 · 셰이더 코드를 설계 · 지시하고 검증. <a href="#b">03</a></p></div>
+    <div class="card"><h4><b>A</b>AI-assisted Production</h4><p>에셋 제작 단계에 생성 AI — ComfyUI 2D 캐릭터 · 몬스터, 이미지 → 3D → 리깅 · 애니 → 엔진 일괄. <a href="#a2d">04</a> · <a href="#a3d">05</a></p></div>
+  </div>
+  <div class="flow card">
+    <div class="key"><span><i style="background:var(--teal)"></i>AI가 맡는 칸</span><span><i style="background:var(--hu)"></i>사람이 정하는 칸</span></div>
+    <div class="lane"><b>회사 · 팀 운영</b><div class="chain">
+      <span class="hu">규칙 문서<i>AI 초안 · TA 검토, 179편</i></span>
+      <span class="ai">엔진 반복 작업<i>Claude Code · Codex · Unity MCP</i></span>
+      <span class="ai">주간 · 월간 집계<i>PowerShell 6종 + 스케줄러</i></span>
+      <span class="hu">체감 · 품질 판정<i>작업자가 직접</i></span>
+      <span class="hu">커밋<i>사람만</i></span></div></div>
+    <div class="lane"><b>회사 · 2D 에셋</b><div class="chain">
+      <span class="hu">베이스 바디 · 레퍼런스<i>첨부 2장</i></span>
+      <span class="ai">형태 맞추기 · 큐브화<i>Flux.2 Klein · GPT Image</i></span>
+      <span class="ai">업스케일 · 보정<i>서브그래프</i></span>
+      <span class="ai">채색 · 아웃라인 분리<i>게임 아트 순서</i></span>
+      <span class="hu">작업자 마감<i>장당 약 10초 초벌</i></span></div></div>
+    <div class="lane"><b>개인 · 3D 에셋</b><div class="chain">
+      <span class="hu">컨셉 · 입력 규격<i>3/4 · 회색 · 글씨 X</i></span>
+      <span class="ai">이미지 → 3D<i>TRELLIS.2</i></span>
+      <span class="ai">리메시 · UV · 리베이크<i>Blender 헤드리스</i></span>
+      <span class="ai">점검 7항목<i>크기 · 축 · UV · 이름</i></span>
+      <span class="ai">Unity 반입<i>CLI · 반입 툴</i></span>
+      <span class="hu">룩 판정<i>텍스처 입혀서</i></span></div></div>
+    <div class="lane"><b>개인 · 리깅 · 애니</b><div class="chain">
+      <span class="hu">키 포즈 시트<i>기획 · 로스터</i></span>
+      <span class="ai">자동 리깅<i>MIA · 부품 분리</i></span>
+      <span class="ai">텍스트 → 모션<i>Kimodo + 키 제약</i></span>
+      <span class="ai">리타깃 · 시트 맞춤<i>Blender</i></span>
+      <span class="hu">타격감 판정<i>GIF로 사람이</i></span></div></div>
+    <div class="lane"><b>엔진 조작</b><div class="chain">
+      <span class="ai">Unity MCP · CLI<i>열기 · 고치기 · 캡처</i></span>
+      <span class="ai">언리얼 MCP<i>직접 제작 · 읽기 기본</i></span>
+      <span class="hu">쓰기 허용 범위<i>정한 폴더만 · 감사 로그</i></span></div></div>
+  </div>
+  <div class="card">
+    <h4>이 포트폴리오의 꼬리표</h4>
+    <div class="legend"><span><span class="who d">직접</span>성민님이 설계 · 작성 · 측정</span><span><span class="who a">설계·지시 → AI 작성 → 직접 검증</span>구조와 판단은 직접, 코드 · 문서는 AI</span><span><span class="who g">AI 생성 → 직접 판정</span>생성 결과를 고르고 통과 · 실패 판정</span></div>
+    <p class="sm mut">회사 일과 개인 일은 사례마다 따로 적었다. Unity와 Unreal 경험도 나눠 적었고, 끝나지 않은 일은 "진행 중"으로 표시했다.</p>
+  </div>
+  <div class="edge">
+    <div><b>사람이 정한다</b><span class="sm mut">룩, 규격 값, 무엇을 버리고 남길지, 측정 결과의 판정</span></div>
+    <div><b>AI가 맡는다</b><span class="sm mut">코드 · 문서 초안, 일괄 작업, 원본 전수 조사, 대조와 집계</span></div>
+    <div><b>사람이 확인한다</b><span class="sm mut">컴파일 · 실행 · 기기 측정, 커밋과 푸시. 돌려 보지 않은 것은 "확인"이라 쓰지 않는다</span></div>
+  </div>
+  <p class="take">AI는 부품, 판정과 룩은 사람 — <b>무엇을 정했고, 어떻게 검증했고, 무엇이 실패해서 바꿨는지</b>를 남긴다.</p>
+</section>
+
+
+<!-- 02 C -->
+<div class="band" id="c">
+<section>
+  <div class="head"><span class="k"><span class="pg">02</span>C · AI Production System — 회사</span>
+  <h2>GSI 아트팀 4개 파트 · 11명에 깔고, 매주 돌게 만들었다</h2>
+  <p>TA로 UI · FX · 캐릭터 · TA 파트에 AI 작업 환경을 깔고, 규칙은 문서 한 곳에, 숫자는 스크립트가 모으게 했다. AI가 아트 판단을 대신하지 않게 안전 규칙부터 정했다.</p></div>
+  <div class="kpi"><div><b>4개 파트 · 11명</b><span>GSI 아트팀 AI 작업 환경</span></div><div><b>179편</b><span>규칙 문서 볼트 (GSI 156 · TBK 23)</span></div><div><b>금 → 월</b><span>주간 · 월간 리포트 자동 생성</span></div></div>
+  <article class="case">
+    <div class="txt">
+      <span class="tag">회사 · GSI · 엔픽셀 → 이엑스투게임즈 · 2026.01 ~ 2026.11 <span class="who d">직접</span></span>
+      <h3>아트팀 4개 파트 · 11명에 AI 작업 환경을 깔고 운영</h3>
+      <p>UI · FX · 캐릭터 · TA 파트에 Claude Code · Codex · Unity MCP를 연결하고 작업자 PC를 같이 세팅했다. 파트별 첫 시작 가이드와 작업 가이드를 쓰고, AI가 아트 판단을 대신하지 않게 안전 규칙부터 정했다. GSI 아트팀 11명 전원이 같은 파이프라인 위에서 일하게 됐다.</p>
+      <ol class="steps">
+        <li><span><b>먼저 혼자</b> — ChatGPT로 HLSL · 에디터 툴 · MaxScript를 같이 만들고, 결과는 직접 검증.</span></li>
+        <li><span><b>규칙 문서 볼트</b> — 분야별 Rules / Tool, AI 공용 폴더, 개인 폴더. 두 프로젝트로 나눔. 문서와 코드가 다르면 코드가 최신.</span></li>
+        <li><span><b>안전 규칙</b> — 쓰기 명령은 첫 줄에서 작업 프로젝트를 확인하고 아니면 멈춤, 고치기 전 백업, 커밋 · 브랜치 · 푸시는 사람만.</span></li>
+        <li><span><b>보고 자동화</b> — PowerShell 스크립트 6종 + 작업 스케줄러, 체감 설문, 분야별 주간 · 월간 종합(MD · HTML · PDF). AI가 추정한 속도는 쓰지 않는다.</span></li>
+      </ol>
+      <div class="figs">
+        <div><b class="c">1,233 · 822</b><span>2주 요청 · Unity 명령</span></div>
+        <div><b>179편</b><span>규칙 문서 (GSI 156 · TBK 23)</span></div>
+        <div><b>53 · 100%</b><span>한 주 작업 · 검증 통과율</span></div>
+      </div>
+    </div>
+    <div class="g2" style="gap:10px">
+      <figure class="span"><img src="img/ai_weekly_report.jpg" alt="AI 주간 종합 보고서: 평가한 작업 43/53, 빨라졌다 35, 품질 평균 4.0" loading="lazy"><figcaption>자동으로 만들어지는 주간 종합 — 작업자가 매긴 체감과 품질만 모은다.</figcaption></figure>
+      <figure class="span"><img src="img/ai_weekly_parts.jpg" alt="파트별 진행: 작업 53, 반영 19, 검증 실패 0, 막힌 일 70, 다시 쓸 자산 34" loading="lazy"><figcaption>"무엇이 빨라졌나"와 "어디서 막히나"를 같이 센다.</figcaption></figure>
+    </div>
+  </article>
+  <div class="g3">
+    <div class="card"><h4>규칙 문서 볼트 <span class="who d">직접</span></h4><p class="sm">GSI · TBK 아트팀 규칙 179편(Obsidian + SVN). 문서와 툴 코드가 다르면 코드가 최신, 툴을 고치면 같은 작업에서 문서도 고친다. AI가 쓴 문서는 "검토 필요"로 남기고 TA가 검토 뒤 커밋.</p></div>
+    <div class="card"><h4>자동 리포트 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></h4><p class="sm">작업자 PC 금 18:00 → TA PC 월 10:30. 주간 · 월간 종합이 MD · HTML · PDF로 나온다. 지표는 생산성 · 파이프라인 두 축만, 개인 평가에는 쓰지 않는다.</p></div>
+    <div class="card"><h4>두 프로젝트 병렬 <span class="who d">직접</span></h4><p class="sm">GSI · TBK · GSR 규격을 설정 파일 · 툴 코드에서 읽어 한 틀로. 같은 값은 GSI를 보고 TBK 문서엔 다른 값만. 볼트 구조 · 스크립트 목록 · 리포트 화면은 <a href="#appx">부록</a>.</p></div>
+  </div>
+  <h3>개인 실험판 — ProjectPSM, AI 세션을 팀처럼 <span class="who d">직접</span></h3>
+  <p class="sm mut">회사에서 굴린 구조를 개인 Unity 6 URP 프로젝트에서 더 밀어 봤다. 역할별 AI 세션을 팀으로 나누고 사람은 결정 · 룩 · 수치 판정 · 커밋 지시만 한다. 팀 표 · 마일스톤 흐름 · 문서 화면은 <a href="#appx">부록</a>.</p>
+  <div class="figs">
+    <div><b class="c">5개 세션</b><span>디렉터 + 기획 · 개발 · TA · 아트</span></div>
+    <div><b>599</b><span>Unity 저장소 커밋 (11-20 이후 493)</span></div>
+    <div><b>378편 · 557</b><span>기획 · 규칙 문서 볼트, 커밋</span></div>
+    <div><b>160+</b><span>번호 붙은 규칙 (R-TEAM · R-DIR 등)</span></div>
+    <div><b>58건</b><span>닫은 결정, 한 표에서</span></div>
+  </div>
+
+  
+  <div class="g2" style="align-items:start">
+    <figure class="sess">
+      <img src="img/psm_team_sessions.png" alt="VS Code 세션 목록: PSM_TEAM 아래 Director, GameDesignTeam, TaTeam, DevelopeTeam, ArtTeam, TA_PipeLine_Doc" onerror="this.remove()">
+      <div class="vs" aria-hidden="true">
+        <div class="vs-h">⌄ PSM_TEAM <span>6</span></div>
+        <div class="vs-r"><i class="on"></i>Director<em>1d</em></div>
+        <div class="vs-r"><i class="on"></i>GameDesignTeam<em>1d</em></div>
+        <div class="vs-r"><i class="on"></i>TaTeam<em>1d</em></div>
+        <div class="vs-r"><i></i>DevelopeTeam<em>2d</em></div>
+        <div class="vs-r"><i></i>ArtTeam<em>2d</em></div>
+        <div class="vs-r"><i></i>TA_PipeLine_Doc<em>9d</em></div>
+      </div>
+      <figcaption>실제 작업 화면 — VS Code에 팀별 AI 세션 6개를 띄워 두고, 디렉터 세션이 번호 붙은 지시서로 각 팀에 일을 나눈다.</figcaption>
+    </figure>
+    <div class="card">
+      <h4>세션 = 팀</h4>
+      <ul class="sm">
+        <li><b>Director</b> — 지시서 번호 매겨 팀에 배분 · 조율 · 결정 대기 모으기</li>
+        <li><b>GameDesignTeam</b> — 기획 MD · 결정 모음 · 로스터 · 컨셉 그림</li>
+        <li><b>TaTeam</b> — 셰이더 · URP · 라이팅 · 반입 툴 · 머지 전후 점검</li>
+        <li><b>DevelopeTeam</b> — 게임 코드 · 씬 조립 · UI 동작</li>
+        <li><b>ArtTeam</b> — AI 에셋: 컨셉 → 3D → 리깅 → 애니 → 리소스 커밋</li>
+        <li><b>TA_PipeLine_Doc</b> — 회사 밖에서도 쓰는 TA 위키 정리</li>
+      </ul>
+      <p class="sm mut">세션마다 Unity 작업 폴더(worktree)와 브랜치가 따로라 서로 덮어쓰지 않는다. 사람은 결정 · 룩 판정 · 커밋 지시만.</p>
+    </div>
+  </div>
+  <p class="take">규칙은 문서에, 숫자는 스크립트에 — <b>사람은 판단만</b> 한다.</p>
+</section>
+</div>
+
+
+<!-- 03 B -->
+<section id="b">
+  <div class="head"><span class="k"><span class="pg">03</span>B · AI-assisted Engineering</span>
+  <h2>에이전트를 엔진 · DCC에 직접 연결하고, 팀원이 AI로 툴을 만들게 했다</h2>
+  <p>툴 · 셰이더 · 문서 코드는 대부분 AI가 쓴다. 대신 구조 · 규격 · 허용 범위는 내가 정하고, 컴파일 · 실행 · 기기 측정으로 직접 확인한다. 돌려 보지 않은 것은 "확인"이라 쓰지 않는다.</p></div>
+  <div class="kpi"><div><b>580 / 599</b><span>개인 프로젝트 커밋 중 AI 공동 작성</span></div><div><b>MCP 2종</b><span>Unity MCP 운영 · 언리얼 MCP 제작</span></div><div><b>필수 6가지</b><span>팀원이 AI로 만든 툴을 올리는 규칙</span></div></div>
+  <article class="case rev">
+    <div class="g2" style="gap:10px">
+      <figure class="span"><img src="img/design_font_editor.jpg" alt="포토샵 레이어 스타일처럼 UI 효과를 고르는 창" loading="lazy"><figcaption>UI 레이어 스타일 시스템 — 포토샵 레이어 스타일처럼 체크하고 고르는 창 하나로 UI 셰이더 여섯 종 · CommonFX를 편집.</figcaption></figure>
+    </div>
+    <div class="txt">
+      <span class="tag">회사 · 라이브팀 키링키우기 · 태스크바 키링키우기 병렬 · 2026 <span class="who d">직접</span></span>
+      <h3>규칙을 MD로 만들고, 팀원이 Claude로 직접 툴 · UI를 만든다</h3>
+      <p>TA 혼자 툴을 다 만드는 대신, 팀원이 AI로 만들어도 깨지지 않게 <b>규칙과 올리는 길</b>을 만들었다. 툴 코드와 문서가 다르면 코드가 최신, 툴을 고치면 같은 작업에서 문서도 고친다.</p>
+      <ol class="steps">
+        <li><span><b>UI 레이어 시스템 (꼭)</b> — UI 셰이더를 포토샵 레이어 스타일처럼 다루는 작업자용 창. 4,784줄 단일 창을 Core · Common · Modules · Catalog · Preset/Preview 21개 파일로 나눠, 새 셰이더는 모듈 하나 + 등록 두 줄. 머티리얼 인스펙터와 같은 값을 편집해 따로 동기화가 없다. 가이드를 코드와 한 줄씩 대조한 검증 리포트까지.</span></li>
+        <li><span><b>팀원 툴 파이프라인</b> — 작업자가 Claude로 만든 에디터 툴은 테스트 폴더에서 시험 → 쓸 만하면 폴더째 팀 툴 폴더로. 올리기 전 필수 6가지(위치 · 독립 컴파일 · 전역 이름 금지 · 메뉴 · 동작 확인 · TA 알림)만 지키면 되고, 폴더째 태스크바 프로젝트에도 복사된다.</span></li>
+        <li><span><b>UI AI 작업 가이드</b> — "상단에 붙여", "노치 피해서" 같은 말을 앵커 · SafeArea 규칙으로 고정해, 누가 시켜도 같은 프리팹이 나오게. 새 팝업 · 기획서 반영 · 리스킨 · 배경 교체를 Claude · Codex + Unity MCP로 시험.</span></li>
+        <li><span><b>UI R&amp;D — PSD → 프리팹</b> — PSD를 ag-psd · psd-tools로 덤프해 레이어 트리 · 텍스트 · 효과를 읽고, AI가 추정 없이 읽을 수 있는 PSD 규격을 정함(기본 이름 레이어 60/60 → 규격 이름). 팝업별 PSD 대응표, 태스크바 UI 리뉴얼 작업 30여 편.</span></li>
+        <li><span><b>끝나면 1 ~ 5 피드백</b> — AI 작업이 끝날 때마다 처음 · 지금 결과 점수와 채택 여부를 받아 규칙을 다듬고, 주간 리포트로 모은다.</span></li>
+      </ol>
+    </div>
+  </article>
+  <div class="g3">
+    <div class="card"><h4>Unity MCP · CLI</h4><ul class="sm">
+      <li>회사: 아트팀 작업자 PC에 Unity MCP를 연결, 한 주 Claude 요청 484 · MCP 호출 511.</li>
+      <li>개인: Unity CLI로 실행 중인 에디터를 열고 · 고치고 · 캡처까지. 머지 전후 셰이더 · 컴파일 · 콘솔 오류 점검 스크립트.</li>
+      <li>쓰기 전 작업 프로젝트 확인, 커밋은 사람.</li></ul></div>
+    <div class="card"><h4>언리얼 MCP 직접 제작 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></h4><ul class="sm">
+      <li>0.4.4 · 고정 툴 30개, 기본 읽기 전용.</li>
+      <li>외부 패키지 0 · 엔진 동봉 Python · Remote Execution 재사용.</li>
+      <li>고정 툴만 — 임의 코드 실행 X.</li>
+      <li>쓰기는 따로 켜야 하고 정한 폴더 안에서만, 모든 호출 감사 로그.</li>
+      <li>메시 · 머티리얼 · 라이트 · PPV · BP · 나이아가라 관리 점검 7종.</li></ul></div>
+    <div class="card"><h4>엔진 간 이관 · 위키</h4><ul class="sm">
+      <li>UE ↔ Unity 변환 툴(축 · 크기 · 애니 커브, 원본 보존), UE 텍스처 구성 → Unity 변환 셰이더.</li>
+      <li>UE 5.6.1 실측 — Max ↔ UE cm 1 : 1, 축, 노말 DirectX.</li>
+      <li>TA 위키 268편(참고 문헌 · 회사 사본 제외) — 엔진 공통 플로우 + Unity / Unreal 방법, 링크 · 머리말 점검 스크립트로 깨진 링크 0.</li></ul></div>
+  </div>
+  <h3>개인 프로젝트에서 AI가 쓴 코드의 양 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></h3>
+  <div class="figs">
+    <div><b class="c">580 / 599</b><span>ProjectPSM 커밋 중 AI 공동 작성 (11-02 ~ 12-06)</span></div>
+    <div><b>172파일 · 약 59,000줄</b><span>에디터 툴 C# (배경 · UI · 캐릭터 · 플레이 · 렌더)</span></div>
+    <div><b>72개</b><span>프로젝트 셰이더 (배경 · 렌더 피처 · 캐릭터 툰 · UI)</span></div>
+    <div><b>12</b><span>AI 없이 직접 올린 커밋</span></div>
+  </div>
+  <p class="sm mut">숫자를 숨기지 않는다. 이 코드에서 내가 한 일은 무엇을 만들지 · 어떤 규격으로 · 어디까지 허용할지 정하고, 결과를 엔진에서 돌려 판정한 것이다. 엔진 공통 TA 위키(268편)는 <a href="#appx">부록</a>.</p>
+  <p class="take">두 엔진 모두 <b>AI가 에디터를 직접</b> — 범위는 규칙으로 묶는다.</p>
+</section>
+
+
+<!-- 04 A 2D -->
+<div class="band" id="a2d">
+<section>
+  <div class="head"><span class="k"><span class="pg">04</span>A · AI-assisted Production ① 2D — 회사</span>
+  <h2>ComfyUI를 작업자 버튼 세 번짜리 툴로</h2>
+  <p>완성품을 뽑는 게 아니라 2D 캐릭터 · 몬스터 제작의 반복 단계를 맡겼다. 모델 비교 · 비용 계산 · 서버 운영까지 정한 뒤 작업자에게는 입력 두 칸만 남겼다.</p></div>
+  <div class="kpi"><div><b>약 10초</b><span>장당 베이스 바디 맞추기</span></div><div><b>버튼 3번</b><span>작업자 입력 · 첨부 · 첨부 · 실행</span></div><div><b>6개 모델</b><span>같은 과제로 비교 후 단계별 결정</span></div></div>
+  <article class="case rev">
+    <div class="g2" style="gap:10px">
+      <figure class="span"><img src="img/comfy_cube_flow.jpg" alt="몬스터 큐브화 노드 흐름: 서브그래프로 단순화, 버튼 한 번에 Low·Medium·High 세 품질 생성과 장당 비용" loading="lazy"><figcaption>몬스터 큐브화 — 복잡한 노드를 서브그래프로 감추고, 버튼 한 번에 세 품질을 동시에 뽑아 비용(장당 약 28 ~ 436원)과 형태 유지를 나란히 비교.</figcaption></figure>
+      <figure><img src="img/comfy_basebody_flow.jpg" alt="베이스 바디 → 형태 추출 → 채색" loading="lazy"><figcaption>베이스 바디 → 형태 → 채색.</figcaption></figure>
+      <figure><img src="img/comfy_ref_subgraph.jpg" alt="베이스 바디에 레퍼런스 맞추기 서브그래프" loading="lazy" class="crop"><figcaption>작업자에게는 입력 두 칸만.</figcaption></figure>
+    </div>
+    <div class="txt">
+      <span class="tag">회사 · 모바일 2.5D (GSI) · 2026.01 ~ 03 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span> <span class="who g">AI 생성 → 직접 판정</span></span>
+      <h3>ComfyUI 2D 캐릭터 · 몬스터 에셋 — 버튼 세 번짜리 서버 툴</h3>
+      <p>AI로 완성품을 뽑는 게 아니라 2D 캐릭터 · 몬스터 제작의 반복 단계를 맡기는 R&amp;D였다. 형태(확률적)와 채색(논리적)을 나누고, 아웃라인은 AI 채색 안에서 그리지 않고 따로 뽑았다.</p>
+      <ul class="sm">
+        <li>여섯 모델(SDXL · Flux.2 Klein · NanoBanana · GPT Image · Midjourney 등)을 같은 과제로 비교해 단계마다 쓸 모델을 정함 — 디자인 MJ, 정리 NanoBanana · GPT, 마감 Flux, 바리에이션 SDXL.</li>
+        <li>요금 · 크레딧까지 계산해 로컬 서버 + 유료 API로 운영. Comfy Cloud는 비교 후 보류.</li>
+        <li>베이스 바디에 레퍼런스 맞추기 워크플로우를 서버에 올림 — 작업자는 첨부 2번 + 실행 1번.</li>
+        <li>뎁스로 몸 · 얼굴 · 팔 방향을 읽는 보정 단계, 베이스 바디가 없는 NPC 흐름까지 고도화.</li>
+      </ul>
+      <div class="figs">
+        <div><b class="c">약 10초</b><span>장당, 베이스 바디 맞추기</span></div>
+        <div><b>버튼 3번</b><span>첨부 · 첨부 · 실행</span></div>
+        <div><b>6개 모델</b><span>비교 후 단계별 결정</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ComfyUI 단계 -->
+  <div class="txt" style="gap:14px">
+    <h4>ComfyUI R&amp;D 진행 — 2026.01 ~ 03, 다섯 단계</h4>
+    <ol class="steps">
+      <li><span><b>1차 SDXL (2026.01)</b> — 베이스 바디 윤곽선 + 고정 부위로 형태 생성 → 윤곽선 다시 검출 → 레퍼런스 · 한글 프롬프트로 채색.</span></li>
+      <li><span><b>모델 비교 · 운영 결정 (2026.02)</b> — SDXL · Flux · QWEN · NanoBanana · GPT Image 1.5 · Midjourney를 같은 과제로 비교, 로컬 서버 + 유료 API 크레딧으로 결정.</span></li>
+      <li><span><b>API 혼합 파이프라인 (2026.02)</b> — PC: Midjourney → NanoBanana로 베이스 바디에 의상 맞추기. 몬스터: GPT Image 1.5 세 품질 큐브화, 한 번에 약 340 ~ 584원.</span></li>
+      <li><span><b>Base Body Into Ref 툴 (2026.02)</b> — Flux.2 Klein 4B 워크플로우를 서버에 올려 작업자는 첨부 · 첨부 · 실행 세 번. 업스케일 · 형태 보정은 서브그래프 안으로.</span></li>
+      <li><span><b>고도화 01 (2026.03)</b> — 뎁스 3D화로 방향 인식, 재보정 단계, 채색과 아웃라인 분리, 베이스 바디 없는 NPC 흐름.</span></li>
+    </ol>
+    <div class="g4">
+      <figure><img src="img/comfy_rnd_02_01.jpg" alt="베이스바디, 형태 추출, 색상 채색 세 단계 캐릭터" loading="lazy"><figcaption>① 베이스 바디 → 형태 추출 → 채색.</figcaption></figure>
+      <figure><video src="img/comfy_rnd_02_03.mp4" poster="img/comfy_rnd_02_03_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="SDXL 이미지 투 이미지 노드 화면이 레퍼런스를 따라 형태를 만드는 움직이는 그림"></video><figcaption>① SDXL — 레퍼런스를 따라 형태 생성.</figcaption></figure>
+      <figure><img src="img/comfy_rnd_02_06.jpg" alt="채색 자동화 노드 화면" loading="lazy"><figcaption>① 윤곽선 다시 검출 → 채색.</figcaption></figure>
+      <figure><img src="img/comfy_rnd_06_02.jpg" alt="같은 베이스 바디에 여러 의상을 입힌 2D 캐릭터 결과 시트" loading="lazy"><figcaption>③ PC 캐릭터 — 베이스 바디에 의상 맞추기 결과.</figcaption></figure>
+      <figure><img src="img/comfy_rnd_09_01.jpg" alt="베이스바디에 레퍼런스 이미지를 맞추는 파이프라인 노드 화면" loading="lazy"><figcaption>④ 베이스 바디에 레퍼런스 맞추기 — 첨부 2번 + 실행.</figcaption></figure>
+      <figure><img src="img/comfy_rnd_09_03.jpg" alt="색상 스타일 변환과 아웃라인 검출 노드 화면" loading="lazy"><figcaption>⑤ 채색 스타일 변환 · 아웃라인 검출 분리.</figcaption></figure>
+      <figure><img src="img/comfy_rnd_09_04.jpg" alt="NPC 디자인 이미지를 3D화한 뒤 채색과 아웃라인을 뽑는 화면" loading="lazy"><figcaption>⑤ NPC — 베이스 바디 없이 3D화 → 채색 · 아웃라인.</figcaption></figure>
+      <figure><img src="img/comfy_rnd_09_07.jpg" alt="따로 뽑은 검은 아웃라인 캐릭터" loading="lazy"><figcaption>⑤ 따로 뽑은 아웃라인.</figcaption></figure>
+    </div>
+  </div>
+</section>
+</div>
+
+
+<!-- 05 A 3D -->
+<section id="a3d">
+  <div class="head"><span class="k"><span class="pg">05</span>A · AI-assisted Production ② 3D — 개인</span>
+  <h2>그림 → 3D → 리메시 · 리베이크 → 리깅 · 애니 → 엔진을 한 명령으로, 실패도 같이</h2>
+  <p>개인 PC GPU 한 장(RTX 3060)으로 돌렸다. 주인공은 AI 3D가 원화를 따라오지 못해 실패로 판정하고 직접 모델링으로 바꿨고, 몬스터 · 소품부터 끝까지 통과시켰다.</p></div>
+  <div class="kpi"><div><b>14 / 14</b><span>몬스터 로우 · 리깅 · 애니 10클립 일괄</span></div><div><b>74 / 74</b><span>배경 소품 이미지 → 3D</span></div><div><b>약 4분 30초</b><span>이미지 한 장 → 로우 FBX + PBR</span></div></div>
+  <div class="figs">
+    <div><b class="c">74 / 74</b><span>배경 소품 일괄 (○41 · △30 · ×3)</span></div>
+    <div><b>14 / 14</b><span>몬스터 로우 · 리깅 · 10클립</span></div>
+    <div><b>약 4분 30초</b><span>이미지 한 장 → 로우 FBX + PBR</span></div>
+    <div><b>410개</b><span>Unity 배경 프리팹</span></div>
+    <div><b>8 / 8</b><span>실물 크기 재출력 검사 통과</span></div>
+  </div>
+  <article class="case">
+    <div class="txt">
+      <span class="tag">개인 · ProjectPSM · Unity 6 URP · 2026.11 ~ 진행 중 <span class="who g">AI 생성 → 직접 판정</span></span>
+      <h3>AI 3D 몬스터 파이프라인 — 컨셉에서 인게임까지, 그다음 14마리 일괄</h3>
+      <p>먼저 주인공을 2D 원화 → AI 3D로 만들어 봤다. 얼굴 · 그림체 · 색이 원화를 따라오지 못해 실패로 판정하고 주인공은 직접 모델링하기로 했다. 대신 가설을 바꿨다. 생성 AI는 실사로 배웠으니 실사로 받고, 통일은 텍스처 재가공과 셰이더가 맡는다. 그리고 몬스터 · 소품부터 끝까지 통과시켰다.</p>
+      <ol class="steps">
+        <li><span><b>입력 이미지</b> — 원화를 3D 입력 규격(A 포즈 · 3/4 · 회색 배경)으로 다시 그림. 팔다리가 벌어진 쪽을 골라 리깅에 유리하게.</span></li>
+        <li><span><b>3D 생성</b> — TRELLIS.2, 335초 · VRAM 11.7GB (개인 PC GPU 한 장).</span></li>
+        <li><span><b>후공정 자동화</b> — 15,000 트라이 · UV · 1024 PBR · 규격 검사까지 38초.</span></li>
+        <li><span><b>자동 리깅</b> — MIA 8.7초. 정규화된 크기를 목표 키 · 바닥 0으로 되돌리는 스크립트.</span></li>
+        <li><span><b>애니 10종</b> — Kimodo 텍스트 → 모션을 리타깃(대기 · 걷기 · 달리기 · 공격 · 스킬 · 피격 · 사망 · 시전 3종). 한 클립 약 40초.</span></li>
+        <li><span><b>인게임</b> — 프리팹 · 컨트롤러 · 데이터 세팅 뒤 대기 · 피격 · 반격 · 사망 · 보상까지 플레이로 확인.</span></li>
+      </ol>
+      <div class="learn">
+        <b>문장만으로 부족할 때</b>
+        <span>둔기 내려치기는 문장만으로는 약했다. 기존 모션의 키 포즈(들기 · 타격 시점)를 제약으로 주자 쓸 만해졌고, 이어서 키 포즈 시트를 받으면 그대로 나오도록 키 직접 보간과 시트 실루엣 자동 맞춤을 만들었다.</span>
+      </div>
+      <div class="figs">
+        <div><b class="c">335 · 38 · 8.7초</b><span>3D 생성 · 후공정 · 자동 리깅</span></div>
+        <div><b>14 / 14</b><span>로우 · 리깅 · 10클립 일괄</span></div>
+        <div><b>0.611 → 0.752</b><span>시트 실루엣 겹침, 자동 맞춤 뒤</span></div>
+      </div>
+    </div>
+    <div class="g2" style="gap:10px">
+      <figure><img src="img/rnd_golem_concept.jpg" alt="쓰레기 골렘 원화 컨셉" loading="lazy" class="crop"><figcaption>원화 컨셉 — 기준 그림.</figcaption></figure>
+      <figure><img src="img/rnd_golem_low.jpg" alt="골렘 로우폴리 결과" loading="lazy" class="crop"><figcaption>생성 → 자동 후공정 결과 (15,000 트라이 · 1024 PBR).</figcaption></figure>
+      <figure class="span"><video src="img/rnd_golem_play.mp4" poster="img/rnd_golem_play_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="인게임에서 골렘이 피격·반격·사망하는 장면"></video><figcaption>인게임 — 플레이어 강타에 골렘이 피격 · 반격 · 사망.</figcaption></figure>
+      <figure class="span"><img src="img/rnd_hammer_compare.jpg" alt="원본 모션, 문장만 4개, 문장+키 포즈 제약 4개 비교" loading="lazy"><figcaption>위부터 원본 모션 · 문장만 4개 · 문장 + 두 손 키 포즈 제약 4개. 제약을 준 쪽만 들기 → 내려치기 타이밍이 맞는다.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="case rev">
+    <div class="g2" style="gap:10px">
+      <figure class="span"><img src="img/rnd_batch_overview.jpg" alt="14종 몬스터 일괄 결과: 쉼·팔 위로·쪼그려·공격·스킬·사망" loading="lazy"><figcaption>14종 일괄 결과 한 장 — 쉼 · 팔 위로 · 쪼그려 · 공격 · 스킬 · 사망.</figcaption></figure>
+      <figure class="span"><img src="img/rnd_fitcheck_attack.jpg" alt="키 포즈 시트와 3D 키를 나란히 비교" loading="lazy"><figcaption>키 포즈 시트 ↔ 3D 키 나란히 확인. 시트 실루엣에 키를 자동으로 맞춘다.</figcaption></figure>
+      <figure class="span"><img src="img/psm_trellis_props.jpg" alt="도끼·공기총·드럼통의 입력 사진과 생성 3D 결과, 설정별 시간과 VRAM" loading="lazy"><figcaption>무기 · 소품 생성 설정 비교 — 빠른 설정(1024 · 2K) 3분대, 최고 설정(1536 · 4K) 17분대. 그 뒤 배경 소품 74개를 밤사이 일괄로 돌려 74 / 74.</figcaption></figure>
+    </div>
+    <div class="txt">
+      <span class="tag">개인 · 일괄로 돌려 보니 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></span>
+      <h3>14마리 · 소품 74개 — 일괄로 돌리면 진짜 문제가 보인다</h3>
+      <ul>
+        <li>사람형 8마리는 무난했다. 벌레 · 쥐 · 지게차처럼 사람형이 아닌 6마리는 사람형 리그라 깨졌다 → <b>골격 타입을 기획 로스터의 칸으로</b> 넣었다.</li>
+        <li>쿼드 리토포(QuadriFlow)는 30초에 15마리 중 14마리 성공. 그래도 관절이 늘어지는 건 같았다. 원인은 면 흐름이 아니라 <b>자동 리깅의 스킨 무게</b>라고 판정.</li>
+        <li>키 직접 보간은 시트 키와 오차 0°. 하지만 사이 동작이 자연스러운지는 숫자로 못 정해서 <b>사람이 GIF로 판정</b>한다.</li>
+        <li>이미지 한 장 → 로우 FBX + PBR을 한 명령으로(공기총 약 4분 30초). 하드서피스 잔부품이 많은 것은 리메셔가 맞지 않아 따로 분류.</li>
+        <li>모델은 <b>라이선스부터</b> 본다. 한국 제외 · 비상업 · 승인제 모델은 표로 걸러 냈다.</li>
+      </ul>
+      <div class="learn"><b>배운 것</b><span>스타일을 생성 단계에서 맞추려 하면 일관성이 무너진다. 생성은 실사로, 통일은 뒤 공정에서. 숫자로 이기는 것과 눈으로 좋은 것은 다르니 판정 칸은 사람 몫으로 남긴다.</span></div>
+      <div class="figs">
+        <div><b class="c">74 / 74</b><span>배경 소품 이미지 → 3D</span></div>
+        <div><b>14 / 15</b><span>쿼드 리토포 30초 성공</span></div>
+        <div><b>0°</b><span>키 직접 보간 시트 오차</span></div>
+      </div>
+    </div>
+  </article>
+
+  <div class="card">
+    <h3>지금 진행 중</h3>
+    <div class="g3 sm">
+      <div><b>애니 품질</b><p class="mut">키 포즈 시트 충실도 · 부품 분리 리깅(감싸는 큰 것은 소켓 부품) · 리타깃 후 굽기. 나중에 Biped 골격 대응.</p></div>
+      <div><b>룩 통일</b><p class="mut">생성 결과를 인게임 톤으로 — 로컬 FLUX 페인트오버로 목표 톤을 정하고 셰이더까지 맞춤. 베이스맵은 깔끔하게, 낡음은 러프니스 · 노멀로.</p></div>
+      <div><b>공개 준비</b><p class="mut">품질을 올린 뒤 ProjectPSM과 함께 파이프라인을 공개. 작업마다 전 / 후 캡처 · 걸린 시간 · 쓴 툴 · 사람이 고친 것을 기록.</p></div>
+    </div>
+  </div>
+  <p class="take">생성은 실사로, 통일은 뒤 공정에서 — <b>판정 칸은 사람 몫</b>으로 남긴다.</p>
+</section>
+
+
+<!-- 06 액션 툴 -->
+<div class="band" id="action">
+<section>
+  <div class="head"><span class="k"><span class="pg">06</span>액션 툴 — 회사</span>
+  <h2>툴 화면이 게임 화면과 같아야 한다 — 오너로 설계 · 운영 · 클라이언트팀 조율</h2>
+  <p>2.5D 라이브(GSI)에서 FX · 사운드 · 투사체 액션 툴을 다시 설계했고, 병렬로 진행하던 데스크톱 신작(TBK)에도 이식했다. 작업자가 TA 없이 미리 보고, 고치고, 저장하는 것이 목표였다.</p></div>
+  <div class="kpi"><div><b>63,594줄</b><span>액션 툴 재설계 · 오너 운영</span></div><div><b>39건</b><span>한 달 작업자 요청 반영 (9월)</span></div><div><b>39,494줄</b><span>데스크톱 신작으로 이식</span></div></div>
+  <article class="case rev">
+    <figure><img src="img/action_tool.jpg" alt="액션 이벤트 툴: 게임 화면 미리보기 위 투사체와 FX·사운드 타임라인" loading="lazy"><figcaption>2.5D 액션 이벤트 툴 — FX 3트랙(Muzzle · 무기 빛 · 투사체)과 사운드 2트랙. 근 · 중 · 원거리 프리셋, 데이터 테이블 연결 수, 저장 상태가 위에 늘 보인다.</figcaption>
+      <video src="img/so_socket_fx.mp4" poster="img/so_socket_fx_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="무기 FX 소켓 편집 움직이는 화면"></video><figcaption>무기 FX 소켓 편집 — 저장 전까지 미리보기에만 적용.</figcaption></figure>
+    <div class="txt">
+      <span class="tag">GSI 모바일 2.5D 라이브 RPG · TBK 데스크톱 신작 (병렬) · 2026.02 ~ 11 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></span>
+      <h3>FX · 사운드 · 투사체 액션 툴 — 오너로 설계 · 운영 · 클라이언트팀 조율</h3>
+      <p>이전 작업자의 1,911줄 이벤트 트랙 에디터에서 출발해 다시 설계했고, 이후 <b>툴 오너로 유지보수 · 작업자 요청 반영 · 클라이언트(개발)팀과 런타임 조율</b>까지 맡았다.</p>
+      <ul class="sm">
+        <li><b>배치를 데이터에서 계산</b> — 공중 몬스터 여부는 테이블에 없어서, 실제 웨이브 배치(포메이션 슬롯 Y + 스폰 오프셋)를 집계해 몬스터마다 기본 높이를 정했다. 발사 · 착탄 위치가 인게임과 같다.</li>
+        <li><b>데이터 타이밍 그대로</b> — 스킬 범위, 시전 · 채널링 시간, 투사체 도달 시간을 데이터 테이블에서 읽어 타임라인에 겹친다.</li>
+        <li><b>작업이 날아가지 않게</b> — 툴 전용 Undo, 컴파일 뒤 복원, 고친 FX 프리팹은 저장 / 되돌리기를 따로 묻는다. 원본 프리팹을 더럽히지 않는다.</li>
+        <li><b>일부러 공용화하지 않은 것</b> — 캐릭터 프리뷰(원화 · 애니가 리소스 확인)와 액션 툴(애니 · FX가 연출 확인)은 보는 사람이 달라 프리뷰 코드는 각자, 에셋 이름 규칙만 공용.</li>
+        <li><b>나눠도 같게</b> — 단일 파일을 기능 폴더별 partial 50개로. 메뉴 경로 · 설정 키 · 직렬화 이름 · GUID는 그대로 두고 동작이 같음을 확인한 뒤 신작에 호환층 + 전용 모듈 3개로 이식.</li>
+      </ul>
+      
+    </div>
+  </article>
+
+  <div class="g2">
+    <div class="card">
+      <h4>클라이언트팀과 조율한 것 <span class="who d">직접</span></h4>
+      <ul class="sm">
+        <li><b>툴 = 런타임</b> — 툴이 저장한 액션 JSON을 게임 런타임 · 배틀 서버 · ActionSO 변환이 그대로 읽는지 확인. 툴 전용 정보(트랙 그룹)는 런타임이 무시하는 필드로만 넣고, 예외가 나는 형태는 피함.</li>
+        <li><b>런타임이 바뀌면 툴도</b> — 클라이언트가 투사체에 "경로 따라 회전"을 넣자, 툴 미리보기도 같은 계산(직전 프레임 → 현재 방향, 음수 스케일 반전, 곡선 끝 멈춤)으로 맞춤.</li>
+        <li><b>인게임과 다르면 요청서로</b> — 태스크바 보스 평타에서 모션은 공속 1.667배인데 FX는 1배속이라 0.29초 어긋나는 것을 50회 이상 재현 · 프레임 비교해, 기획 · 개발 · TA 칸을 나눈 FX 사전 개발 요청서로 전달.</li>
+        <li><b>소켓 · SO 대응</b> — 키링키우기의 Renderer 안 FX 소켓 방식을 태스크바 구조에 맞게 옮기는 범위를 개발 · TA로 나눠 정리.</li>
+      </ul>
+    </div>
+    <div class="g2" style="gap:10px">
+      <figure class="span"><a href="img/act_tool_frames.jpg" target="_blank" rel="noopener"><img src="img/act_tool_frames.jpg" alt="액션 툴 1배속 프레임 — Charge FX가 팔을 따라감" loading="lazy"></a><figcaption>액션 툴 — FX가 와인드업 팔을 따라간다.</figcaption></figure>
+      <figure class="span"><a href="img/act_ingame_frames.jpg" target="_blank" rel="noopener"><img src="img/act_ingame_frames.jpg" alt="인게임 — 모션 1.667배속 FX 1배속으로 어긋남" loading="lazy"></a><figcaption>인게임 — 모션만 빨라져 FX가 잔상처럼 남음 → 요청서로 전달.</figcaption></figure>
+    </div>
+  </div>
+  <div class="live">
+    <video src="img/gsi_keyring.mp4" poster="img/gsi_keyring_poster.jpg" controls muted loop playsinline preload="metadata" aria-label="키링키우기 실제 플레이 영상"></video>
+    <div class="txt">
+      <span class="tag">GSI · 키링키우기 · 모바일 2.5D 라이브 RPG · 실제 플레이 (29초, 소리 없음)</span>
+      <h3>만든 것이 실제로 돌아가는 화면</h3>
+      <p class="sm">이 화면 안의 캐릭터 셰이더 · 스킬 연출(FX · 사운드 · 투사체 타임라인) · 사망 글리치 · UI 레이어 스타일 · 디자인 폰트 · 레드닷 IconFX · HP바 · 장비 아이콘 캡처가 이 포트폴리오의 06 · 10 · 13 · 11 사례다. 발열 · 용량 최적화도 이 빌드 기준으로 측정했다.</p>
+      <ul class="sm">
+        <li>전투 — 판 캐릭터(2.5D Unlit) + 스킬 FX · 콤보 히트 연출</li>
+        <li>키링 · 클래스 체인지 · 장비 — UI 셰이더 · 아이콘 파이프라인</li>
+        <li>TBK(데스크톱 상주형)와 같은 툴 · 셰이더를 공용으로 병렬 운영</li>
+      </ul>
+    </div>
+  </div>
+  <p class="take">툴 화면이 게임 화면과 같으면, <b>작업자는 TA 없이 고친다</b>. 다르면 TA가 클라이언트팀과 맞춘다.</p>
+</section>
+</div>
+
+
+<!-- 07 액션 연출 · FX -->
+<section id="fx">
+  <div class="head"><span class="k"><span class="pg">07</span>액션 연출 · FX</span>
+  <h2>타임라인 · 셰이더 · FX를 한 흐름으로</h2>
+  <p>서브컬처 3D(GSR)에서 액션 프리뷰 타임라인을 만들었고, 개인 프로젝트(PSM)에서는 FX 시안 → 텍스처 → 프리팹 → 인게임을 한 흐름으로 이었다. 생성 AI는 시안과 재료까지만, 색 규칙 · 채널 묶음 · 셰이더 · 판정은 직접 정했다.</p></div>
+  <div class="kpi"><div><b>7장</b><span>FX 시트 — 기존 / A / B / 섞기</span></div><div><b>4장</b><span>흑백 채널 묶음 (16칸 시트 포함)</span></div><div><b>10종</b><span>인게임 프리팹 비교</span></div></div>
+  <article class="case">
+    <div class="txt">
+      <span class="tag">GSR · 서브컬처 3D RPG · Unity URP · 2025.07 ~ 2026.03 <span class="who d">직접</span></span>
+      <h3>3D 액션 프리뷰 — 히트 · 이동 · 공격 잔상을 타임라인 트랙으로</h3>
+      <p>스킬 애니메이션 위에 피격 시점(Hit), 이동(Move), 몸 반경(Model Info), 공격 잔상(Attack Fade) 트랙을 얹어 실제 배경에서 바로 본다. 공격 잔상은 셰이더 서브그래프(텔레포트 · 스미어 · 노이즈 · 색 · 알파)와 이어져, 클립 길이와 색만 바꾸면 연출이 바뀐다.</p>
+      <ul class="sm">
+        <li>클립 구간만 렌더 큐 +1000 — Opaque(2000) → Transparent(3000)로 넘겨 외곽선 패스가 끼지 않게, 클립이 끝나면 원래대로.</li>
+        <li>텔레포트 켜기 = 사라졌다 나타나며 스미어, 끄기 = 스미어만. 스미어는 움직이는 방향으로 메시를 늘리고 강도는 0 ~ 2.</li>
+        <li>클립 값(시작 · 길이 · 사라짐 끝 · 유지 끝 · 색 · 텔레포트 · 스미어 강도)을 액션 JSON에 저장할 구조까지 제안.</li>
+        <li>가챠 연출은 카메라 · 오브젝트 애니에 모션 블러 · 라이트 · 블룸 · 비네트를 타임라인 트랙으로 같이 묶어, 후처리까지 한 화면에서 맞춘다.</li>
+      </ul>
+    </div>
+    <div class="g2" style="gap:10px">
+      <figure class="span"><video src="img/gsr_action_timeline.mp4" poster="img/gsr_action_timeline_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="액션 툴 프리뷰: 망치 캐릭터 스킬과 Hit·Move·Model Info·Attack Fade 트랙"></video><figcaption>액션 프리뷰 — 스킬 클립 위 Hit · Move · Model Info · Attack Fade 트랙.</figcaption></figure>
+      <figure><video src="img/gsr_attack_b.mp4" poster="img/gsr_attack_b_poster.jpg" autoplay loop muted playsinline preload="metadata" class="crop" aria-label="망치 공격 잔상 연출"></video><figcaption>공격 잔상 · 스미어.</figcaption></figure>
+      <figure><video src="img/gsr_gacha_timeline.mp4" poster="img/gsr_gacha_timeline_poster.jpg" autoplay loop muted playsinline preload="metadata" class="crop" aria-label="가챠 연출 타임라인: 카메라, 오브젝트, 모션블러, 라이트, 블룸, 비네트 트랙"></video><figcaption>가챠 연출 — 후처리 트랙까지 타임라인으로.</figcaption></figure>
+      <figure><video src="img/gsr_af_clip_ui.mp4" poster="img/gsr_af_clip_ui_poster.jpg" autoplay loop muted playsinline preload="metadata" class="crop" aria-label="Attack Fade 클립 편집: 사라지기 · 투명 유지 · 나타나기 구간과 텔레포트 프리셋"></video><figcaption>공격 잔상 클립 — 사라지기 · 유지 · 나타나기 구간을 끌어서 조절.</figcaption></figure>
+      <figure><video src="img/gsr_af_smear.mp4" poster="img/gsr_af_smear_poster.jpg" autoplay loop muted playsinline preload="metadata" class="crop" aria-label="망치 캐릭터가 이동 방향으로 늘어나는 스미어"></video><figcaption>스미어 — 이동 방향으로 메시를 늘림.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="case rev">
+    <div class="g2" style="gap:10px">
+      <figure class="span"><a href="img/fx_concept_all.jpg" target="_blank" rel="noopener"><img src="img/fx_concept_all.jpg" alt="PSM FX 시안 모아보기 — 강타 · 속성 4 · 보스 소개 · 몬스터 · 예고칸, 기존 / A / B / 섞기 줄" loading="lazy"></a><figcaption>FX 시안 모아보기 — 장면마다 A · B 두 방향을 뽑고 섞기 줄로 방향을 정함.</figcaption></figure>
+    </div>
+    <div class="txt">
+      <span class="tag">개인 · ProjectPSM · Unity 6 URP · Shuriken · 2026.11 ~ 12 <span class="who d">직접</span> <span class="who g">AI 생성 → 직접 판정</span></span>
+      <h3>PSM FX 파이프라인 — 시안 → 텍스처 → 흑백 채널 묶음 → 프리팹 → 인게임</h3>
+      <ol class="steps">
+        <li><span><b>방향</b> — 반실사 · Shuriken만. 첫 대상은 타격(Hit · Impact). 강타 고리는 흰색, 노랑은 약점 전용, 둔화는 냉동 — 색 규칙부터 정함.</span></li>
+        <li><span><b>시안 · 시트</b> — 장면 7종(강타 · 속성 4 · 보스 소개 · 보스 공격 · 몬스터 · 예고칸)을 기존 / A / B / 섞기 줄로 비교한 시트.</span></li>
+        <li><span><b>텍스처</b> — 빛 · 금 · 파편은 로컬 FLUX → 스크립트로 알파 · 미리 곱하기 · 4 × 4 칸 자르기, 먼지 · 냉기는 Blender 연기 시뮬 → 플립북. 값은 표로 남겨 다시 뽑을 수 있게.</span></li>
+        <li><span><b>흑백 채널 묶음</b> — 채널마다 흑백 마스크 하나, 색은 셰이더 Gradient 3색. 같은 고리 한 채널로 강타 흰 · 물 · 전기 · 둔화 · 예고 빨강까지 다시 칠함.</span></li>
+        <li><span><b>프리팹 10종 · 인게임</b> — PC 강타 · 속성 3 · 몬스터 범위 · 상태 · 보스 시전 · 타격을 프리팹으로, 기존 / A / B를 같은 장면에서 비교하고 후처리 켬 / 끔까지 확인.</span></li>
+      </ol>
+      <div class="figs">
+        <div><b class="c">7장</b><span>FX 시트 (기존 / A / B / 섞기)</span></div>
+        <div><b>4장</b><span>흑백 채널 묶음 (16칸 시트 포함)</span></div>
+        <div><b>10종</b><span>인게임 프리팹 GIF 비교</span></div>
+      </div>
+    </div>
+  </article>
+  <div class="g2">
+    <figure><video src="img/fx_pc_impact.mp4" poster="img/fx_pc_impact_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="인게임 PC 강타 Impact — 기존 / A / B"></video><figcaption>PC 강타 Impact — 기존 / A / B.</figcaption></figure>
+    <figure><video src="img/fx_boss_cast.mp4" poster="img/fx_boss_cast_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="인게임 보스 시전 — 기존 / A / B"></video><figcaption>보스 시전 — 기존 / A / B.</figcaption></figure>
+  </div>
+  <div class="g3">
+    <figure><a href="img/fx_post_onoff.jpg" target="_blank" rel="noopener"><img src="img/fx_post_onoff.jpg" alt="후처리 켬 / 끔 비교" loading="lazy" style="max-height:420px;object-fit:cover;object-position:top"></a><figcaption>후처리 켬 / 끔 — FX가 후처리에 기대지 않는지 확인.</figcaption></figure>
+    <figure><a href="img/fx_pack_recolor.jpg" target="_blank" rel="noopener"><img src="img/fx_pack_recolor.jpg" alt="같은 마스크 한 채널로 6색" loading="lazy"></a><figcaption>같은 마스크 한 채널 → 셰이더 색만 바꿔 6색.</figcaption></figure>
+    <figure><a href="img/fx_pack_sheet.jpg" target="_blank" rel="noopener"><img src="img/fx_pack_sheet.jpg" alt="4x4 시트 묶음 — 파편 · 얼음 파편 · 먼지 · 냉기" loading="lazy"></a><figcaption>4 × 4 묶음 — 파편 · 얼음 파편 · 먼지 · 냉기 16칸.</figcaption></figure>
+  </div>
+
+  <h3>PSM 인게임 액션 툴 — 회사 툴 구조를 개인 데이터에 맞게 새로 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></h3>
+  <div class="g2">
+    <div class="card">
+      <p class="sm">회사에서 재설계한 액션 툴의 구성을 따르되, 그대로 옮기지 않고 PSM 데이터에 맞게 <b>새로 작성</b>. 어떤 애니에 · 어떤 FX를 · 어느 소켓에 · 언제 스폰하고 · 언제 맞는지를 타임라인으로 정한다.</p>
+      <ul class="sm">
+        <li><b>3패널</b> — 왼쪽 캐릭터 · 스킬 칸 / 가운데 타임라인(그룹 · 트랙 · 클립) / 오른쪽 프로퍼티 · 점검.</li>
+        <li><b>데이터</b> — 캐릭터 데이터 → 스킬 칸(기본 공격 + 스킬 1 ~ 4) → 스킬(규칙 + 타임라인). 원본은 ScriptableObject, JSON은 저장할 때 나오는 사본.</li>
+        <li><b>게임 재생</b> — 편 이벤트 배열을 다음 칸만 보며 재생. 보스는 예고 → 패링 구간 · 충격파 2타 · 탄막 · 스킬 카메라 + 페이즈 신호까지 같은 툴로.</li>
+        <li>몬스터 스킬을 열면 프리뷰가 "나 = 몬스터, 상대 = PC"로 바뀐다.</li>
+      </ul>
+    </div>
+    <div class="g2" style="gap:10px">
+      <figure><a href="img/psm_skill02.jpg" target="_blank" rel="noopener"><img src="img/psm_skill02.jpg" alt="인게임 — 스킬 2 (그리드 위 연출)" loading="lazy"></a><figcaption>인게임 — 스킬 2 (그리드 위 연출)</figcaption></figure>
+      <figure><a href="img/psm_skill06.jpg" target="_blank" rel="noopener"><img src="img/psm_skill06.jpg" alt="인게임 — 스킬 6 전기" loading="lazy"></a><figcaption>인게임 — 스킬 6 전기</figcaption></figure>
+    </div>
+  </div>
+  <p class="take">시안은 AI로 넓게, <b>색 규칙 · 채널 · 셰이더 · 고르는 일은 사람</b>이.</p>
+</section>
+
+
+<!-- TA 툴 모음 -->
+<section id="tools">
+  <div class="head"><span class="k"><span class="pg">08</span>TA 툴 모음 — 현업에서 쓰던 Unity 에디터 툴</span>
+  <h2>FX · 캐릭터 · 배경 · UI · 최적화까지, 작업자가 매일 여는 툴</h2>
+  <p>GSI · TBK 아트팀에서 쓰던 Unity 에디터 툴을 분야별로 모았다. 앞 장에 자세히 쓴 툴은 <b>→</b>로 이어 둔다.</p></div>
+  <div class="kpi"><div><b>38종</b><span>Unity 에디터 툴 (3ds Max 툴 별도)</span></div><div><b>6개 분야</b><span>FX · 액션 · 캐릭터 · 배경 · UI · 최적화</span></div><div><b>174개 파일</b><span>GSI 툴 코드 백업 기준</span></div></div>
+  <div class="tools">
+    <div class="card"><h4>FX · 텍스처 <small>6종</small></h4><ul class="sm">
+      <li><b>파티클 → 스프라이트시트 굽기</b> — 파티클 프리팹을 프리뷰 카메라 · RT로 찍어 시트나 TGA 프레임으로. 굽는 구간은 Unity · Spine 클립 공통 비율</li>
+      <li><b>텍스처 글로우 베이커</b> — 포토샵식 외부 · 내부 광선을 알파 모양에 굽기. 여러 장 일괄, 원본 보존</li>
+      <li><b>스프라이트시트 에디터</b> — 프레임 켜고 끄기 · 끌어서 순서 바꾼 뒤 다시 묶기</li>
+      <li><b>RGBA 채널 패커 · 채널 뷰어</b> — 원본 임포트 설정은 건드리지 않음</li>
+      <li><b>TGA → PNG 자동 변환</b></li>
+    </ul></div>
+    <div class="card"><h4>액션 · 데이터 추적 <small>5종</small></h4><ul class="sm">
+      <li><b>액션 툴</b><a href="#action">→</a></li>
+      <li><b>액션 JSON 추적</b> · <b>에셋 참조 추적</b> — 어떤 FX · 사운드가 어디서 쓰이는지</li>
+      <li><b>스킬 연출 그래프</b> — 데이터 · 프리팹 → 액션 → 스킬 DT 연결을 그래프로 보고, 빠진 연결은 빨간 노드로</li>
+      <li><b>ActionSO 정리</b> — Addressables · 이름 · 서버 JSON 맞추기 <i>TBK</i></li>
+    </ul></div>
+    <div class="card"><h4>캐릭터 · 애니 <small>7종</small></h4><ul class="sm">
+      <li><b>캐릭터 프리뷰 툴</b> — 원화가용. 코스튬 · 무기 · 펫 · 탈것 · 날개 · 아티팩트를 모듈로 붙여 보고 검사</li>
+      <li><b>캐릭터 세팅 툴</b><a href="#pipe">→</a></li>
+      <li><b>몬스터 스케일 툴</b> — 기준 유닛으로 크기 계산, 보스는 배율 따로</li>
+      <li><b>애니 프리뷰</b> · <b>클립 경로 정리</b> · <b>프레임레이트 변환</b></li>
+      <li><b>사망 글리치 FX 툴</b><a href="#shader2">→</a></li>
+    </ul></div>
+    <div class="card"><h4>배경 <small>2종</small></h4><ul class="sm">
+      <li><b>배경 세팅 툴</b> — 텍스처 폴더 · 배경 프리팹 · 프리뷰 카메라 세팅</li>
+      <li><b>배경 프리뷰 · 상세 세팅</b> — 스테이지 라이브러리 · 배경 레이어 · 타임라인 <i>GSI · TBK</i></li>
+    </ul></div>
+    <div class="card"><h4>UI · 폰트 <small>10종</small></h4><ul class="sm">
+      <li><b>UI 레이어 스타일</b> · <b>디자인 폰트 레이어 스타일</b><a href="#shader2">→</a></li>
+      <li><b>UI 패턴 아틀라스 베이커</b></li>
+      <li><b>아이콘 캡처</b> · <b>HP바 툴</b><a href="#pipe2">→</a></li>
+      <li><b>데미지 폰트 업데이트</b></li>
+      <li><b>TMP 폰트 이관 검사 · 머티리얼 변환</b></li>
+      <li><b>UI 에셋 사용처 분석</b></li>
+      <li><b>씬 뷰 UI 피커</b> — 겹친 UI를 우클릭으로 골라 선택 <i>TBK</i></li>
+    </ul></div>
+    <div class="card"><h4>최적화 · 검사 · 공용 <small>8종</small></h4><ul class="sm">
+      <li><b>빌드 최적화 체크</b> — 리소스 스냅샷을 찍어 전후 비교</li>
+      <li><b>아트 텍스처 감시</b> — 임포트 규칙 자동 적용, 최대 크기 · ASTC 누락 검사</li>
+      <li><b>텍스처 원본 크기 정리</b> · <b>머티리얼 잔여 데이터 정리</b></li>
+      <li><b>셰이더 교체</b> — 고른 셰이더를 쓰는 머티리얼 일괄 교체</li>
+      <li><b>배경 제거</b> · <b>씬 스위처</b></li>
+      <li><b>GSI → TBK 리소스 브리지</b> — 캐릭터 · 배경 · FX · 액션 이관 <i>TBK</i></li>
+    </ul></div>
+  </div>
+</section>
+
+
+<!-- 08 셰이더 ① -->
+<div class="band" id="shader">
+<section>
+  <div class="head"><span class="k"><span class="pg">09</span>셰이더 ① — 3D 툰 · FX 마스터</span>
+  <h2>URP Lit 대신 조명을 직접 계산하고, 작업자 규격까지 넘긴다</h2>
+  <p>룩 요구와 채널 규격은 직접 정하고, 셰이더를 만든 뒤에는 작업자가 텍스처 채널을 어떻게 칠할지까지 그림 한 장씩으로 넘겼다.</p></div>
+  <div class="kpi"><div><b>58 → 1 ~ 3</b><span>흩어진 FX 셰이더 → 마스터</span></div><div><b>295 → 142</b><span>Variant</span></div><div><b>4.2 → 2.5MB</b><span>셰이더 GPU 메모리</span></div></div>
+  <figure class="hero-wide"><img src="img/gsr_toon_3view.jpg" alt="서브컬처 3D 툰 여성 캐릭터 정면·측면·후면 전신 렌더" width="1705" height="956" loading="lazy"><figcaption>GSR 캐릭터 전신 3면 — 직접 만든 툰 셰이더 · 외곽선 · 피부 · 헤어 이방성으로 Unity URP에서 렌더.</figcaption></figure>
+  <article class="case">
+    <div class="txt">
+      <span class="tag">GSR · 서브컬처 3D · Unity URP Forward+ · 2025.07 ~ 2026.03 <span class="who d">직접</span></span>
+      <h3>3D 툰 — URP Lit 대신 조명을 직접 계산</h3>
+      <p>Shader Graph Unlit 대상 + Custom Function(HLSL)으로 조명을 직접 계산해 그림자 단계 · 피부색 · 림을 통제했다. 외부 툰 솔루션 대신 자체 구현.</p>
+      <ul class="sm">
+        <li><b>기본(옷 · 소품)</b> — 메인 라이트 그림자맵 직접 샘플, 2단 그림자(크기 · 블렌드 두 쌍), 추가 라이트 Forward+ 루프.</li>
+        <li><b>옷 · 무기 마스크(_P)</b> — R · A = 변형 색 1 · 2(색 · 그라데이션), G 매끄러움, B 금속. 피부 · 변형 1 · 변형 2 · 기본 · 금속 5부위 스펙을 따로 조절하고, 그림자는 피부와 옷을 나눔. 무기는 R = 보석 마스크.</li>
+        <li><b>피부</b> — 랩 조명(NdotL × 0.5 + 피부색 오프셋), 얼굴 SDF 그림자(LightMaskMap R = SDF · G = 경계 · B = 스펙 · A = 발광). 피부 그림자는 램프 PSD 한 장으로 전 캐릭터를 같이 관리 — 부드럽게도, 툰처럼도.</li>
+        <li><b>헤어</b> — 이방성 하이라이트 2겹, 머리가 얼굴에 드리우는 그림자 색. 장신구(ACC) 마스크로 헤어와 장신구 그림자를 나눔.</li>
+        <li><b>눈</b> — 홍채 크기 · 색, 눈 아래 그림자, 채널별 회전 · 반짝임 애니. UV 1 = 눈동자 · 하이라이트, UV 2 = 흰자.</li>
+        <li><b>외곽선</b> — 뒤집은 껍질 + 거리 페이드, 정점 색 R · G · B = 피부 · 머리 · 옷 외곽선 색, 빛 받는 쪽은 그림자 쪽보다 얇게. 하드 엣지 메시용으로 UV3에 스무스 노말을 굽는 툴.</li>
+        <li><b>림 · 히트</b> — 부드러운 림 + 화면 깊이 3 × 3 차이 림, 히트 지점에서 퍼지는 섬광 3층. 림 값은 렌더러 기능(Global Rim Light)이 대상 셰이더 4종에 한 번에 — 색 · 세기 · 경계 · 부드러움과 리플렉션 프로브 영향까지.</li>
+        <li><b>반투명 정렬</b> — 앞머리 · 시스루 의상은 반투명 여부에 따라 머티리얼 정렬을 나눠 투명 질감이 섞이지 않게.</li>
+        <li><b>Graph → 코드</b> — Graph가 복잡해지자 Shader Graph를 .shader 코드로 뽑는 툴을 만들어 HLSL로 관리.</li>
+      </ul>
+    </div>
+    <div class="g2" style="gap:10px">
+      <figure><img src="img/gsr_toon_unity.jpg" alt="툰 여성 캐릭터 상반신 정면 Unity 화면" loading="lazy"><figcaption>Unity 플레이 화면 — 피부 랩 조명 · 헤어 이방성 · 얼굴 SDF 그림자 · 외곽선.</figcaption></figure>
+      <figure><img src="img/gsr_toon_male.jpg" alt="툰 남성 캐릭터 상반신, 붉은 재킷과 흰 갑옷" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>남성 캐릭터 — 같은 셰이더 세트로 갑옷 금속 · 천 · 피부를 나눠 표현.</figcaption></figure>
+      <figure><img src="img/gsr_sm_21.jpg" alt="외곽선용 버텍스 컬러: 빨강 피부, 초록 헤어, 파랑 옷" loading="lazy" class="crop"><figcaption>외곽선 버텍스 컬러.</figcaption></figure>
+      <figure><img src="img/gsr_sm_05.jpg" alt="얼굴 LightMaskMap 채널 규격" loading="lazy" class="crop"><figcaption>얼굴 채널 규격 — 작업자용.</figcaption></figure>
+      <figure><img src="img/gsr_sm_13.jpg" alt="헤어 노멀 텍스처 채널 규격" loading="lazy" class="crop"><figcaption>헤어 N맵 규격.</figcaption></figure>
+      <figure><img src="img/gsr_sm_16.jpg" alt="헤어 머티리얼 사용법 인스펙터 설명" loading="lazy" class="crop"><figcaption>헤어 머티리얼 사용법.</figcaption></figure>
+      <figure class="span"><video src="img/gsr_rim_global.mp4" poster="img/gsr_rim_global_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="글로벌 림라이트 값을 바꾸며 캐릭터 전신 림이 같이 바뀌는 Unity 화면"></video><figcaption>글로벌 림라이트 — 렌더러 기능 값 하나로 캐릭터 전체 림을 같이 조절.</figcaption></figure>
+      <figure><img src="img/gsr_rim_feature.jpg" alt="Global Rim Light Feature 렌더러 기능 설정 화면" loading="lazy" class="crop"><figcaption>림라이트 렌더러 기능 설정.</figcaption></figure>
+      <figure><img src="img/gsr_shader_detail.jpg" alt="얼굴 · 갑옷 금속 · 옷 근접 렌더" loading="lazy" class="crop"><figcaption>셰이더 개선 — 외곽선 · 금속 · 시스루 근접.</figcaption></figure>
+      <figure><img src="img/gsr_mask_p.jpg" alt="_P 마스크맵 채널: R 변형1, G 매끄러움, B 금속, A 변형2" loading="lazy" class="crop"><figcaption>옷 _P 마스크맵 규격 — 작업자용.</figcaption></figure>
+      <figure><img src="img/gsr_clothes_mat.jpg" alt="옷 셰이더 머티리얼 설명: 반투명 있을 때 · 없을 때" loading="lazy" class="crop"><figcaption>옷 머티리얼 사용법 — 반투명 있을 때 · 없을 때.</figcaption></figure>
+    </div>
+  </article>
+
+  <div class="figs">
+    <div><b class="c">58 → 1 ~ 3</b><span>흩어진 FX 셰이더 → 마스터 (GSR)</span></div>
+    <div><b>295 → 142</b><span>Variant</span></div>
+    <div><b>30~50 → 1~2</b><span>SetPass, 동시 사용 사례</span></div>
+    <div><b>4.2 → 2.5MB</b><span>셰이더 GPU 메모리</span></div>
+    <div><b>14파일 −1,479줄</b><span>GSI 캐릭터 셰이더 공용화</span></div>
+  </div>
+  <p class="sm mut">FX 수치는 당시 특정 씬 · 머티리얼 구성의 기록이다. 셰이더를 합친다고 SetPass가 늘 1회가 되지는 않아, 렌더 큐 · 패스 · 키워드를 따로 확인했다.</p>
+</section>
+</div>
+
+
+<!-- 09 셰이더 ② -->
+<section id="shader2">
+  <div class="head"><span class="k"><span class="pg">10</span>셰이더 ② — 2.5D · UI · FX</span>
+  <h2>표현을 만들고, 비용을 줄이고, 작업자가 쓰게 넘긴다</h2></div>
+  <div class="kpi"><div><b>−1,479줄</b><span>캐릭터 셰이더 공용화 (14파일)</span></div><div><b>4,784줄 → 21파일</b><span>UI 레이어 스타일 창 분리</span></div><div><b>3 → 0</b><span>레드닷 1개당 CPU 작업 (IconFX)</span></div></div>
+  <article class="case rev">
+    <div class="g2" style="gap:10px">
+      <figure class="span"><img src="img/die_glitch_tool.jpg" alt="사망 글리치 FX 툴" loading="lazy"><figcaption>사망 글리치 FX 툴 — 글리치 강도 · 색 그라데이션 · 디졸브 시작 구간을 띠로 끌어 정하고 보스마다 FX 지연을 타임라인에서. 완료 저장 때만 SO · 머티리얼에 굽는다. 64종 한 목록.</figcaption></figure>
+      <figure><img src="img/rt_shader_before_after.jpg" alt="UI 캐릭터 RT 셰이더 개선 전후" loading="lazy" class="crop"><figcaption>UI 안 캐릭터 RT를 원본과 같게.</figcaption></figure>
+      <figure><img src="img/design_font_editor.jpg" alt="디자인 폰트 레이어 효과 편집 창" loading="lazy" class="crop"><figcaption>포토샵식 폰트 · UI 효과 창.</figcaption></figure>
+    </div>
+    <div class="txt">
+      <span class="tag">GSI · 모바일 2.5D · URP 2D Renderer · 2026 <span class="who d">직접</span></span>
+      <h3>2.5D 캐릭터 · UI · FX 셰이더</h3>
+      <ul class="sm">
+        <li>Shader Graph → HLSL 전환, 저사양판, 머티리얼 100개를 경량 셰이더로. 캐릭터 셰이더 공용화로 그림자 · 뎁스 패스 삭제.</li>
+        <li>커스터마이즈(1부위 · 2부위 · 2 × 2), 사망 글리치, 장비 외곽선 FX(셰이더 + 컴포넌트, 액션 툴과 연동).</li>
+        <li><b>UI 레이어 스타일</b> — 여섯 종 UI 셰이더를 포토샵 레이어 스타일처럼 체크하고 고르는 창 하나로. 셰이더 이름으로 종류를 찾고(카탈로그) 모듈을 붙이는(레지스트리) 구조라 새 셰이더는 모듈 하나 + 등록 두 줄. 4,784줄 단일 창 → 21개 파일, 다른 프로젝트에 19개 파일 그대로.</li>
+        <li><b>디자인 폰트</b> — 면 그라데이션 · 외곽선 · 안쪽 / 바깥 빛 · 그림자 5종을 TMP 2패스로, 한 프리셋이 한 · 영 · 일에 그대로. 태국어 폰트 183 / 183 글리프.</li>
+        <li><b>IconFX</b> — 레드닷 반복 연출을 셰이더로 바꿔 1개당 CPU 작업 3 → 0.</li>
+      </ul>
+      <div class="scroll"><table>
+        <thead><tr><th>기기 증상</th><th>원인</th><th>해결</th></tr></thead>
+        <tbody>
+          <tr><td>Galaxy S10e 렌더 깨짐</td><td>Graph 생성 코드</td><td>수동 HLSL로 다시</td></tr>
+          <tr><td>Mali-G610 UI 깨짐</td><td>Vulkan 드라이버</td><td>Deny List로 GLES3</td></tr>
+          <tr><td>딤이 다른 마스크를 뚫음</td><td>스텐실 비트 128 충돌</td><td>64로 분리</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </article>
+  <details><summary>그 전 셰이더 R&amp;D — 월드 커브 · 동적 스카이박스 · CRT · 홀로그램 · 물 · Blood Blend</summary>
+    <div class="g4">
+      <figure><img src="img/old_255.jpg" alt="월드 커브 셰이더 러닝 게임 거리" loading="lazy" class="crop"><figcaption>World Curved — 러닝 게임 공간 곡률.</figcaption></figure>
+      <figure><img src="img/old_273.jpg" alt="동적 스카이박스 밤" loading="lazy" class="crop"><figcaption>Dynamic SkyBox — 해 · 달 · 시간대 연동.</figcaption></figure>
+      <figure><img src="img/old_551.jpg" alt="CRT 모니터 필터" loading="lazy" class="crop"><figcaption>CRT 필터 — 서브픽셀 · 깜빡임.</figcaption></figure>
+      <figure><img src="img/old_254.jpg" alt="홀로그램 카드 셰이더" loading="lazy" class="crop"><figcaption>홀로그램 카드 — 시선 방향 · 포일 마스크.</figcaption></figure>
+      <figure><img src="img/old_679.jpg" alt="경량 물 셰이더 호숫가" loading="lazy" class="crop"><figcaption>경량 물 — 모바일 · WebGL.</figcaption></figure>
+      <figure><img src="img/old_182.jpg" alt="침대 시트에 스며든 혈흔" loading="lazy" class="crop"><figcaption>Blood Blend — 스캔 알파맵 기반 혈흔.</figcaption></figure>
+      <figure><img src="img/old_438.jpg" alt="Unreal 노멀맵 머티리얼 함수 그래프" loading="lazy" class="crop"><figcaption>Unreal 머티리얼 함수.</figcaption></figure>
+      <figure><img src="img/old_437.jpg" alt="Unreal 마스터 머티리얼 그래프" loading="lazy" class="crop"><figcaption>Unreal 마스터 — TriPlanar · ColorMask · Detail Tile.</figcaption></figure>
+    </div>
+  </details>
+  <p class="take">룩은 지키고 비용은 줄인다 — <b>셰이더를 코드로 관리</b>한다.</p>
+</section>
+
+
+<!-- 12 최적화 -->
+<div class="band" id="opt">
+<section>
+  <div class="head"><span class="k"><span class="pg">11</span>최적화 — 회사 <span class="who d">직접</span></span>
+  <h2>검색이 아니라 측정으로 원인을 가른다</h2>
+  <p>기준 빌드를 먼저 고정하고 실험은 번호를 붙여 하나씩 했다. 다른 팀 코드는 고치지 않고 실험 코드 · 측정값 · 위험을 붙인 요청서로 넘겼다. 아래 숫자는 모두 전 / 후를 잰 기록이다.</p></div>
+  <div class="kpi"><div><b>+7.8 → +29.5분</b><span>발열 단계 2 진입 시점</span></div><div><b>−18.85%</b><span>APK 용량</span></div><div><b>+1 → +0.09GB</b><span>50분 플레이 메모리 증가</span></div></div>
+  <div class="g3">
+    <div class="card">
+      <span class="tag">GSI · 2026.11</span><h3>발열 — 차수로 운영</h3>
+      <p class="sm">adb 측정 스크립트(30초마다 온도 · 단계 · CPU · GPU), 3,145개 파일 전수 검색 툴, 장면별 600프레임 프로파일. 가장 큰 원인은 설정 낭비보다 안 보이는데 그려지는 화면(가려진 HUD · 뒤 카메라)이었다.</p>
+      <div class="figs"><div><b class="c">+7.8 → +29.5분</b><span>발열 단계 2 진입</span></div><div><b>−12°C</b><span>GPU, 월드보스 마지막 10분</span></div></div>
+    </div>
+    <div class="card">
+      <span class="tag">GSI · 2026.07 ~ 10</span><h3>텍스처 · 빌드 용량</h3>
+      <p class="sm">분야별 최대 크기 · 포맷 규격 표, 정책 값은 감시 툴 한 곳에만. 새 파일만 자동, FX는 표현마다 달라 손으로. 폰트 교체 · 레거시 정리까지.</p>
+      <div class="figs"><div><b class="c">−18.85%</b><span>APK</span></div><div><b>−35.8MB</b><span>평균 텍스처 메모리</span></div></div>
+    </div>
+    <div class="card">
+      <span class="tag">GSI · 2026 상반기 / 과학수사 VR</span><h3>메모리 · 프레임</h3>
+      <p class="sm">50분 플레이 메모리 증가량을 풀링 · 캐싱 · 장시간 메모리 프로파일 비교로 줄였다. VR은 모듈형 환경 · 라이트 베이킹 · LOD · 인스턴싱으로 리뉴얼.</p>
+      <div class="figs"><div><b class="c">+1 → +0.09GB</b><span>50분 메모리 증가</span></div><div><b>10 → 60 FPS+</b><span>VR 리뉴얼 (당시 기록)</span></div></div>
+    </div>
+  </div>
+  <p class="take">검색이 아니라 <b>측정으로 원인을 가른다</b>.</p>
+</section>
+</div>
+
+
+<!-- 13 Unreal -->
+<section id="ue">
+  <div class="head"><span class="k"><span class="pg">12</span>Unreal — 지금 하는 일</span>
+  <h2>UE 5.6.1 실무 — 캐릭터 파이프라인 · 셰이더 · AI 파이프라인</h2></div>
+  <div class="card" style="border-left:4px solid var(--teal)">
+    <span class="tag">이클립스 더 어웨이크닝 · 약 100명 팀 · 아트 48명 · Unreal 5.6.1 · 2026.12 ~ 지금</span>
+    <h3>진행 중 (회사) — 캐릭터 파이프라인 · 캐릭터 마스터 셰이더 · AI 파이프라인 개선</h3>
+    <ul class="sm">
+      <li><b>캐릭터 파이프라인 개선</b> — 모델링이 엔진에 들어오는 길(텍스처 짝 · 채널 패킹 · 임포트 규칙)을 분석하고 정리.</li>
+      <li><b>캐릭터 마스터 셰이더 개선</b> — 캐릭터 룩 비교 → 원인 · 개선안 → 테스트 폴더 복사본으로 시험. 마스터 · MI 계층, 이름, 코드 ↔ 셰이더 계약 표, 분기 · 비용, MPC · 공용 MF 규칙 정리.</li>
+      <li><b>AI 파이프라인 개선</b> — 파트별 AI 세션을 나눠 분석 · 문서화 · 검사를 돌리고, 결과는 TA가 검수한 뒤 반영.</li>
+      <li>그 밖에 배경 크리스탈 마스터 머티리얼 설계와 배경 아티스트용 가이드.</li>
+    </ul>
+    <p class="sm mut">재직 중인 프로젝트라 화면 · 수치는 싣지 않았다.</p>
+  </div>
+</section>
+
+
+<!-- 10 캐릭터 ① -->
+<div class="band" id="pipe">
+<section>
+  <div class="head"><span class="k"><span class="pg">13</span>캐릭터 · DCC ① — 회사 <span class="who d">직접</span></span>
+  <h2>Spine2D 캐릭터를 3D(3ds Max) 파이프라인으로 바꿨다</h2>
+  <p>원본은 두고, 대상 규격으로 다시 조립하고, 단계마다 점검한다. GSI · TBK 두 프로젝트에서 같은 규격을 썼다.</p></div>
+  <div class="kpi"><div><b>1 ~ 9단계</b><span>캐릭터 세팅 툴</span></div><div><b>24 / 24</b><span>신작 펫 조립 차이 0</span></div><div><b>0</b><span>Skin 가중치 오류</span></div></div>
+  <div class="g2">
+    <div class="card">
+      <div class="scroll"><table>
+        <thead><tr><th></th><th>전 — Spine2D</th><th>후 — 3ds Max → Unity</th></tr></thead>
+        <tbody>
+          <tr><td>원본</td><td>Spine 스켈레톤 · 아틀라스</td><td>Max 메시 · 본 · Skin · 애니 (cm · 30fps · Back View)</td></tr>
+          <tr><td>런타임</td><td>Spine Runtime</td><td>FBX · AnimationClip · Animator — Spine Runtime 4.3으로 고정, 뒤에 걷어낼 방향</td></tr>
+          <tr><td>조립</td><td>캐릭터마다 따로</td><td>조립 구조 · 이름 · 소켓 규격 하나로 — PC · 몬스터 · 보스 · 펫 · 탈것 · 날개 · 아티팩트 · 무기 · FOC</td></tr>
+          <tr><td>커스터마이징</td><td>슬롯 교체</td><td>Fixed UV — 같은 UV 칸에 텍스처만 바꿔 낌</td></tr>
+          <tr><td>앞뒤 순서</td><td>슬롯 그리기 순서</td><td>깊이(Z)로만 — <code>Unity Z = −MaxY ÷ 100</code>, FX가 "이 파츠와 저 파츠 사이"에 들어가게 층 규격</td></tr>
+          <tr><td>Unity 세팅</td><td>손으로</td><td>캐릭터 세팅 툴 1 ~ 9단계 — 폴더 · 머티리얼 · 프리팹 · 그림자 · 컴포넌트 · 클립 복제 · 30fps · 이름 · FBX 정리 · 애니 연결</td></tr>
+        </tbody></table></div>
+      <p class="sm mut">PC는 키링에 매달린 캐릭터라 머리가 몸의 부모(<code>Bone_Head › Neck › Spine</code>), 본 23개 · 장비 장착 소켓까지 실측해서 규격으로 썼다.</p>
+    </div>
+    <div class="card">
+      <h4>그림 한 장 → 게임 프리팹</h4>
+      <ol class="steps">
+        <li><span><b>원본 전수 조사</b> — PC · 몬스터 · 보스 원본 Max를 읽기만 해서 덤프. 본 이름 · 크기 · 회전 · 깊이를 재고 규칙 초안(본 이름 규칙)부터.</span></li>
+        <li><span><b>PSD 분절 → 메시</b> — 레이어(=파츠)마다 볼록 외곽 다각형(8각 이하), 면 순서 뒤 → 앞, 파츠 간 25cm 깊이, 아틀라스 한 장.</span></li>
+        <li><span><b>Max는 3단계</b> — 생성기가 본을 임시 배치 → 리깅 담당이 본 위치만 잡음 → 공용 <code>skin_from_bones.ms</code>가 그 자세로 Skin · 검사 · FBX. Root R(90,0,0) = Unity (0,0,0)을 FBX에서 실측해 확정.</span></li>
+        <li><span><b>Unity</b> — 세팅 툴 1 ~ 9단계로 프리팹까지, 몬스터 체급 기준(Unit 1.0) · 사망 글리치 · HP바 툴로 마무리.</span></li>
+        <li><span><b>TBK 펫 24종 첫 적용</b> — 시트 한 장에서 오려 1024 텍스처, 묶음 5개 공용 메시. 24종 되살려 조립 차이 0 · 칸 겹침 0 · Skin 가중치 오류 0.</span></li>
+      </ol>
+      <p class="sm mut">R&amp;D: See-through 자동 분절 · Spine 리깅 시범까지 해 보고, 펫 · 몬스터엔 안 맞는 점과 비상업 라이선스(spine-animation-ai)를 확인해 회사 파이프라인엔 자체 스크립트로만 넣었다.</p>
+    </div>
+  </div>
+</section>
+</div>
+
+
+<!-- 11 캐릭터 ② -->
+<section id="pipe2">
+  <div class="head"><span class="k"><span class="pg">14</span>캐릭터 · DCC ② — 작업자 툴 <span class="who d">직접</span></span>
+  <h2>아티스트가 "게임에서 어떻게 보이나"를 혼자 확인하게</h2>
+  <p>세 프로젝트(GSR 3D · GSI 2.5D · TBK 데스크톱)에서 이어 간 3ds Max → Unity 툴과 분절 자동화.</p></div>
+  <div class="kpi"><div><b>v4.13 → v4.26</b><span>3ds Max 툴 (30 → 60FPS)</span></div><div><b>340 커밋</b><span>캐릭터 리소스 (파일 5,282개)</span></div><div><b>이틀</b><span>분절 자동화 0.4.1 · 14항목 검사</span></div></div>
+  <div class="g2">
+    <figure><img src="img/max_tool_overview.jpg" alt="3ds Max 툴 설명도" loading="lazy"><figcaption>3ds Max 툴 — 엔진 좌표 피벗 보정 · 익스포트 전 검사 · 폴더째 배치 익스포트. v4.13 → v4.26(30 → 60FPS, UV 슬롯, Skin 붙이기 · 나누기).</figcaption></figure>
+    <figure><img src="img/monster_anim_preview.jpg" alt="몬스터 애니메이션 프리뷰" loading="lazy"><figcaption>몬스터 애니 프리뷰 — 기준 몬스터 대비 크기, 클립 · 이벤트 사운드, 보스 소개 RT 구도까지.</figcaption></figure>
+  </div>
+  <div class="g3">
+    <div class="card"><span class="tag">GSR · 3D</span><h4>FBX → 프리팹 단계형 변환</h4><p class="sm">아바타 · 파츠 · 무기 프리팹 변환 툴(약 3,000줄), 애니 FBX → 클립 추출 · 오버라이드 컨트롤러 · 액션 JSON 초안(약 2,600줄), 이름 규칙, FX 소켓 생성. UE4 배경을 Unity로 옮기는 자동 포팅 환경.</p></div>
+    <div class="card"><span class="tag">GSI · 2.5D</span><h4>Spine2D → 3ds Max 규격 전환</h4><p class="sm">조립 구조 · 이름 · 키링 기준 · 성별 애니 · 치마 · 헤어 서브 본. 단계형 세팅 툴(1 ~ 9단계), 몬스터 체급 규격, 앞뒤 규격 <code>Unity Z = −MaxY ÷ 100</code>. 펫 72종 하루에 일괄.</p></div>
+    <div class="card"><span class="tag">GSI · TBK · 2026.11</span><h4>분절 자동화 PSD → Max 리그</h4><p class="sm">먼저 원본을 셌다 — PSD 레이어 49%가 "레이어 N", 본 2,287노드 중 규칙과 맞는 것 42%. 규칙부터 만든 뒤 원화가 · 리깅 파트가 각자 쓰는 프로그램을 이틀 만에 0.4.1, 14항목 자동 검사.</p></div>
+  </div>
+  <div class="g3">
+    <figure><img src="img/hpbar_tool.jpg" alt="HP바 세팅 툴" loading="lazy" class="crop"><figcaption>HP바 툴 — PC 5 · 몬스터 37 · 보스 19 한 바닥선에서 일괄.</figcaption></figure>
+    <figure><video src="img/icon_capture.mp4" poster="img/icon_capture_poster.jpg" autoplay loop muted playsinline preload="metadata" class="crop" aria-label="장비 아이콘 캡처"></video><figcaption>아이콘 캡처 — 512 투명 배경, 같은 구도.</figcaption></figure>
+    <figure><img src="img/max_tool_tabs.jpg" alt="3ds Max 툴 탭" loading="lazy" class="crop"><figcaption>Max 툴 — 캐릭터 상태를 늘 위에.</figcaption></figure>
+  </div>
+  <div class="figs">
+    <div><b class="c">340 커밋</b><span>캐릭터 리소스 (파일 5,282개)</span></div>
+    <div><b>24 / 24</b><span>신작 펫 점검 · Skin 오류 0</span></div>
+    <div><b>27 · 11 · 801</b><span>스킬 · 상태 FX · 사운드 이식</span></div>
+  </div>
+  <p class="take">원본은 두고, <b>대상 규격으로 다시 조립하고, 단계마다 점검</b>한다.</p>
+</section>
+
+<div class="band"><section id="career">
+  <div class="head"><span class="k"><span class="pg">15</span>경력 · 기술</span><h2>캐릭터 모델러 → 그래픽 팀장(스타트업 15인 미만 팀) → TA</h2></div>
+  <div class="scroll"><table>
+    <thead><tr><th>기간</th><th>회사 · 자리</th><th>프로젝트 · 한 일</th></tr></thead>
+    <tbody>
+      <tr class="cur"><td class="when">2026.12 ~ 지금</td><td><b>엔픽셀</b> · TA</td><td>「이클립스 더 어웨이크닝」 — 약 100명 팀 · 아트 48명 · Unreal 5.6.1, 캐릭터 파이프라인 개선 · 캐릭터 마스터 셰이더 개선 · AI 파이프라인 개선 진행 중</td></tr>
+      <tr><td class="when">2026.06 ~ 2026.11</td><td><b>이엑스투게임즈</b> (엔픽셀에서 분사) · TA (1인)</td><td>GSI를 이어 가며 TBK(데스크톱 신작)를 병렬 진행 — GSI 액션 툴 · 셰이더 · 발열 · 용량 · 아트팀 AI 도입, 두 프로젝트 공용 툴 · 캐릭터 이관 · 분절 자동화</td></tr>
+      <tr><td class="when">2025.07 ~ 2026.05</td><td><b>엔픽셀</b> · TA (1인)</td><td><b>GSR</b>(서브컬처 3D RPG, 2025.07 ~ 2026.03) — 툰 셰이더 · 외곽선 · FX 마스터 셰이더 · 캐릭터 파이프라인 · 액션 프리뷰 · UE4 배경 포팅.<br><b>GSI</b>(키링키우기 · 모바일 2.5D 라이브, 2026.01 ~) — GSR과 병렬로 시작해 넘어감. 초기 팀 세팅이 잘못되어 있어 캐릭터 파이프라인부터 셰이더 · 최적화 · 아트 툴화까지 메인으로 다시 잡음</td></tr>
+      <tr><td class="when">2024.02 ~ 2025.06</td><td><b>스위드팩토리</b> · 그래픽 팀장 · TA<br><span class="sm mut">HNCSOFT 팀이 법인 이전 — 같은 팀</span></td><td>메인 프로젝트 「VIA」 — 3D SNS · 멀티플랫폼: 커스텀 셰이더, 얼굴 커스터마이징, 저용량 의상 변형, 팀원 5명</td></tr>
+      <tr><td class="when">2020.10 ~ 2024.02</td><td><b>HNCSOFT</b> · 그래픽 팀장</td><td>과학수사 VR · 교육 VR/AR 8종 · 인터랙션 미디어 · WebGL 메타버스 · 모바일 게임 — 실사 · 스타일라이즈 캐릭터 · 배경 · 셰이더 · 최적화</td></tr>
+      <tr><td class="when">2020.03 ~ 2020</td><td><b>미르4</b> · 외주 3D 아티스트</td><td>대형 MMORPG 「미르4」 캐릭터 · 의상 모델링 외주</td></tr>
+      <tr><td class="when">2013 ~ 2019</td><td>한성대학교</td><td>디지털아트 · 영상애니메이션 학사</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card">
+    <h4>강의 경력 (본업과 병행)</h4>
+    <div class="scroll"><table>
+      <tbody>
+        <tr><td class="when">2022.02 ~ 2025.04</td><td><b>SBS 게임아카데미</b> · 강사</td><td>퇴근 후 게임 그래픽 강의 3년 뒤 종료, 우수강사, 200명 이상 교육</td></tr>
+        <tr><td class="when">2024.06</td><td><b>공주대 문화재보존과학연구소</b></td><td>3D 스캔 데이터 → 게임엔진 최적화 교육 (리토폴로지 · 디시메이트 · 오토 리메시 · 베이킹)</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div class="card">
+    <h4>쓰는 도구</h4>
+    <p class="sm"><span class="pill">Unity · URP (주력, 6년)</span><span class="pill">Unreal 4 / 5 (VR 이관 · 머티리얼 · 지금 UE 5.6.1)</span><span class="pill">C#</span><span class="pill">HLSL · Shader Graph</span><span class="pill">UE Material</span><span class="pill">3ds Max · MaxScript</span><span class="pill">ZBrush · Maya · Substance · Marvelous</span><span class="pill">Blender (헤드리스 자동화)</span><span class="pill">Python · PowerShell · Node</span><span class="pill">ComfyUI · FLUX · TRELLIS</span><span class="pill">Claude Code · Codex · MCP</span><span class="pill">SVN · Git · Perforce</span></p>
+  </div>
+</section></div>
+<section id="art">
+  <div class="head"><span class="k"><span class="pg">16</span>아트 출신 — 실사부터 스타일라이즈까지 <span class="who d">직접</span></span>
+  <h2>직접 모델링하던 손이 셰이더와 툴의 기준이 된다</h2>
+  <p>3ds Max · ZBrush · Maya · Substance · Marvelous Designer로 캐릭터 · 의상 · 배경을 직접 만들었다. 실사 인물과 과학수사 VR, 교육 · 인터랙션 미디어의 시네마틱, 대형 MMORPG 「미르4」 캐릭터 · 의상 외주(2020)까지. 토폴로지 · 스키닝 · 페이셜 리그의 제약을 알기 때문에 셰이더 채널 규격과 툴 화면을 작업자 기준으로 정한다.</p></div>
+  <div class="kpi"><div><b>51종</b><span>과학수사 VR 혈흔</span></div><div><b>약 1/10</b><span>의상 변형 용량 (ColorMask)</span></div><div><b>8종</b><span>교육 VR / AR</span></div></div>
+
+  <h3>실사 인물</h3>
+  <div class="g4">
+    <figure><img src="img/old_18.jpg" alt="실사 남성 얼굴 두 점" loading="lazy" class="crop"><figcaption>실사 얼굴.</figcaption></figure>
+    <figure><img src="img/old_665.jpg" alt="실사 남성 캐릭터 여러 각도" loading="lazy" class="crop"><figcaption>실사 인물 — 여러 각도.</figcaption></figure>
+    <figure><img src="img/old_666.jpg" alt="ZBrush 스컬프트 얼굴과 상반신" loading="lazy" class="crop"><figcaption>ZBrush 스컬프트.</figcaption></figure>
+    <figure><img src="img/old_667.jpg" alt="실사 남성 가죽 재킷 렌더" loading="lazy" class="crop"><figcaption>의상 · 재질.</figcaption></figure>
+    <figure><img src="img/old_661.jpg" alt="실사 인물 전신과 얼굴" loading="lazy" class="crop"><figcaption>실사 전신.</figcaption></figure>
+    <figure><img src="img/old_662.jpg" alt="빨간 정장 실사 캐릭터 T포즈" loading="lazy" class="crop"><figcaption>게임용 실사 캐릭터.</figcaption></figure>
+    <figure><img src="img/old_675.jpg" alt="어두운 호텔 방 시네마틱 장면" loading="lazy" class="crop"><figcaption>시네마틱 장면.</figcaption></figure>
+    <figure><img src="img/old_655.jpg" alt="3D 스캔 석물 최적화" loading="lazy" class="crop"><figcaption>3D 스캔 → 게임 엔진 최적화.</figcaption></figure>
+  </div>
+
+  <article class="case">
+    <div class="txt">
+      <span class="tag">HNCSOFT · 그래픽 팀장 · 2020.10 ~ 2024.02</span>
+      <h3>과학수사 VR — 실사 환경과 혈흔 51종</h3>
+      <p>VR은 데칼 제약이 커서, 스캔 알파맵 기반 Blood Blend 셰이더로 혈흔 51종을 표현했다. 기기 성능에 맞춰 모듈형 환경 · 텍스처 제한 · 라이트 베이킹 · LOD · GPU 인스턴싱을 썼고, 캐릭터 · 환경 · 모션캡처 · FX · 제작 가이드까지 맡았다.</p>
+      <p class="sm mut">그 밖에: 교육용 VR/AR 8종, 이순신 · 인어공주 인터랙션 미디어(캐릭터 · 배경 · 시네마틱 · AR 표정 규격 52종), 해외 대학 교통교육 VR(Unreal 에셋 → Unity 변환), WebGL 메타버스(백화점 등), 모바일 게임 캐릭터 · 배경.</p>
+    </div>
+    <div class="g2" style="gap:10px">
+      <figure><img src="img/old_131.jpg" alt="과학수사 VR 실사 침실" loading="lazy" class="crop"><figcaption>실사 실내 환경.</figcaption></figure>
+      <figure><img src="img/old_176.jpg" alt="바닥 혈흔 셰이더" loading="lazy" class="crop"><figcaption>바닥 혈흔.</figcaption></figure>
+      <figure><img src="img/old_129.jpg" alt="과학수사 VR 야외 산" loading="lazy" class="crop"><figcaption>야외 현장.</figcaption></figure>
+      <figure><img src="img/old_30.jpg" alt="이순신 인터랙션 미디어 장면" loading="lazy" class="crop"><figcaption>이순신 인터랙션 미디어.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="case rev">
+    <div class="g2" style="gap:10px">
+      <figure><img src="img/old_15.jpg" alt="스타일라이즈 아이 방 환경" loading="lazy" class="crop"><figcaption>스타일라이즈 환경.</figcaption></figure>
+      <figure><img src="img/old_494.jpg" alt="스타일라이즈 캐릭터 세 명" loading="lazy" class="crop"><figcaption>캐릭터.</figcaption></figure>
+      <figure><img src="img/old_80.jpg" alt="얼굴 커스터마이징 본 리그" loading="lazy" class="crop"><figcaption>얼굴 본 + 블렌드셰이프.</figcaption></figure>
+      <figure><img src="img/old_618.jpg" alt="ColorMask 디테일 타일 가방 변형" loading="lazy" class="crop"><figcaption>ColorMask + Detail Tile 변형.</figcaption></figure>
+    </div>
+    <div class="txt">
+      <span class="tag">스위드팩토리 · 「VIA」 · 그래픽 팀장 · TA · 2024.02 ~ 2025.06</span>
+      <h3>3D SNS — 커스터마이징과 저용량 변형</h3>
+      <ul class="sm">
+        <li>스타일라이즈 툰 · 캐릭터 커스텀 셰이더(SSS · 림 · 그림자 자체 조명).</li>
+        <li>얼굴 본 + 블렌드셰이프 커스터마이징 — 눈 · 눈썹 · 코 · 귀 · 피부색 · 의상 슬라이더를 서버 저장 수치(0 ~ 100 정수)로 백엔드와 같이 설계.</li>
+        <li>ColorMask + Detail Alpha Tile로 저용량 의상 · 소품 변형 — 해당 사례 용량 약 1/10 · 제작 시간 약 1/5.</li>
+        <li>그래픽 팀원 5명 관리, 외주 · 제작 문서 관리.</li>
+      </ul>
+    </div>
+  </article>
+  <p class="take">직접 만들어 봤기에 <b>작업자 기준으로 규격을 정한다</b>.</p>
+</section>
+
+<!-- 부록 -->
+<section id="appx" class="appx">
+  <div class="head"><span class="k">부록 — 본문의 근거 자료</span>
+  <h2>회사 운영 상세 · TA 위키 · PSM 게임 · 3D 에셋 · 운영 문서</h2>
+  <p>본문을 받치는 상세 자료다. 앞쪽은 회사 AI 운영 · 위키, 뒤쪽은 개인 프로젝트 PSM. 컨셉 그림은 AI(GPT · 로컬 FLUX)로 뽑고 방향 · 선별 · 수정 지시와 룩 판정은 내가 했다 <span class="who g">AI 생성 → 직접 판정</span>. 그림을 누르면 원본 크기로 열린다.</p></div>
+  <div class="figs">
+    <div><b class="c">179편</b><span>TechMD 규칙 문서 (GSI 156 · TBK 23)</span></div>
+    <div><b>175 / 179</b><span>머리말(frontmatter) 갖춘 문서</span></div>
+    <div><b>ps1 7개 · 3,871줄</b><span>AI 보고 자동화 스크립트</span></div>
+    <div><b>예약 3개</b><span>작업자 PC 금 18:00 · TA PC 월 10:30</span></div>
+    <div><b>268편 · 커밋 202</b><span>TA 위키 (참고 문헌 · 사본 제외)</span></div>
+  </div>
+
+  <h3>부록 · 규칙 문서 볼트 — GSI · TBK 아트팀 TechMD (Obsidian + SVN) <span class="who d">직접</span></h3>
+  <div class="g2">
+    <div class="card">
+<pre>099. TechMD  (GSI · 156편)          099. TechMD_TBK  (TBK · 23편)
+├ 00_ProjectKK 개요   ← 시작          ├ 00_ProjectTBK 개요  ← 시작
+├ AI/          6  첫 시작 · 공통 규칙  ├ AI/         5
+│               · 11 UI · 12 FX · 13 캐릭터
+├ AIReport/   25  주간 · 월간 보고     ├ Character/  4  펫 번호표
+├ Character/  12  Rules · Tool 01~07   ├ FX/         3
+├ FX/          7  Rules · Tool         ├ TA/         4
+├ Max/Script/  4  GSI/ · TBK/ 규칙     ├ UI/         6  UI 제작 가이드
+├ Optimize/   10  발열 1차 · 2차       └ Common/        개발 요청서
+├ RND/        18  GSI · TBK 공용
+├ Shader · Texture · TA/Rules · 이슈
+└ UI/         65  공용 규칙 00~15 · Font · Material
+                  · 작업자 폴더 (TBK UI 35편 포함)</pre>
+      <p class="sm mut">TBK 볼트는 GSI 구조를 그대로 따르고, 두 프로젝트가 같이 쓰는 문서(RND · Max 규칙 · TBK UI 작업)는 GSI 볼트 한 곳에 둔다.</p>
+    </div>
+    <div class="card">
+      <h4>볼트 규칙</h4>
+      <ul class="sm">
+        <li><b>머리말 7키</b> — title · tags · owner · author · status · updated · version. AI가 쓴 문서는 <code>author: Claude … / 검토 필요</code>, TA가 검토 뒤 커밋.</li>
+        <li><b>번호 = 읽는 순서</b> — 00_ 시작점, AI 폴더는 00~02 공통 · 11~ 분야별, 작업자 폴더는 01_ 작업 흐름 · 02_~ 작업 기록.</li>
+        <li><b>우선순위</b> — 작업자 지시 › 요청서 › 규칙 문서 › 툴 코드 › 현행 패턴. 문서와 TA 툴 코드가 다르면 툴 코드가 최신 (Rules · Tool 문서 20여 곳 머리에 명시).</li>
+        <li><b>툴을 고치면 같은 작업에서 문서도</b> 고친다. 공용 규칙은 TA만 바꾸고, 작업자와 AI는 "공통 반영 제안"으로 남긴다.</li>
+        <li>볼트 안 파일 이름 중복 금지(링크가 이름만 봄), 제목에 [ ] 금지.</li>
+        <li>시작 문서 첫 줄 — "AI로 작업한다면 분야와 상관없이 00_AI 첫 시작 가이드부터".</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>부록 · AI 자동 리포트 — 사람 손 없이 매주 나오게 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></h3>
+  <div class="g2">
+    <div class="card">
+      <h4>나오기까지</h4>
+      <ol class="steps">
+        <li><span>작업 중 AI가 작업 단위마다 <code>[작업 완료]</code> 기록 줄을 남긴다.</span></li>
+        <li><span><b>금 18:00</b> 작업자 PC 예약이 Claude Code · Codex 세션 기록, git 커밋, MCP 호출을 읽어 <code>&lt;파트&gt;/&lt;금요일&gt;_보고서.md</code>를 만든다. 숫자 칸은 스크립트가, 서술 칸은 그 PC의 Claude(안 되면 Codex)가 초안. 끝나면 알림이 뜨고 보고서가 열린다.</span></li>
+        <li><span>작업자는 틀린 곳만 고치고 <code>status: 완료</code>로 SVN 커밋. 체감 평가(빨라졌나 · 품질 5점)는 이름 없는 페이지에서 선택으로.</span></li>
+        <li><span><b>월 10:30</b> TA PC 예약이 SVN을 받아 분야별로 집계 → 주간 종합 MD · HTML · PDF · data.json, 파트별 진행 HTML, 쉽게 읽는 해설까지.</span></li>
+        <li><span>15일 근처 월요일엔 월간 종합, 2~3주차 종합엔 "다음에 추가할 데이터" 절이 자동으로 붙는다.</span></li>
+      </ol>
+    </div>
+    <div class="card">
+      <h4>스크립트와 예약</h4>
+      <div class="scroll"><table>
+        <thead><tr><th>스크립트</th><th>줄</th><th>하는 일</th></tr></thead>
+        <tbody>
+          <tr><td>New-AIReport</td><td>966</td><td>작업자 PC 주간 보고서</td></tr>
+          <tr><td>New-AIWeeklySummary</td><td>1,733</td><td>주간 종합 · 파트별 HTML</td></tr>
+          <tr><td>New-AIMonthlySummary</td><td>715</td><td>월간 종합</td></tr>
+          <tr><td>Register-AIReportTask · SummaryTask</td><td>128</td><td>스케줄러 등록 (실패 시 15분 뒤 2번 더)</td></tr>
+          <tr><td>Setup-AIReport + .bat</td><td>119</td><td>더블클릭 설치 · 제거</td></tr>
+          <tr><td>AIReport-SaveHelper</td><td>210</td><td>체감 평가 저장 (127.0.0.1만)</td></tr>
+        </tbody></table></div>
+      <h4 style="margin-top:6px">지표 원칙</h4>
+      <ul class="sm">
+        <li>두 축만 — <b>생산성</b>(작업 단위 · 반영 · AI가 움직인 것)과 <b>파이프라인</b>(검증 통과 · 다시 쓸 자산 · 규칙으로 해결 · 원인 태그 · 재요청). 합친 점수는 만들지 않는다.</li>
+        <li>AI 추정 속도 · 그림 품질은 근거가 약해 뺐고, 작업자가 직접 매긴 체감만 따로 싣는다.</li>
+        <li>개인 평가 · 비교 · 근태에 쓰지 않는다. 종합은 분야 단위, AI에 보낼 땐 이름을 "&lt;분야&gt; 작업자"로. 대화 원문 · 토큰 · 시간대는 지표가 아니다.</li>
+        <li>바꾼 것은 "데이터 개선 기록"에 날짜별로 (17줄).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="g2">
+    <figure><a href="img/rep_parts.jpg" target="_blank" rel="noopener"><img src="img/rep_parts.jpg" alt="주간 종합 · 파트별 진행 — 체감 43 / 53 평가, 검증 실패 0, 다음 주 TA 할 일까지" loading="lazy"></a><figcaption>주간 종합 · 파트별 진행 — 체감 43 / 53 평가, 검증 실패 0, 다음 주 TA 할 일까지</figcaption></figure>
+    <figure><a href="img/rep_easy.jpg" target="_blank" rel="noopener"><img src="img/rep_easy.jpg" alt="쉽게 읽는 해설 — 같은 숫자를 비전공자도 읽게, 원인 태그는 사람이 아니라 규칙 · 도구 · 환경 쪽으로" loading="lazy"></a><figcaption>쉽게 읽는 해설 — 같은 숫자를 비전공자도 읽게, 원인 태그는 사람이 아니라 규칙 · 도구 · 환경 쪽으로</figcaption></figure>
+  </div>
+  <div class="g2">
+    <figure><a href="img/rep_weekly.jpg" target="_blank" rel="noopener"><img src="img/rep_weekly.jpg" alt="주간 종합 본문 (MD · HTML · PDF 같은 내용)" loading="lazy"></a><figcaption>주간 종합 본문 (MD · HTML · PDF 같은 내용)</figcaption></figure>
+    <figure><a href="img/rep_monthly.jpg" target="_blank" rel="noopener"><img src="img/rep_monthly.jpg" alt="2026.11 AI 성과 보고 — 2주 요청 1,233 · Unity 명령 822" loading="lazy"></a><figcaption>2026.11 AI 성과 보고 — 2주 요청 1,233 · Unity 명령 822</figcaption></figure>
+  </div>
+
+  <h3>부록 · GSI · TBK 병렬 운영 — 규격 문서와 개발 요청서 <span class="who d">직접</span></h3>
+  <div class="g2">
+    <div class="card">
+      <div class="scroll"><table>
+        <thead><tr><th></th><th>GSI</th><th>TBK</th><th>GSR</th></tr></thead>
+        <tbody>
+          <tr><td>엔진</td><td>Unity 6000.4 · URP 17.4</td><td>Unity 6000.5 · URP 17.5</td><td>Unity 6000.0 · URP 17.0</td></tr>
+          <tr><td>렌더러</td><td>Renderer2D 하나, 그림자 · 뎁스 끔</td><td>Mobile Forward · PC Forward+</td><td>Forward+</td></tr>
+          <tr><td>형태</td><td>2.5D Unlit, 몬스터 빌보드</td><td>2.5D, 셰이더 대부분 GSI 공용</td><td>3D 툰 턴제</td></tr>
+          <tr><td>플랫폼</td><td>모바일 세로 · Vulkan → GLES3 · S22 기준</td><td>Windows 투명 · 항상 위 창 · D3D11</td><td>모바일 가로</td></tr>
+          <tr><td>툴 규칙</td><td>사본 22</td><td>사본 15</td><td>코드에서 값 읽음</td></tr>
+        </tbody></table></div>
+      <p class="sm mut">세 프로젝트 규격을 설정 파일 · 툴 코드에서 직접 읽어 한 틀로 정리했다. 같은 값은 GSI를 보고, TBK 문서엔 다른 값만 쓴다.</p>
+    </div>
+    <figure><a href="img/tbk_fx_request.jpg" target="_blank" rel="noopener"><img src="img/tbk_fx_request.jpg" alt="TBK FX 연출 사전 개발 요청서 — 기획 · 개발 · TA 칸을 나눈 흐름도, GSI 방식(Renderer 안 FX 소켓)을 TBK 구조에 맞춰 옮김" loading="lazy"></a><figcaption>TBK FX 연출 사전 개발 요청서 — 기획 · 개발 · TA 칸을 나눈 흐름도, GSI 방식(Renderer 안 FX 소켓)을 TBK 구조에 맞춰 옮김</figcaption></figure>
+  </div>
+  <h3>부록 · TA_PipeLine — 엔진 공통 TA 위키 (개인, Git) <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></h3>
+  <div class="g2">
+    <div class="card">
+      <div class="scroll"><table>
+        <thead><tr><th>폴더</th><th>md</th><th>역할</th></tr></thead>
+        <tbody>
+          <tr><td>Playbook</td><td>6</td><td>새 팀에 가서 할 일 · 정할 것 · 미팅 질문</td></tr>
+          <tr><td>Core</td><td>6</td><td>좌표계 · 노말 · 색 공간, 라이팅 공식, SDF</td></tr>
+          <tr><td>Flows</td><td>31</td><td>엔진 무관 공통 플로우 — AI · 애니 · 최적화 · 파이프라인 · 셰이더 · 툴</td></tr>
+          <tr><td>Unity / Unreal</td><td>25 / 46</td><td>엔진별 방법, UE 5.6.1 기초 · 전환 체크리스트</td></tr>
+          <tr><td>Projects</td><td>규격 3</td><td>GSI · TBK · GSR 규격 + 새 프로젝트 세팅 가이드</td></tr>
+          <tr><td>RND</td><td>55</td><td>ComfyUI 10 · 3D R&amp;D 41</td></tr>
+          <tr><td>Tools</td><td>21</td><td>복사해 쓰는 키트 — md 점검 · 리포트 빌드 · 발열 측정 · 언리얼 MCP</td></tr>
+          <tr><td>Catalog</td><td>10</td><td>셰이더 · 툴 · 파이프라인 카탈로그 (json이 원본, MD는 생성물)</td></tr>
+        </tbody></table></div>
+    </div>
+    <div class="card">
+      <h4>위키 운영</h4>
+      <ul class="sm">
+        <li>원칙과 절차(공통 플로우)를 떼어 내고 엔진별 방법을 따로 쓴다 — 회사가 바뀌어도 플로우는 그대로, 대응표만 새로.</li>
+        <li>프로젝트 값은 "왜 그렇게 정했나"의 사례로만. 새 팀 규칙이 있으면 그쪽이 먼저.</li>
+        <li>머리말 필수 5키 · status 고정값 7개(초안 · 검토 · 확정 · 보류 · 기록 · 사본 · 생성), "확정"은 나만 바꾼다.</li>
+        <li>점검 스크립트 3종(check_links · check_meta · check_text)과 HTML 문서함 빌드(build_site.py, 표준 라이브러리만)로 검색 · 필터 되는 사이트를 만든다.</li>
+      </ul>
+    </div>
+  </div>
+  <h3>부록 · 게임 — 컨셉 보드의 내용</h3>
+  <div class="g3">
+    <div class="card"><span class="tag">한 줄</span><h4>서울 생활형 미스터리 익스트랙션 RPG</h4><p class="sm">"낮에는 서울에서 살아가고, 밤에는 사라질 세계에서 살아 돌아온다." 싱글 · PC · Unity 6 URP · 1인 개발.</p></div>
+    <div class="card"><span class="tag">장르</span><h4>네 가지를 한 판에</h4><p class="sm">3인칭 오픈 필드 + 쿼터뷰 그리드 전술 전투 + 탈출형 파밍 던전 + 서울 생활 시뮬. 성장 7 : 머무름 3.</p></div>
+    <div class="card"><span class="tag">세계 규칙</span><h4>찍으면 굳는 세계</h4><p class="sm">이상한 것은 폰으로 찍어야 정체가 정해지고, 정해져야 싸우거나 가질 수 있다. 코드 조각을 모아 다음 세계로 가는 주소를 완성하는 거대한 방탈출.</p></div>
+    <div class="card"><span class="tag">공간</span><h4>해방촌 오거리 + 한강</h4><p class="sm">거점(밝고 안전) → 필드 → 던전 · 보스, 공간 세 가지. 첫 지역 = 오거리 거점 + 둘레 8칸, 길목으로 걸어서 이어지는 월드.</p></div>
+    <div class="card"><span class="tag">루프</span><h4>알바 → 출근 → 던전 → 정산</h4><p class="sm">동네 부탁 · 알바로 돈 → 출근 준비 → 흔들리는 편의점 던전 탐색 · 그리드 전투 → 더 들어갈지 비상구로 나갈지 → 정산 · 가게 · 성장.</p></div>
+    <div class="card"><span class="tag">무기</span><h4>리클레임드 기어</h4><p class="sm">생활용품을 개조한 모듈 무기. 베이스 4종 + 파츠 조합, 등급별 마모, 무게별 든 자세, 스킬 5번 = 무기 기술.</p></div>
+  </div>
+
+  <h3>부록 · 게임 화면 컨셉 — 장면별 U01 ~ U12</h3>
+  <p class="sm mut">기획서의 장면마다 "실제 게임이면 이렇게 보인다"를 한 장씩. 이 그림이 UI · 배경 · 조명 작업의 기준이 된다.</p>
+  <div class="g2">
+    <figure><a href="img/psm_uc_U09.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U09.jpg" alt="U09 전투 — 쿼터뷰 그리드" loading="lazy"></a><figcaption>U09 전투 — 쿼터뷰 그리드</figcaption></figure>
+    <figure><a href="img/psm_uc_U08.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U08.jpg" alt="U08 던전 탐색" loading="lazy"></a><figcaption>U08 던전 탐색</figcaption></figure>
+    <figure><a href="img/psm_uc_U10.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U10.jpg" alt="U10 관문 보스" loading="lazy"></a><figcaption>U10 관문 보스</figcaption></figure>
+    <figure><a href="img/psm_uc_U06.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U06.jpg" alt="U06 거점 농구 반코트" loading="lazy"></a><figcaption>U06 거점 농구 반코트</figcaption></figure>
+  </div>
+  <div class="g3">
+    <figure><a href="img/psm_uc_U01a.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U01a.jpg" alt="U01a 타이틀" loading="lazy"></a><figcaption>U01a 타이틀</figcaption></figure>
+    <figure><a href="img/psm_uc_U02.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U02.jpg" alt="U02 거점 HUD" loading="lazy"></a><figcaption>U02 거점 HUD</figcaption></figure>
+    <figure><a href="img/psm_uc_U03a.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U03a.jpg" alt="U03a 폰" loading="lazy"></a><figcaption>U03a 폰</figcaption></figure>
+    <figure><a href="img/psm_uc_U03b.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U03b.jpg" alt="U03b 큰 지도" loading="lazy"></a><figcaption>U03b 큰 지도</figcaption></figure>
+    <figure><a href="img/psm_uc_U04a.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U04a.jpg" alt="U04a 가방 · 장비" loading="lazy"></a><figcaption>U04a 가방 · 장비</figcaption></figure>
+    <figure><a href="img/psm_uc_U04b.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U04b.jpg" alt="U04b 스킬" loading="lazy"></a><figcaption>U04b 스킬</figcaption></figure>
+    <figure><a href="img/psm_uc_U05.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U05.jpg" alt="U05 가게" loading="lazy"></a><figcaption>U05 가게</figcaption></figure>
+    <figure><a href="img/psm_uc_U05b.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U05b.jpg" alt="U05b 가게 — 돈 부족" loading="lazy"></a><figcaption>U05b 가게 — 돈 부족</figcaption></figure>
+    <figure><a href="img/psm_uc_U07.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U07.jpg" alt="U07 출근 준비" loading="lazy"></a><figcaption>U07 출근 준비</figcaption></figure>
+    <figure><a href="img/psm_uc_U11a.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U11a.jpg" alt="U11a 비상구" loading="lazy"></a><figcaption>U11a 비상구</figcaption></figure>
+    <figure><a href="img/psm_uc_U11b.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U11b.jpg" alt="U11b 정산" loading="lazy"></a><figcaption>U11b 정산</figcaption></figure>
+    <figure><a href="img/psm_uc_U12.jpg" target="_blank" rel="noopener"><img src="img/psm_uc_U12.jpg" alt="U12 대화" loading="lazy"></a><figcaption>U12 대화</figcaption></figure>
+  </div>
+
+  <h3>부록 · UI/UX — 컨셉 → 와이어 → Unity 인게임</h3>
+  <p class="sm mut">PC · 콘솔급 크기(본문 16 ~ 20px, 화면 70%는 게임), 검정 판 · 흰 글씨 · 바이올렛 → 핑크 강조, 돈 부족은 코랄 레드. 레퍼런스를 근거로 덜어내고 UX부터 확인.</p>
+  <div class="g2">
+    <figure><a href="img/psm_ui_style.jpg" target="_blank" rel="noopener"><img src="img/psm_ui_style.jpg" alt="UI 스타일 가이드 — 색 · 버튼 · 글자 토큰" loading="lazy"></a><figcaption>UI 스타일 가이드 — 색 · 버튼 · 글자 토큰</figcaption></figure>
+    <figure><a href="img/psm_ui_wire09.jpg" target="_blank" rel="noopener"><img src="img/psm_ui_wire09.jpg" alt="U09 전투 — 지금 화면 vs 와이어프레임" loading="lazy"></a><figcaption>U09 전투 — 지금 화면 vs 와이어프레임</figcaption></figure>
+  </div>
+  <div class="g3">
+    <figure><a href="img/psm_ui_03b_map.jpg" target="_blank" rel="noopener"><img src="img/psm_ui_03b_map.jpg" alt="인게임 — 큰 지도" loading="lazy"></a><figcaption>인게임 — 큰 지도</figcaption></figure>
+    <figure><a href="img/psm_ui_04b_skill.jpg" target="_blank" rel="noopener"><img src="img/psm_ui_04b_skill.jpg" alt="인게임 — 스킬" loading="lazy"></a><figcaption>인게임 — 스킬</figcaption></figure>
+    <figure><a href="img/psm_ui_05_shop.jpg" target="_blank" rel="noopener"><img src="img/psm_ui_05_shop.jpg" alt="인게임 — 가게" loading="lazy"></a><figcaption>인게임 — 가게</figcaption></figure>
+    <figure><a href="img/psm_ui_07_prep.jpg" target="_blank" rel="noopener"><img src="img/psm_ui_07_prep.jpg" alt="인게임 — 출근 준비" loading="lazy"></a><figcaption>인게임 — 출근 준비</figcaption></figure>
+    <figure><a href="img/psm_ui_09_battle.jpg" target="_blank" rel="noopener"><img src="img/psm_ui_09_battle.jpg" alt="인게임 — 그리드 전투" loading="lazy"></a><figcaption>인게임 — 그리드 전투</figcaption></figure>
+    <figure><a href="img/psm_ui_11b_result.jpg" target="_blank" rel="noopener"><img src="img/psm_ui_11b_result.jpg" alt="인게임 — 정산" loading="lazy"></a><figcaption>인게임 — 정산</figcaption></figure>
+  </div>
+  
+  <h3>부록 · 무기 컨셉 — 리클레임드 기어</h3>
+  <div class="g3">
+    <figure><a href="img/psm_wp_sheet1.jpg" target="_blank" rel="noopener"><img src="img/psm_wp_sheet1.jpg" alt="무기 컨셉 시트" loading="lazy"></a><figcaption>무기 컨셉 시트</figcaption></figure>
+    <figure><a href="img/psm_wp_evo.jpg" target="_blank" rel="noopener"><img src="img/psm_wp_evo.jpg" alt="무기 진화 보드" loading="lazy"></a><figcaption>무기 진화 보드</figcaption></figure>
+    <figure><a href="img/psm_wp_fish.jpg" target="_blank" rel="noopener"><img src="img/psm_wp_fish.jpg" alt="물고기 창 4단계 업그레이드" loading="lazy"></a><figcaption>물고기 창 4단계 업그레이드</figcaption></figure>
+    <figure><a href="img/psm_wp_module.jpg" target="_blank" rel="noopener"><img src="img/psm_wp_module.jpg" alt="모듈 조합 구조" loading="lazy"></a><figcaption>모듈 조합 구조</figcaption></figure>
+    <figure><a href="img/psm_wp_parts.jpg" target="_blank" rel="noopener"><img src="img/psm_wp_parts.jpg" alt="파츠 라이브러리" loading="lazy"></a><figcaption>파츠 라이브러리</figcaption></figure>
+    <figure><a href="img/psm_wp_pose.jpg" target="_blank" rel="noopener"><img src="img/psm_wp_pose.jpg" alt="무게별 든 자세" loading="lazy"></a><figcaption>무게별 든 자세</figcaption></figure>
+  </div>
+  <h3>부록 · 3D 에셋 — 몬스터 · 리깅 · 애니</h3>
+  <div class="g2">
+      <figure><a href="img/a3_mon_high16.jpg" target="_blank" rel="noopener"><img src="img/a3_mon_high16.jpg" alt="몬스터 하이폴리 16종 — 이름 · 키 · 판정과 부품 색" loading="lazy"></a><figcaption>몬스터 하이폴리 16종 — 이름 · 키 · 판정과 부품 색</figcaption></figure>
+      <figure><a href="img/a3_golem_anim10.mp4" target="_blank" rel="noopener"><video src="img/a3_golem_anim10.mp4" poster="img/a3_golem_anim10_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="쓰레기 골렘 — 텍스트 → 모션 애니 10종"></video></a><figcaption>쓰레기 골렘 — 텍스트 → 모션 애니 10종</figcaption></figure>
+      <figure><a href="img/a3_mon_retopo.jpg" target="_blank" rel="noopener"><img src="img/a3_mon_retopo.jpg" alt="같은 몬스터 — 감면 / AutoRemesher / QuadriFlow 리토포 비교" loading="lazy"></a><figcaption>같은 몬스터 — 감면 / AutoRemesher / QuadriFlow 리토포 비교</figcaption></figure>
+      <figure><a href="img/a3_boss_002.jpg" target="_blank" rel="noopener"><img src="img/a3_boss_002.jpg" alt="보스 컨셉 입력에서 하이와 로우, 와이어까지" loading="lazy"></a><figcaption>보스 — 컨셉 입력 → 하이(TRELLIS 30만) → 로우 15,000 트라이 · UV · 리베이크, 전체 후공정 57초</figcaption></figure>
+    </div>
+
+  <h3>부록 · 3D 에셋 — 배경 소품 74 · 무기</h3>
+  <div class="g3">
+      <figure><a href="img/a3_prop_g01.jpg" target="_blank" rel="noopener"><img src="img/a3_prop_g01.jpg" alt="소품 일괄 시트 — 입력 사진 + 4뷰, 실제 크기 · 8,000 트라이 · 검사 PASS · 시간 · VRAM" loading="lazy"></a><figcaption>소품 일괄 시트 — 입력 사진 + 4뷰, 실제 크기 · 8,000 트라이 · 검사 PASS · 시간 · VRAM</figcaption></figure>
+      <figure><a href="img/a3_prop_g07.jpg" target="_blank" rel="noopener"><img src="img/a3_prop_g07.jpg" alt="소품 일괄 시트 — 가구 · 가전" loading="lazy"></a><figcaption>소품 일괄 시트 — 가구 · 가전</figcaption></figure>
+      <figure><a href="img/a3_cmp_drum.jpg" target="_blank" rel="noopener"><img src="img/a3_cmp_drum.jpg" alt="Unity 반입 — URP Lit / 프로젝트 셰이더 / 톤 처리 비교" loading="lazy"></a><figcaption>Unity 반입 — URP Lit / 프로젝트 셰이더 / 톤 처리 비교</figcaption></figure>
+      <figure><a href="img/a3_w02_airgun.jpg" target="_blank" rel="noopener"><img src="img/a3_w02_airgun.jpg" alt="공기총 — 한 장에서 로우 FBX + PBR (생성 198초)" loading="lazy"></a><figcaption>공기총 — 한 장에서 로우 FBX + PBR (생성 198초)</figcaption></figure>
+      <figure><a href="img/a3_w01_rebake.jpg" target="_blank" rel="noopener"><img src="img/a3_w01_rebake.jpg" alt="도끼 — 하이 → 로우 11,624 트라이 리베이크" loading="lazy"></a><figcaption>도끼 — 하이 → 로우 11,624 트라이 리베이크</figcaption></figure>
+      <figure><a href="img/a3_w01_parts.jpg" target="_blank" rel="noopener"><img src="img/a3_w01_parts.jpg" alt="무기 부품 3개 생성 → 자동 조립" loading="lazy"></a><figcaption>무기 부품 3개 생성 → 자동 조립</figcaption></figure>
+      <figure><a href="img/a3_cmp_gun.jpg" target="_blank" rel="noopener"><img src="img/a3_cmp_gun.jpg" alt="무기 Unity 셰이더 비교" loading="lazy"></a><figcaption>무기 Unity 셰이더 비교</figcaption></figure>
+    </div>
+
+  <h3>부록 · 3D 에셋 — 건물 · 편의점 킷 · 주인공</h3>
+  <div class="g3">
+      <figure><a href="img/a3_bld04.jpg" target="_blank" rel="noopener"><img src="img/a3_bld04.jpg" alt="상가 건물 — 하이 vs 로우 · 모듈" loading="lazy"></a><figcaption>상가 건물 — 하이 vs 로우 · 모듈</figcaption></figure>
+      <figure><a href="img/a3_b01_uv.jpg" target="_blank" rel="noopener"><img src="img/a3_b01_uv.jpg" alt="상가주택 — UV 각도 / 심 두 방식 비교" loading="lazy"></a><figcaption>상가주택 — UV 각도 / 심 두 방식 비교</figcaption></figure>
+      <figure><a href="img/a3_store_asm.jpg" target="_blank" rel="noopener"><img src="img/a3_store_asm.jpg" alt="편의점 소품 조립 세트" loading="lazy"></a><figcaption>편의점 소품 조립 세트</figcaption></figure>
+      <figure><a href="img/a3_store_qa.jpg" target="_blank" rel="noopener"><img src="img/a3_store_qa.jpg" alt="편의점 소품 QA — 텍스처와 흰 모델" loading="lazy"></a><figcaption>편의점 소품 QA — 텍스처와 흰 모델</figcaption></figure>
+      <figure><a href="img/a3_interior.jpg" target="_blank" rel="noopener"><img src="img/a3_interior.jpg" alt="가짜 실내(인테리어 매핑) 창 모아보기" loading="lazy"></a><figcaption>가짜 실내(인테리어 매핑) 창 모아보기</figcaption></figure>
+      <figure><a href="img/a3_pc_trellis.jpg" target="_blank" rel="noopener"><img src="img/a3_pc_trellis.jpg" alt="주인공 초벌 — TRELLIS 2분 51초 → 로우 · UV" loading="lazy"></a><figcaption>주인공 초벌 — TRELLIS 2분 51초 → 로우 · UV</figcaption></figure>
+    </div>
+
+  <h3>부록 · 3D 에셋 — 배경 컨셉 → 조립 킷 3D</h3>
+  <div class="g2">
+    <figure><a href="img/a3_kit_wall_in.jpg" target="_blank" rel="noopener"><img src="img/a3_kit_wall_in.jpg" alt="오거리 광장 벽 모듈 — 3D 입력 그림" loading="lazy"></a><figcaption>오거리 광장 벽 모듈 — 3D 입력 그림</figcaption></figure>
+    <figure><a href="img/a3_kit_low_all.jpg" target="_blank" rel="noopener"><img src="img/a3_kit_low_all.jpg" alt="오거리 조립 킷 로우 3D 모아보기" loading="lazy"></a><figcaption>오거리 조립 킷 로우 3D 모아보기</figcaption></figure>
+  </div>
+  <div class="g3 tallcap">
+    <figure><a href="img/a3_kit_flow_fix.jpg" target="_blank" rel="noopener"><img src="img/a3_kit_flow_fix.jpg" alt="입력 그림 수정 전 · 후" loading="lazy"></a><figcaption>입력 그림 수정 전 · 후</figcaption></figure>
+    <figure><a href="img/a3_kit_flow_qa.jpg" target="_blank" rel="noopener"><img src="img/a3_kit_flow_qa.jpg" alt="수정본 로우 QA — 텍스처 / 흰 모델" loading="lazy"></a><figcaption>수정본 로우 QA — 텍스처 / 흰 모델</figcaption></figure>
+    <figure><a href="img/a3_court_in.jpg" target="_blank" rel="noopener"><img src="img/a3_court_in.jpg" alt="거점 농구 반코트 킷" loading="lazy"></a><figcaption>거점 농구 반코트 킷</figcaption></figure>
+  </div>
+  <div class="g3 tallcap">
+    <figure><a href="img/a3_dungeon_overview.jpg" target="_blank" rel="noopener"><img src="img/a3_dungeon_overview.jpg" alt="편의점 던전 에셋 오버뷰" loading="lazy"></a><figcaption>편의점 던전 에셋 오버뷰</figcaption></figure>
+    <figure><a href="img/a3_qa_kit_a.jpg" target="_blank" rel="noopener"><img src="img/a3_qa_kit_a.jpg" alt="킷 QA 시트 — 텍스처 · 흰 모델" loading="lazy"></a><figcaption>킷 QA 시트 — 텍스처 · 흰 모델</figcaption></figure>
+    <figure><a href="img/a3_qa_bld04.jpg" target="_blank" rel="noopener"><img src="img/a3_qa_bld04.jpg" alt="아파트 · BLD04 QA" loading="lazy"></a><figcaption>아파트 · BLD04 QA</figcaption></figure>
+  </div>
+  <h3>부록 · 캐릭터 · 무기 컨셉</h3>
+  <div class="g3">
+      <figure><a href="img/c_ch_s42_pc_3view.jpg" target="_blank" rel="noopener"><img src="img/c_ch_s42_pc_3view.jpg" alt="주인공 3면" loading="lazy"></a><figcaption>주인공 3면</figcaption></figure>
+      <figure><a href="img/c_ch_s38_pc_standard.jpg" target="_blank" rel="noopener"><img src="img/c_ch_s38_pc_standard.jpg" alt="주인공 기준 그림" loading="lazy"></a><figcaption>주인공 기준 그림</figcaption></figure>
+      <figure><a href="img/c_ch_n_A_ratio.jpg" target="_blank" rel="noopener"><img src="img/c_ch_n_A_ratio.jpg" alt="등신 비교 4.5 ~ 6" loading="lazy"></a><figcaption>등신 비교 4.5 ~ 6</figcaption></figure>
+      <figure><a href="img/c_ch_n_E_face4.jpg" target="_blank" rel="noopener"><img src="img/c_ch_n_E_face4.jpg" alt="얼굴 후보 넷" loading="lazy"></a><figcaption>얼굴 후보 넷</figcaption></figure>
+      <figure><a href="img/c_ch_s32_outfit_gpt.jpg" target="_blank" rel="noopener"><img src="img/c_ch_s32_outfit_gpt.jpg" alt="의상 세트" loading="lazy"></a><figcaption>의상 세트</figcaption></figure>
+      <figure><a href="img/c_ch_s33_sheet_r5.jpg" target="_blank" rel="noopener"><img src="img/c_ch_s33_sheet_r5.jpg" alt="표정 · 의상 시트" loading="lazy"></a><figcaption>표정 · 의상 시트</figcaption></figure>
+      <figure><a href="img/c_ch_n_C_npc8.jpg" target="_blank" rel="noopener"><img src="img/c_ch_n_C_npc8.jpg" alt="NPC 8" loading="lazy"></a><figcaption>NPC 8</figcaption></figure>
+      <figure><a href="img/c_ch_n_D_rivals.jpg" target="_blank" rel="noopener"><img src="img/c_ch_n_D_rivals.jpg" alt="라이벌" loading="lazy"></a><figcaption>라이벌</figcaption></figure>
+      <figure><a href="img/c_ch_w_special.jpg" target="_blank" rel="noopener"><img src="img/c_ch_w_special.jpg" alt="생활용품 무기" loading="lazy"></a><figcaption>생활용품 무기</figcaption></figure>
+      <figure><a href="img/c_ch_w_hold5.jpg" target="_blank" rel="noopener"><img src="img/c_ch_w_hold5.jpg" alt="무기 쥐는 포즈" loading="lazy"></a><figcaption>무기 쥐는 포즈</figcaption></figure>
+    </div>
+  <h3>부록 · 개인 프로젝트 운영 — 팀 · 마일스톤 · 결정</h3>
+  <div class="g2">
+    <div class="card">
+      <h3>팀과 구역 주인</h3>
+      <div class="scroll"><table>
+        <thead><tr><th>팀</th><th>맡는 것</th></tr></thead>
+        <tbody>
+          <tr><td><b>사람</b></td><td>최종 결정 · 룩 · 수치 판정 · 공개 · 커밋/푸시 지시</td></tr>
+          <tr><td><b>디렉터</b></td><td>팀에 업무 지시 · 조율 · 공지 (번호 붙은 지시서)</td></tr>
+          <tr><td><b>기획팀</b></td><td>기획 MD · 컨셉 그림 · 결정 모음 · 마일스톤 범위 · 진행판</td></tr>
+          <tr><td><b>아트팀</b></td><td>AI 에셋 — 컨셉 → 3D → 로우 · UV → 리깅 → 키 포즈 → 애니</td></tr>
+          <tr><td><b>TA팀</b></td><td>반입 뒤 — 셰이더 · URP · 라이팅 · 반입 툴 · 공용 관리 · 머지</td></tr>
+          <tr><td><b>개발팀</b></td><td>게임 코드 · 씬 조립 · UI 동작 · 데이터 구조</td></tr>
+        </tbody>
+      </table></div>
+      <p class="sm mut">구역 주인: <code>Art/**</code> · 셰이더 · ProjectSettings = TA, 게임 코드 · 씬 · UI = 개발, 수치 = 기획 / 구조 = 개발, 리소스 저장소 = 아트.</p>
+    </div>
+    <div class="card">
+      <h3>마일스톤 하나의 흐름</h3>
+<pre>① 기획  기획 MD [확정] · 장면 기획 · 샷 리스트 · 수치
+② 아트  컨셉 → 3D 입력 → TRELLIS → 로우 · 텍스처
+        → 리깅 · 키 포즈 → 애니 → 리소스 커밋
+③ TA    반입 → 프리팹 · 머티리얼 · 셰이더 → 굽기 · 라이팅
+④ 개발  씬 조립 · 게임 연결 · UI 동작 → 플레이 · 캡처
+⑤ 판정  디렉터 · 사람 — 마일스톤 끝 10분 플레이 소감
+⑥ 공개  플레이 영상 · 공개 패키지
+   매일 끝: 개발 일지 팀별 절 · 진행판 다시 만들기</pre>
+      <p class="sm mut">넘길 때 받는 쪽이 확인할 것까지 표로 — 예: 아트 → TA는 정면 −Y · 피벗 · cm, TA → 개발은 프리팹 이름 · 콜라이더 · static 끔.</p>
+    </div>
+  </div>
+
+  <div class="g3">
+    <div class="card">
+      <h4>결정은 한 곳에</h4>
+      <p class="sm">새 "정할 것"은 결정 모음(Open_Decisions) 한 표에만 쓴다. 급한 순서 · 막고 있는 팀 · 추천안을 같이 적고, 닫으면 날짜와 결론을 남긴다. 범위는 M1을 막는 것 → M1 안 → M1 뒤 → 나중 상자로 나눈다.</p>
+    </div>
+    <div class="card">
+      <h4>진행판은 폴더를 읽어 자동으로</h4>
+      <p class="sm">분야마다 단계를 정해 두면(캐릭터: 컨셉 › 3D 입력 › 하이 › 로우 › 리깅 › 키 포즈 › 애니 › 프리팹 › FX) 스크립트가 리소스 폴더 · Unity 프리팹 · 로스터를 읽어 진행판 HTML을 다시 만든다. 손으로 정하는 칸만 문서에.</p>
+    </div>
+    <div class="card">
+      <h4>로스터로 관리</h4>
+      <p class="sm">몬스터는 일반 8 · 엘리트 5 · 보스 3 로스터로, 배경 소품은 번호 표(#1 ~ 80)로 관리한다. 로스터 칸에 골격 타입 · 부품 분리 · 키 포즈 시트가 들어가 3D 일괄 생성과 진행판이 같은 표를 읽는다. 이름은 영문 경로 + 에디터 한글 이름 표(CSV).</p>
+    </div>
+    <div class="card">
+      <h4>브랜치와 에디터</h4>
+      <p class="sm">팀 브랜치 + Unity 작업 폴더(worktree) 셋, 밤에 머지, 푸시 · 머지는 사람이 말할 때만. Unity 에디터와 지역 씬은 한 번에 한 팀 — 플레이 · 컴파일이 겹쳐 끊긴 일을 겪고 만든 규칙.</p>
+    </div>
+    <div class="card">
+      <h4>메시지 첫 줄 규칙</h4>
+      <p class="sm"><code>[보낸 팀 → 받는 팀 · 종류 · 지시 N] 한 문장 요약</code>. 종류 = 지시 · 보고 · 공지 · 확인 요청 · 결정 대기. 팀 사이 메시지는 정보일 뿐 사람 승인이 아니다 — 커밋 · 삭제는 사람 지시로만.</p>
+    </div>
+    <div class="card">
+      <h4>증거와 점검</h4>
+      <p class="sm">작업마다 전 / 후 캡처 · 걸린 시간 · 쓴 툴 · AI 결과에서 사람이 고친 것을 남긴다. 셰이더 · 컴파일 · 콘솔 오류는 점검 스크립트로 머지 전후에 돌리고, 일회성 툴은 은퇴 목록으로 옮긴다.</p>
+    </div>
+  </div>
+  <div class="txt" style="gap:12px">
+    <h3>실제로 굴리는 문서 화면</h3>
+    <p class="sm mut">MD 볼트에서 HTML · PDF를 한 번에 다시 만드는 스크립트(build_html_pdf.js)로 첫 화면 현황판과 분야별 기획서가 늘 같은 모양으로 나온다. 그림을 누르면 원본 크기로 열린다.</p>
+    <div class="docshots">
+      <figure><a href="img/doc_dashboard.jpg" target="_blank" rel="noopener"><img src="img/doc_dashboard.jpg" alt="관리 현황판 — 분야별 HTML · PDF, 결정 · 진행 수치" loading="lazy"></a><figcaption>관리 현황판 — 분야별 HTML · PDF, 결정 · 진행 수치</figcaption></figure>
+      <figure><a href="img/doc_open_decisions.jpg" target="_blank" rel="noopener"><img src="img/doc_open_decisions.jpg" alt="결정 모음 — 급한 순서 · 막는 팀 · 추천안, 닫은 결정 기록" loading="lazy"></a><figcaption>결정 모음 — 급한 순서 · 막는 팀 · 추천안, 닫은 결정 기록</figcaption></figure>
+      <figure><a href="img/doc_monster_roster.jpg" target="_blank" rel="noopener"><img src="img/doc_monster_roster.jpg" alt="몬스터 로스터 — 컨셉 · 3D · 키 포즈 · 키 · 골격 한 표" loading="lazy"></a><figcaption>몬스터 로스터 — 컨셉 · 3D · 키 포즈 · 키 · 골격 한 표</figcaption></figure>
+      <figure><a href="img/doc_prop_roster74.jpg" target="_blank" rel="noopener"><img src="img/doc_prop_roster74.jpg" alt="배경 소품 #1 ~ 80 — 입력 그림 → 3D 결과 카드, 74 / 74" loading="lazy"></a><figcaption>배경 소품 #1 ~ 80 — 입력 그림 → 3D 결과 카드, 74 / 74</figcaption></figure>
+      <figure><a href="img/doc_prop_overview.jpg" target="_blank" rel="noopener"><img src="img/doc_prop_overview.jpg" alt="프랍 개요 — 구역별 소품 3D 결과와 상태" loading="lazy"></a><figcaption>프랍 개요 — 구역별 소품 3D 결과와 상태</figcaption></figure>
+      <figure><a href="img/doc_weapon_parts.jpg" target="_blank" rel="noopener"><img src="img/doc_weapon_parts.jpg" alt="무기 부품 조립 시스템 — 사람 확인 체크박스 · 확정 표" loading="lazy"></a><figcaption>무기 부품 조립 시스템 — 사람 확인 체크박스 · 확정 표</figcaption></figure>
+      <figure><a href="img/doc_final_index.jpg" target="_blank" rel="noopener"><img src="img/doc_final_index.jpg" alt="최종 정리문서 — 배경 · 캐릭터 총정리 목차" loading="lazy"></a><figcaption>최종 정리문서 — 배경 · 캐릭터 총정리 목차</figcaption></figure>
+      <figure><a href="img/doc_final_char.jpg" target="_blank" rel="noopener"><img src="img/doc_final_char.jpg" alt="캐릭터 총정리 — 한눈에 결론 → 근거 그림" loading="lazy"></a><figcaption>캐릭터 총정리 — 한눈에 결론 → 근거 그림</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+</div>
+<script>const ls=[...document.querySelectorAll(".sb nav a")];const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)ls.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))})},{rootMargin:"-30% 0px -60% 0px"});ls.forEach(a=>{const t=document.querySelector(a.getAttribute("href"));if(t)io.observe(t)});const lb=document.createElement("div");lb.className="lb";lb.innerHTML="<span class=x>×</span><img alt><p></p>";document.body.appendChild(lb);const lbi=lb.querySelector("img"),lbp=lb.querySelector("p");document.addEventListener("click",e=>{const im=e.target.closest(".w figure img");if(!im||im.closest(".collage"))return;e.preventDefault();const a=im.closest("a");lbi.src=a?a.getAttribute("href"):im.currentSrc||im.src;const fc=im.closest("figure").querySelector("figcaption");lbp.textContent=fc?fc.textContent:(im.alt||"");lb.classList.add("on")});lb.addEventListener("click",()=>{lb.classList.remove("on");lbi.removeAttribute("src")});document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.click()});</script>
+</body>
+</html>
