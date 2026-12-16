@@ -334,14 +334,14 @@ table{font-size:14.5px}
 <div class="band" id="shader">
 <section>
   <div class="head"><span class="k"><span class="pg">02</span>셰이더 ① — 3D 툰 · FX 마스터</span>
-  <h2>URP Lit 대신 조명을 직접 계산하고, 작업자 규격까지 넘긴다</h2>
+  <h2>조명을 직접 계산하고, 작업 규칙까지 개발</h2>
   <p>룩 요구와 채널 규격은 직접 정하고, 셰이더를 만든 뒤에는 작업자가 텍스처 채널을 어떻게 칠할지까지 그림 한 장씩으로 넘겼다.</p></div>
   <div class="kpi"><div><b>58 → 1 ~ 3</b><span>흩어진 FX 셰이더 → 마스터</span></div><div><b>295 → 142</b><span>Variant</span></div><div><b>4.2 → 2.5MB</b><span>셰이더 GPU 메모리</span></div></div>
   <figure class="hero-wide"><img src="img/gsr_toon_3view.jpg" alt="서브컬처 3D 툰 여성 캐릭터 정면·측면·후면 전신 렌더" width="1705" height="956" loading="lazy"><figcaption>GSR 캐릭터 전신 3면 — 직접 만든 툰 셰이더 · 외곽선 · 피부 · 헤어 이방성으로 Unity URP에서 렌더.</figcaption></figure>
   <article class="case">
     <div class="txt">
       <span class="tag">GSR · 서브컬처 3D · Unity URP Forward+ · 2025.07 ~ 2026.03 <span class="who d">직접</span></span>
-      <h3>3D 툰 — URP Lit 대신 조명을 직접 계산</h3>
+      <h3>3D 툰 — 조명을 직접 계산</h3>
       <p>Shader Graph Unlit 대상 + Custom Function(HLSL)으로 조명을 직접 계산해 그림자 단계 · 피부색 · 림을 통제했다. 외부 툰 솔루션 대신 자체 구현.</p>
       <ul class="sm">
         <li><b>기본(옷 · 소품)</b> — 메인 라이트 그림자맵 직접 샘플, 2단 그림자(크기 · 블렌드 두 쌍), 추가 라이트 Forward+ 루프.</li>
