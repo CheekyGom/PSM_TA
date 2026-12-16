@@ -277,7 +277,7 @@ table{font-size:14.5px}
   <ul class="sb-tags"><li>AI 제작 파이프라인 · 팀 운영</li><li>Unity URP · Unreal 5</li><li>Shader · Tool · DCC 자동화</li><li>Claude Code · Codex · MCP</li></ul>
   <p class="sb-now"><i aria-hidden="true"></i>엔픽셀 「이클립스 더 어웨이크닝」 TA</p>
   <nav aria-label="섹션">
-  <span class="grp">지금 하는 일</span><a href="#ue"><i>01</i>Unreal · 진행 중</a><span class="grp">그래픽 · 셰이더</span><a href="#shader"><i>02</i>셰이더 · 3D 툰</a><a href="#shader2"><i>03</i>셰이더 · 2.5D · UI</a><span class="grp">캐릭터 · DCC</span><a href="#pipe"><i>04</i>캐릭터 · Spine2D → 3D</a><a href="#pipe2"><i>05</i>캐릭터 · DCC 툴</a><span class="grp">그래픽 · 최적화</span><a href="#opt"><i>06</i>최적화</a><span class="grp">액션 · FX</span><a href="#action"><i>07</i>액션 툴</a><a href="#fx"><i>08</i>액션 연출 · FX</a><span class="grp">TA 툴</span><a href="#tools"><i>09</i>TA 툴 모음</a><span class="grp">AI 파이프라인</span><a href="#ai"><i>10</i>AI × TA 개요</a><span class="grp">AI 운영 · 자동화</span><a href="#c"><i>11</i>C · 회사 AI 운영</a><a href="#b"><i>12</i>B · 엔진 · 개발 자동화</a><span class="grp">AI 생성 에셋</span><a href="#a2d"><i>13</i>A · 2D 생성 파이프라인</a><a href="#a3d"><i>14</i>A · 3D 생성 파이프라인</a><span class="grp">이력 · 자료</span><a href="#career"><i>15</i>경력 · 기술</a><a href="#art"><i>16</i>실사 · 아트</a><a href="#appx"><i>+</i>부록</a>
+  <span class="grp">지금 하는 일</span><a href="#ue"><i>01</i>Unreal · 진행 중</a><span class="grp">그래픽 · 셰이더</span><a href="#shader"><i>02</i>셰이더 · 3D 툰</a><a href="#shader2"><i>03</i>셰이더 · 2.5D · FX</a><span class="grp">UI · 폰트</span><a href="#ui"><i>04</i>UI · RT · 폰트 효과</a><span class="grp">캐릭터 · DCC</span><a href="#pipe"><i>05</i>캐릭터 · Spine2D → 3D</a><a href="#pipe2"><i>06</i>캐릭터 · DCC 툴</a><span class="grp">그래픽 · 최적화</span><a href="#opt"><i>07</i>최적화</a><span class="grp">규칙화 · 검사</span><a href="#valid"><i>08</i>규칙화 · Validate</a><span class="grp">액션 · FX</span><a href="#action"><i>09</i>액션 툴</a><a href="#fx"><i>10</i>액션 연출 · FX</a><span class="grp">TA 툴</span><a href="#tools"><i>11</i>TA 툴 모음</a><span class="grp">AI 파이프라인</span><a href="#ai"><i>12</i>AI × TA 개요</a><span class="grp">AI 운영 · 자동화</span><a href="#c"><i>13</i>C · 회사 AI 운영</a><a href="#b"><i>14</i>B · 엔진 · 개발 자동화</a><span class="grp">AI 생성 에셋</span><a href="#a2d"><i>15</i>A · 2D 생성 파이프라인</a><a href="#a3d"><i>16</i>A · 3D 생성 파이프라인</a><span class="grp">이력 · 자료</span><a href="#career"><i>17</i>경력 · 기술</a><a href="#art"><i>18</i>실사 · 아트</a><a href="#appx"><i>+</i>부록</a>
 </nav>
   
 </aside>
@@ -384,24 +384,19 @@ table{font-size:14.5px}
 
 <!-- 09 셰이더 ② -->
 <section id="shader2">
-  <div class="head"><span class="k"><span class="pg">03</span>셰이더 ② — 2.5D · UI · FX</span>
+  <div class="head"><span class="k"><span class="pg">03</span>셰이더 ② — 2.5D · FX</span>
   <h2>표현을 만들고, 비용을 줄이고, 작업자가 쓰게 넘긴다</h2></div>
-  <div class="kpi"><div><b>−1,479줄</b><span>캐릭터 셰이더 공용화 (14파일)</span></div><div><b>4,784줄 → 21파일</b><span>UI 레이어 스타일 창 분리</span></div><div><b>3 → 0</b><span>레드닷 1개당 CPU 작업 (IconFX)</span></div></div>
+  <div class="kpi"><div><b>−1,479줄</b><span>캐릭터 셰이더 공용화 (14파일)</span></div><div><b>100개</b><span>머티리얼을 경량 셰이더로</span></div><div><b>64종</b><span>사망 글리치 FX 한 목록</span></div></div>
   <article class="case rev">
     <div class="g2" style="gap:10px">
       <figure class="span"><img src="img/die_glitch_tool.jpg" alt="사망 글리치 FX 툴" loading="lazy"><figcaption>사망 글리치 FX 툴 — 글리치 강도 · 색 그라데이션 · 디졸브 시작 구간을 띠로 끌어 정하고 보스마다 FX 지연을 타임라인에서. 완료 저장 때만 SO · 머티리얼에 굽는다. 64종 한 목록.</figcaption></figure>
-      <figure><img src="img/rt_shader_before_after.jpg" alt="UI 캐릭터 RT 셰이더 개선 전후" loading="lazy" class="crop"><figcaption>UI 안 캐릭터 RT를 원본과 같게.</figcaption></figure>
-      <figure><img src="img/design_font_editor.jpg" alt="디자인 폰트 레이어 효과 편집 창" loading="lazy" class="crop"><figcaption>포토샵식 폰트 · UI 효과 창.</figcaption></figure>
     </div>
     <div class="txt">
       <span class="tag">GSI · 모바일 2.5D · URP 2D Renderer · 2026 <span class="who d">직접</span></span>
-      <h3>2.5D 캐릭터 · UI · FX 셰이더</h3>
+      <h3>2.5D 캐릭터 · FX 셰이더</h3>
       <ul class="sm">
         <li>Shader Graph → HLSL 전환, 저사양판, 머티리얼 100개를 경량 셰이더로. 캐릭터 셰이더 공용화로 그림자 · 뎁스 패스 삭제.</li>
         <li>커스터마이즈(1부위 · 2부위 · 2 × 2), 사망 글리치, 장비 외곽선 FX(셰이더 + 컴포넌트, 액션 툴과 연동).</li>
-        <li><b>UI 레이어 스타일</b> — 여섯 종 UI 셰이더를 포토샵 레이어 스타일처럼 체크하고 고르는 창 하나로. 셰이더 이름으로 종류를 찾고(카탈로그) 모듈을 붙이는(레지스트리) 구조라 새 셰이더는 모듈 하나 + 등록 두 줄. 4,784줄 단일 창 → 21개 파일, 다른 프로젝트에 19개 파일 그대로.</li>
-        <li><b>디자인 폰트</b> — 면 그라데이션 · 외곽선 · 안쪽 / 바깥 빛 · 그림자 5종을 TMP 2패스로, 한 프리셋이 한 · 영 · 일에 그대로. 태국어 폰트 183 / 183 글리프.</li>
-        <li><b>IconFX</b> — 레드닷 반복 연출을 셰이더로 바꿔 1개당 CPU 작업 3 → 0.</li>
       </ul>
       <div class="scroll"><table>
         <thead><tr><th>기기 증상</th><th>원인</th><th>해결</th></tr></thead>
@@ -429,10 +424,42 @@ table{font-size:14.5px}
 </section>
 
 
+<!-- UI · RT · 폰트 효과 -->
+<section id="ui">
+  <div class="head"><span class="k"><span class="pg">04</span>UI · RT · 폰트 효과 — 회사 <span class="who d">직접</span></span>
+  <h2>포토샵 레이어 스타일처럼 고르는 UI 효과 창, RT 블렌드, 디자인 폰트</h2>
+  <p>UI 아티스트가 코드 없이 효과를 고르고, 결과는 셰이더 하나로 그려지게 했다. GSI · 모바일 2.5D.</p></div>
+  <div class="kpi"><div><b>모듈 6 · C# 21개</b><span>UI 레이어 스타일 창 (4,784줄 단일 창에서)</span></div><div><b>9종</b><span>UI 셰이더 카탈로그</span></div><div><b>3 → 0</b><span>레드닷 1개당 CPU 작업 (IconFX)</span></div></div>
+  <article class="case">
+    <div class="g2" style="gap:10px">
+      <figure class="span"><img src="img/design_font_editor.jpg" alt="포토샵 레이어 스타일처럼 UI · 폰트 효과를 고르는 창" class="crop"><figcaption>디자인 폰트 레이어 스타일 창 — 글자 · 폰트 · 색 · 그라데이션 · 효과 · 프리셋 · Undo를 한 창에서, Scene 미리보기 따로.</figcaption></figure>
+      <figure><img src="img/rt_shader_before_after.jpg" alt="UI 캐릭터 RT 셰이더 개선 전후" class="crop"><figcaption>UI 안 캐릭터 RT — Premultiplied 블렌드로 바꿔 Additive FX · 글로우가 원본처럼 보이게.</figcaption></figure>
+      <figure><img src="img/design_font_ko.jpg" alt="디자인 폰트 인게임 적용 (한국어)" class="crop"><figcaption>디자인 폰트 인게임 — 한 프리셋이 한 · 영 · 일에 그대로.</figcaption></figure>
+    </div>
+    <div class="txt">
+      <span class="tag">GSI · 2026 <span class="who d">직접</span></span>
+      <h3>UI 레이어 스타일 — 셰이더 이름으로 모듈을 찾는 창 하나</h3>
+      <ul class="sm">
+        <li><b>문제</b> — 효과 목록 · 설정 · 프리셋 · 미리보기 · Undo가 4,784줄 한 파일에 몰려 있었다.</li>
+        <li><b>구조</b> — Core · Common · Modules · Preset · Preview로 나눠 C# 21개, 모듈 6개(Master · Pattern · BackgroundFX · Transition · Gauge · UI FX). 새 셰이더는 카탈로그 · 레지스트리에 등록하고 모듈만 더한다.</li>
+        <li><b>작업자</b> — Image나 머티리얼을 고르면 셰이더 이름으로 모듈을 자동 인식, 효과 목록 / 값 / OK · Undo · Preview 3패널. 머티리얼 인스펙터와 같은 프로퍼티를 편집해 따로 동기화할 값이 없다.</li>
+        <li><b>그라데이션</b> — 256 × 1 LUT를 머티리얼 하위 에셋으로 굽는다(키 최대 8개). 새 프리셋은 LUT를 새로 만들어 원본과 섞이지 않게.</li>
+      </ul>
+    </div>
+  </article>
+  <div class="g3">
+    <div class="card"><h4>UI 안 캐릭터 RT — 블렌드 수정</h4><p class="sm">RT 카메라가 투명(0,0,0,0)으로 지운 위에 그려 RT 안 색은 이미 알파가 곱해진 상태. 일반 알파 블렌드로 띄우면 <b>Additive FX · 글로우가 사라지고 가장자리가 어두워졌다</b>. RT Blend 옵션을 넣어 Premultiplied로 바꾸고, 이후 새 RT 머티리얼의 기본값으로.</p></div>
+    <div class="card"><h4>디자인 폰트 — TMP 2패스</h4><p class="sm">1패스는 그림자 · 바깥 빛, 2패스는 외곽선 · 면 · 안쪽 빛 — 뒤 글자의 빛이 앞 글자 면을 덮지 않는다. 면 포함 효과 6종, 최대 4샘플. 프리셋 머티리얼 17개를 프리팹 25개에서 사용. 태국어 183 / 183 글리프.</p></div>
+    <div class="card"><h4>UI 셰이더 9종 · IconFX</h4><p class="sm">Procedural UI 셰이더 9종을 HLSL 한 패스 + RectMask2D · 마스크 스텐실 공통 조건으로. IconFX는 Image 1장 · 샘플러 1개로 아이콘과 효과를 같이 그려 레드닷의 자식 글로우 · Animator · 동기화 스크립트를 걷어냈다(1개당 CPU 작업 3 → 0). 한 번만 나오는 UIParticle은 이득이 작아 그대로.</p></div>
+  </div>
+  <p class="take">아티스트는 <b>고르기만</b>, 그리는 건 <b>셰이더 하나</b>.</p>
+</section>
+
+
 <!-- 10 캐릭터 ① -->
 <div class="band" id="pipe">
 <section>
-  <div class="head"><span class="k"><span class="pg">04</span>캐릭터 · DCC ① — 회사 <span class="who d">직접</span></span>
+  <div class="head"><span class="k"><span class="pg">05</span>캐릭터 · DCC ① — 회사 <span class="who d">직접</span></span>
   <h2>Spine2D 캐릭터를 3D(3ds Max) 파이프라인으로 바꿨다</h2>
   <p>원본은 두고, 대상 규격으로 다시 조립하고, 단계마다 점검한다. GSI · TBK 두 프로젝트에서 같은 규격을 썼다.</p></div>
   <div class="kpi"><div><b>몬스터 · 보스 전부</b><span>키링키우기(GSI) 캐릭터 세팅 툴로 처리</span></div><div><b>TBK 전부</b><span>태스크바 키링키우기도 같은 툴로</span></div><div><b>0</b><span>Skin 가중치 오류</span></div></div>
@@ -468,7 +495,7 @@ table{font-size:14.5px}
 
 <!-- 11 캐릭터 ② -->
 <section id="pipe2">
-  <div class="head"><span class="k"><span class="pg">05</span>캐릭터 · DCC ② — 작업자 툴 <span class="who d">직접</span></span>
+  <div class="head"><span class="k"><span class="pg">06</span>캐릭터 · DCC ② — 작업자 툴 <span class="who d">직접</span></span>
   <h2>아티스트가 "게임에서 어떻게 보이나"를 혼자 확인하게</h2>
   <p>세 프로젝트(GSR 3D · GSI 2.5D · TBK 데스크톱)에서 이어 간 3ds Max → Unity 툴과 분절 자동화.</p></div>
   <div class="kpi"><div><b>v4.13 → v4.26</b><span>3ds Max 툴 (30 → 60FPS)</span></div><div><b>340 커밋</b><span>캐릭터 리소스 (파일 5,282개)</span></div><div><b>이틀</b><span>분절 자동화 0.4.1 · 14항목 검사</span></div></div>
@@ -498,7 +525,7 @@ table{font-size:14.5px}
 <!-- 12 최적화 -->
 <div class="band" id="opt">
 <section>
-  <div class="head"><span class="k"><span class="pg">06</span>최적화 — 회사 <span class="who d">직접</span></span>
+  <div class="head"><span class="k"><span class="pg">07</span>최적화 — 회사 <span class="who d">직접</span></span>
   <h2>검색이 아니라 측정으로 원인을 가른다</h2>
   <p>기준 빌드를 먼저 고정하고 실험은 번호를 붙여 하나씩 했다. 다른 팀 코드는 고치지 않고 실험 코드 · 측정값 · 위험을 붙인 요청서로 넘겼다. 아래 숫자는 모두 전 / 후를 잰 기록이다.</p></div>
   <div class="kpi"><div><b>+7.8 → +29.5분</b><span>발열 단계 2 진입 시점</span></div><div><b>−18.85%</b><span>APK 용량</span></div><div><b>+1 → +0.09GB</b><span>50분 플레이 메모리 증가</span></div></div>
@@ -524,10 +551,58 @@ table{font-size:14.5px}
 </div>
 
 
+<!-- 규칙화 · Validate -->
+<div class="band" id="valid">
+<section>
+  <div class="head"><span class="k"><span class="pg">08</span>규칙화 · Validate — 회사 <span class="who d">직접</span></span>
+  <h2>규칙은 문서로 정하고, 값은 툴 한 곳에 두고, 툴이 검사한다</h2>
+  <p>문서와 툴 코드가 다르면 툴 코드가 최신 — 툴을 고치면 같은 작업에서 문서도 고친다. 텍스처 정책 값은 감시 툴 한 곳에만 두고 다른 툴은 가져다 쓴다.</p></div>
+  <div class="kpi"><div><b>한 곳</b><span>텍스처 정책 값 = 감시 툴</span></div><div><b>11,932자 · Missing 0</b><span>메인 TMP 폰트 + Fallback 3개</span></div><div><b>44항목</b><span>신규 UI 점검 체크리스트</span></div></div>
+  <div class="g2">
+    <div class="card"><span class="tag">GSI · 텍스처 규칙화</span><h4>분야별 관리 주체와 자동 / 수동 경계</h4>
+      <div class="scroll"><table>
+        <thead><tr><th>분야</th><th>관리</th><th>규칙</th></tr></thead>
+        <tbody>
+          <tr><td>캐릭터</td><td>프리뷰 툴</td><td>파트별 최대 크기 · ASTC (MA 128 / 4×4 … 나머지 512 / 8×8)</td></tr>
+          <tr><td>몬스터 · 보스</td><td>세팅 툴</td><td>1024 · Crunch</td></tr>
+          <tr><td>UI</td><td>감시 툴</td><td>긴 변 → 2의 거듭제곱 → 절반(128 ~ 512), 아이콘 64, 배너는 절반 X</td></tr>
+          <tr><td>FX · 초상화</td><td>손으로</td><td>표현마다 달라 일괄 적용 금지</td></tr>
+        </tbody>
+      </table></div>
+      <ul class="sm">
+        <li>감시 툴은 <b>새로 들어온 파일에만</b> 자동, 기존 파일은 창에서 골라 일괄 적용.</li>
+        <li>폴더와 파일명 판정이 다르면 자동으로 바꾸지 않고 <b>검토 대상</b>으로 표시.</li>
+        <li>120 × 120 이미지가 64로 줄어 깨지던 문제 → 최소 128 + ASTC 6×6.</li>
+      </ul></div>
+    <div class="card"><span class="tag">GSI · TBK · 폰트 관리 · 굽기</span><h4>TMP 폰트 — 메인 1장 + Fallback 3개, Missing 0</h4>
+      <ul class="sm">
+        <li><b>메인</b> — 4096² 한 장에 11,932자(한글 완성형 11,172자 포함), Static으로 굽기.</li>
+        <li><b>Fallback</b> — 닉네임 특수문자 1,075자 · 공용 기호 65자 · 태국어 183자. 모두 Missing 0.</li>
+        <li><b>규칙</b> — 유저 입력 특수문자는 메인에 넣지 않고 Fallback에 범위 추가, 추가 뒤 Static 유지 · Missing 0 확인. 폰트 머티리얼은 모두 같은 아틀라스. 태국어는 성조 · 모음 잘림을 따로 QA.</li>
+        <li><b>TBK 이식</b> — 폴백 굽기 툴로 영숫자 62자 폴백을 따로 굽고, 외곽선 머티리얼 18개 스텐실 일괄 맞춤.</li>
+      </ul></div>
+    <div class="card"><span class="tag">GSI · 문서 ↔ 코드 대조 <span class="who a">설계·지시 → AI 작성 → 직접 검증</span></span><h4>규칙 문서를 실제 프로젝트와 맞춰 본다</h4>
+      <ul class="sm">
+        <li>UI 텍스처 4,575 · 프리팹 1,805 · 아틀라스 157개를 정적 분석 → 신규 UI 점검 체크리스트 44항목, 이슈는 개발용 / TA · 아트용으로 나눔(장식 Raycast ON 430개, 2048 넘는 아틀라스 15개 등).</li>
+        <li>텍스처 자동화 — 제외 경로가 문서 4개 / 실제 7개, 아틀라스 158개가 모두 새 형식이라 <b>아틀라스 자동 규칙이 어디에도 안 걸리고 있었다</b>.</li>
+        <li>UI 레이어 스타일 검증 13항목(일치 6 · 부분 6 · 불일치 1) — 이름 필터 때문에 패턴 머티리얼 20개가 프리셋 목록에서 빠지던 것을 찾았다.</li>
+      </ul></div>
+    <div class="card"><span class="tag">GSI · TBK · TA 툴 공용 규칙</span><h4>툴도 규칙으로 — 메뉴 · 폴더 · 수정 체크</h4>
+      <ul class="sm">
+        <li>공용 코드는 한 폴더, 네임스페이스는 분야별, 검사 툴은 <b>Validate</b> 메뉴 아래로. 메뉴 경로 · 저장 키는 바꾸지 않는다.</li>
+        <li>툴 수정 체크 7항목. 캐릭터 · FX · UI 규칙도 같은 형식(개요 문서가 시작점, 규칙 / 툴 분리).</li>
+        <li>FX 작업자 툴은 필수 6가지만 지키면 올리고, 검토는 TA.</li>
+      </ul></div>
+  </div>
+  <p class="take">사람이 <b>기준</b>을 정하고, 툴이 <b>매번 같은 검사</b>를 한다.</p>
+</section>
+</div>
+
+
 <!-- 06 액션 툴 -->
 <div class="band" id="action">
 <section>
-  <div class="head"><span class="k"><span class="pg">07</span>액션 툴 — 회사</span>
+  <div class="head"><span class="k"><span class="pg">09</span>액션 툴 — 회사</span>
   <h2>툴 화면이 게임 화면과 같아야 한다 — 오너로 설계 · 운영 · 클라이언트팀 조율</h2>
   <p>2.5D 라이브(GSI)에서 FX · 사운드 · 투사체 액션 툴을 다시 설계했고, 병렬로 진행하던 데스크톱 신작(TBK)에도 이식했다. 작업자가 TA 없이 미리 보고, 고치고, 저장하는 것이 목표였다.</p></div>
   <div class="kpi"><div><b>63,594줄</b><span>액션 툴 재설계 · 오너 운영</span></div><div><b>39건</b><span>한 달 작업자 요청 반영 (9월)</span></div><div><b>39,494줄</b><span>데스크톱 신작으로 이식</span></div></div>
@@ -569,7 +644,7 @@ table{font-size:14.5px}
     <div class="txt">
       <span class="tag">GSI · 키링키우기 · 모바일 2.5D 라이브 RPG · 실제 플레이 (29초, 소리 없음)</span>
       <h3>만든 것이 실제로 돌아가는 화면</h3>
-      <p class="sm">이 화면 안의 캐릭터 셰이더 · 스킬 연출(FX · 사운드 · 투사체 타임라인) · 사망 글리치 · UI 레이어 스타일 · 디자인 폰트 · 레드닷 IconFX · HP바 · 장비 아이콘 캡처가 이 포트폴리오의 07 · 03 · 04 · 06 사례다. 발열 · 용량 최적화도 이 빌드 기준으로 측정했다.</p>
+      <p class="sm">이 화면 안의 캐릭터 셰이더 · 스킬 연출(FX · 사운드 · 투사체 타임라인) · 사망 글리치 · UI 레이어 스타일 · 디자인 폰트 · 레드닷 IconFX · HP바 · 장비 아이콘 캡처가 이 포트폴리오의 09 · 03 · 05 · 07 사례다. 발열 · 용량 최적화도 이 빌드 기준으로 측정했다.</p>
       <ul class="sm">
         <li>전투 — 판 캐릭터(2.5D Unlit) + 스킬 FX · 콤보 히트 연출</li>
         <li>키링 · 클래스 체인지 · 장비 — UI 셰이더 · 아이콘 파이프라인</li>
@@ -584,7 +659,7 @@ table{font-size:14.5px}
 
 <!-- 07 액션 연출 · FX -->
 <section id="fx">
-  <div class="head"><span class="k"><span class="pg">08</span>액션 연출 · FX</span>
+  <div class="head"><span class="k"><span class="pg">10</span>액션 연출 · FX</span>
   <h2>타임라인 · 셰이더 · FX를 한 흐름으로</h2>
   <p>서브컬처 3D(GSR)에서 액션 프리뷰 타임라인을 만들었고, 개인 프로젝트(PSM)에서는 FX 시안 → 텍스처 → 프리팹 → 인게임을 한 흐름으로 이었다. 생성 AI는 시안과 재료까지만, 색 규칙 · 채널 묶음 · 셰이더 · 판정은 직접 정했다.</p></div>
   <div class="kpi"><div><b>7장</b><span>FX 시트 — 기존 / A / B / 섞기</span></div><div><b>4장</b><span>흑백 채널 묶음 (16칸 시트 포함)</span></div><div><b>10종</b><span>인게임 프리팹 비교</span></div></div>
@@ -662,7 +737,7 @@ table{font-size:14.5px}
 
 <!-- TA 툴 모음 -->
 <section id="tools">
-  <div class="head"><span class="k"><span class="pg">09</span>TA 툴 모음 — 현업에서 쓰던 Unity 에디터 툴</span>
+  <div class="head"><span class="k"><span class="pg">11</span>TA 툴 모음 — 현업에서 쓰던 Unity 에디터 툴</span>
   <h2>FX · 캐릭터 · 배경 · UI · 최적화까지, 작업자가 매일 여는 툴</h2>
   <p>GSI · TBK 아트팀에서 쓰던 Unity 에디터 툴을 분야별로 모았다. 앞 장에 자세히 쓴 툴은 <b>→</b>로 이어 둔다.</p></div>
   <div class="kpi"><div><b>38종</b><span>Unity 에디터 툴 (3ds Max 툴 별도)</span></div><div><b>6개 분야</b><span>FX · 액션 · 캐릭터 · 배경 · UI · 최적화</span></div><div><b>174개 파일</b><span>GSI 툴 코드 백업 기준</span></div></div>
@@ -692,7 +767,7 @@ table{font-size:14.5px}
       <li><b>배경 프리뷰 · 상세 세팅</b> — 스테이지 라이브러리 · 배경 레이어 · 타임라인 <i>GSI · TBK</i></li>
     </ul></div>
     <div class="card"><h4>UI · 폰트 <small>10종</small></h4><ul class="sm">
-      <li><b>UI 레이어 스타일</b> · <b>디자인 폰트 레이어 스타일</b><a href="#shader2">→</a></li>
+      <li><b>UI 레이어 스타일</b> · <b>디자인 폰트 레이어 스타일</b><a href="#ui">→</a></li>
       <li><b>UI 패턴 아틀라스 베이커</b></li>
       <li><b>아이콘 캡처</b> · <b>HP바 툴</b><a href="#pipe2">→</a></li>
       <li><b>데미지 폰트 업데이트</b></li>
@@ -714,13 +789,13 @@ table{font-size:14.5px}
 
 <!-- 01 AI 개요 -->
 <section id="ai">
-  <div class="head"><span class="k"><span class="pg">10</span>AI × TA 개요</span>
+  <div class="head"><span class="k"><span class="pg">12</span>AI × TA 개요</span>
   <h2>AI는 완성품이 아니라 파이프라인의 한 칸이다</h2>
   <p>반복 작업과 초벌은 AI가, 기준 · 판정 · 확인은 사람이 한다. 이 경계를 회사 아트팀에 깔아 운영했고(C), 엔진 · 툴을 AI가 직접 만지게 연결했고(B), 2D · 3D 에셋 제작 단계에 생성 AI를 넣었다(A). 파란 줄은 AI가 맡는 칸, 회색 줄은 사람이 정하는 칸이다.</p></div>
   <div class="abc">
-    <div class="card"><h4><b>C</b>AI Production System</h4><p>팀이 AI로 일하는 구조 — 규칙 문서 볼트, 안전 규칙, 팀원 툴 파이프라인, 주간 · 월간 자동 리포트. <a href="#c">11</a></p></div>
-    <div class="card"><h4><b>B</b>AI-assisted Engineering</h4><p>에이전트를 엔진 · DCC에 연결 — Unity MCP · CLI, 직접 만든 언리얼 MCP, 툴 · 셰이더 코드를 설계 · 지시하고 검증. <a href="#b">12</a></p></div>
-    <div class="card"><h4><b>A</b>AI-assisted Production</h4><p>에셋 제작 단계에 생성 AI — ComfyUI 2D 캐릭터 · 몬스터, 이미지 → 3D → 리깅 · 애니 → 엔진 일괄. <a href="#a2d">13</a> · <a href="#a3d">14</a></p></div>
+    <div class="card"><h4><b>C</b>AI Production System</h4><p>팀이 AI로 일하는 구조 — 규칙 문서 볼트, 안전 규칙, 팀원 툴 파이프라인, 주간 · 월간 자동 리포트. <a href="#c">13</a></p></div>
+    <div class="card"><h4><b>B</b>AI-assisted Engineering</h4><p>에이전트를 엔진 · DCC에 연결 — Unity MCP · CLI, 직접 만든 언리얼 MCP, 툴 · 셰이더 코드를 설계 · 지시하고 검증. <a href="#b">14</a></p></div>
+    <div class="card"><h4><b>A</b>AI-assisted Production</h4><p>에셋 제작 단계에 생성 AI — ComfyUI 2D 캐릭터 · 몬스터, 이미지 → 3D → 리깅 · 애니 → 엔진 일괄. <a href="#a2d">15</a> · <a href="#a3d">16</a></p></div>
   </div>
   <div class="flow card">
     <div class="key"><span><i style="background:var(--teal)"></i>AI가 맡는 칸</span><span><i style="background:var(--hu)"></i>사람이 정하는 칸</span></div>
@@ -771,7 +846,7 @@ table{font-size:14.5px}
 <!-- 02 C -->
 <div class="band" id="c">
 <section>
-  <div class="head"><span class="k"><span class="pg">11</span>C · AI Production System — 회사</span>
+  <div class="head"><span class="k"><span class="pg">13</span>C · AI Production System — 회사</span>
   <h2>GSI 아트팀 4개 파트 · 11명에 깔고, 매주 돌게 만들었다</h2>
   <p>TA로 UI · FX · 캐릭터 · TA 파트에 AI 작업 환경을 깔고, 규칙은 문서 한 곳에, 숫자는 스크립트가 모으게 했다. AI가 아트 판단을 대신하지 않게 안전 규칙부터 정했다.</p></div>
   <div class="kpi"><div><b>4개 파트 · 11명</b><span>GSI 아트팀 AI 작업 환경</span></div><div><b>179편</b><span>규칙 문서 볼트 (GSI 156 · TBK 23)</span></div><div><b>금 → 월</b><span>주간 · 월간 리포트 자동 생성</span></div></div>
@@ -847,7 +922,7 @@ table{font-size:14.5px}
 
 <!-- 03 B -->
 <section id="b">
-  <div class="head"><span class="k"><span class="pg">12</span>B · AI-assisted Engineering</span>
+  <div class="head"><span class="k"><span class="pg">14</span>B · AI-assisted Engineering</span>
   <h2>에이전트를 엔진 · DCC에 직접 연결하고, 팀원이 AI로 툴을 만들게 했다</h2>
   <p>툴 · 셰이더 · 문서 코드는 대부분 AI가 쓴다. 대신 구조 · 규격 · 허용 범위는 내가 정하고, 컴파일 · 실행 · 기기 측정으로 직접 확인한다. 돌려 보지 않은 것은 "확인"이라 쓰지 않는다.</p></div>
   <div class="kpi"><div><b>580 / 599</b><span>개인 프로젝트 커밋 중 AI 공동 작성</span></div><div><b>MCP 2종</b><span>Unity MCP 운영 · 언리얼 MCP 제작</span></div><div><b>필수 6가지</b><span>팀원이 AI로 만든 툴을 올리는 규칙</span></div></div>
@@ -899,7 +974,7 @@ table{font-size:14.5px}
 <!-- 04 A 2D -->
 <div class="band" id="a2d">
 <section>
-  <div class="head"><span class="k"><span class="pg">13</span>A · AI-assisted Production ① 2D — 회사</span>
+  <div class="head"><span class="k"><span class="pg">15</span>A · AI-assisted Production ① 2D — 회사</span>
   <h2>ComfyUI를 작업자 버튼 세 번짜리 툴로</h2>
   <p>완성품을 뽑는 게 아니라 2D 캐릭터 · 몬스터 제작의 반복 단계를 맡겼다. 모델 비교 · 비용 계산 · 서버 운영까지 정한 뒤 작업자에게는 입력 두 칸만 남겼다.</p></div>
   <div class="kpi"><div><b>약 10초</b><span>장당 베이스 바디 맞추기</span></div><div><b>버튼 3번</b><span>작업자 입력 · 첨부 · 첨부 · 실행</span></div><div><b>6개 모델</b><span>같은 과제로 비교 후 단계별 결정</span></div></div>
@@ -954,7 +1029,7 @@ table{font-size:14.5px}
 
 <!-- 05 A 3D -->
 <section id="a3d">
-  <div class="head"><span class="k"><span class="pg">14</span>A · AI-assisted Production ② 3D — 개인</span>
+  <div class="head"><span class="k"><span class="pg">16</span>A · AI-assisted Production ② 3D — 개인</span>
   <h2>그림 → 3D → 리메시 · 리베이크 → 리깅 · 애니 → 엔진을 한 명령으로, 실패도 같이</h2>
   <p>개인 PC GPU 한 장(RTX 3060)으로 돌렸다. 주인공은 AI 3D가 원화를 따라오지 못해 실패로 판정하고 직접 모델링으로 바꿨고, 몬스터 · 소품부터 끝까지 통과시켰다.</p></div>
   <div class="kpi"><div><b>14 / 14</b><span>몬스터 로우 · 리깅 · 애니 10클립 일괄</span></div><div><b>74 / 74</b><span>배경 소품 이미지 → 3D</span></div><div><b>약 4분 30초</b><span>이미지 한 장 → 로우 FBX + PBR</span></div></div>
@@ -1033,7 +1108,7 @@ table{font-size:14.5px}
 </section>
 
 <div class="band"><section id="career">
-  <div class="head"><span class="k"><span class="pg">15</span>경력 · 기술</span><h2>캐릭터 모델러 → 그래픽 팀장(스타트업 15인 미만 팀) → TA</h2></div>
+  <div class="head"><span class="k"><span class="pg">17</span>경력 · 기술</span><h2>캐릭터 모델러 → 그래픽 팀장(스타트업 15인 미만 팀) → TA</h2></div>
   <div class="scroll"><table>
     <thead><tr><th>기간</th><th>회사 · 자리</th><th>프로젝트 · 한 일</th></tr></thead>
     <tbody>
@@ -1061,7 +1136,7 @@ table{font-size:14.5px}
   </div>
 </section></div>
 <section id="art">
-  <div class="head"><span class="k"><span class="pg">16</span>아트 출신 — 실사부터 스타일라이즈까지 <span class="who d">직접</span></span>
+  <div class="head"><span class="k"><span class="pg">18</span>아트 출신 — 실사부터 스타일라이즈까지 <span class="who d">직접</span></span>
   <h2>직접 모델링하던 손이 셰이더와 툴의 기준이 된다</h2>
   <p>3ds Max · ZBrush · Maya · Substance · Marvelous Designer로 캐릭터 · 의상 · 배경을 직접 만들었다. 실사 인물과 과학수사 VR, 교육 · 인터랙션 미디어의 시네마틱, 대형 MMORPG 「미르4」 캐릭터 · 의상 외주(2020)까지. 토폴로지 · 스키닝 · 페이셜 리그의 제약을 알기 때문에 셰이더 채널 규격과 툴 화면을 작업자 기준으로 정한다.</p></div>
   <div class="kpi"><div><b>51종</b><span>과학수사 VR 혈흔</span></div><div><b>약 1/10</b><span>의상 변형 용량 (ColorMask)</span></div><div><b>8종</b><span>교육 VR / AR</span></div></div>
