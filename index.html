@@ -278,6 +278,13 @@ table{font-size:14.5px}
 .kpi span{display:block;font-size:14px;color:var(--mut);margin-top:6px}
 @media (max-width:700px){.kpi{grid-template-columns:minmax(0,1fr)}.top,section,.nums{padding:24px 18px}}
 .w figure video{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#000}.w figure video.crop{aspect-ratio:4/3;object-fit:cover}</style>
+<style>
+.toon{display:grid;gap:6px;padding-top:22px;border-top:1px solid var(--line)}
+.toon>.txt{max-width:900px}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:26px;align-items:start;padding:18px 0;border-top:1px dashed var(--line)}
+.trow h4{margin:0 0 6px;font-size:17px}
+@media (max-width:899px){.trow{grid-template-columns:minmax(0,1fr)}}
+</style>
 <style>.collage .cstyle{position:absolute;top:10px;left:10px;z-index:2;padding:5px 11px;border-radius:999px;background:rgba(17,17,17,.82);color:#fff;font-size:13px;font-weight:700;letter-spacing:-.01em;line-height:1.3}</style>
 </head>
 <body>
@@ -370,6 +377,23 @@ table{font-size:14.5px}
   </div>
 </section></div></div>
 <div class="tabp" data-tab="shader">
+<section id="shmap">
+  <div class="head"><span class="k">셰이더 전체 — Unity 카탈로그</span>
+  <h2>툰만이 아니다 — 캐릭터 · UI · 배경 · FX · 후처리 · 폰트</h2>
+  <p>세 프로젝트(GSR 3D · GSI 2.5D · TBK 데스크톱)에서 직접 만들거나 고친 셰이더를 한 표로 관리하고, 언리얼로 옮길 때 재작성 · 대체 · 버림까지 판정해 둔다.</p></div>
+  <div class="kpi"><div><b>65종</b><span>직접 작성 · 수정 (카탈로그 76종 중)</span></div><div><b>7분야</b><span>캐릭터 · UI · 배경 · FX · 후처리 · 폰트 · 기타</span></div><div><b>3 프로젝트</b><span>GSR · GSI · TBK</span></div></div>
+  <div class="tools">
+    <div class="card"><h4>캐릭터 <small>23종</small></h4><ul class="sm"><li>GSR 툰 세트 — 옷 · 피부(랩 조명) · 헤어(이방성 2겹) · 눈 · 외곽선</li><li>몬스터 · 보스 · 펫 공용 + 사망 글리치(진행도 0 ~ 100)</li><li>장비 · 무기 — 정점 변환 · 마스크 흐름</li><li>PC 커스터마이즈 1 · 2부위 — 파츠 텍스처 + 피부 · 머리 HSV</li></ul></div>
+    <div class="card"><h4>UI <small>17종</small></h4><ul class="sm"><li>Layer Style 마스터 · 패턴 오버레이 · 배경 흔들림</li><li>휘는 게이지 · 클릭 펄스 · 화면 전환</li><li>IconFX — 반복 UI 파티클 대체</li><li>RT 표시 · 드러내기 · Premultiplied 합성, 튜토리얼 딤 스텐실</li></ul></div>
+    <div class="card"><h4>배경 <small>8종</small></h4><ul class="sm"><li>배경 스프라이트를 영상처럼 — 월드보스 구름 · 소용돌이 플로우</li><li>RGBA 4채널 패턴 4개(아레나)</li><li>흔들림 · 물 · 스카이박스</li><li>언리얼 머티리얼을 Unity Lit로</li></ul></div>
+    <div class="card"><h4>FX <small>5종</small></h4><ul class="sm"><li>FX 기본 — 셰이더 둘을 합쳐 키워드 0 · 배리언트 1</li><li>UI · FX 겸용 우버 셰이더와 단색판</li><li>UI FX 마스터, TBK로 FX 셰이더 이관</li></ul></div>
+    <div class="card"><h4>후처리 <small>4종</small></h4><ul class="sm"><li>캐릭터 · 장비 화면 외곽선 — 켠 대상만</li><li>스텐실 조건 곳만 딤하는 바닥</li><li>Volume 값 → 전역 림, 대상 렌더러에 림 · 반사 · 안쪽 선</li></ul></div>
+    <div class="card"><h4>폰트 · 기타 <small>8종</small></h4><ul class="sm"><li>공용 TMP — 테두리 두 겹 · 딤 색 전환</li><li>디자인 폰트 2패스</li><li>스텐실 자르기 · 플립북 · 선형 step 공용 함수</li></ul></div>
+  </div>
+  <p class="sm mut">기준: TA_PipeLine 셰이더 카탈로그(Unity, 2026-11-27). GSR은 저장소 마지막 변경자 기준.</p>
+</section>
+</div>
+<div class="tabp" data-tab="shader">
 <!-- 08 셰이더 ① -->
 <div class="band" id="shader">
 <section>
@@ -378,36 +402,13 @@ table{font-size:14.5px}
   <p>룩 요구와 채널 규격은 직접 정하고, 셰이더를 만든 뒤에는 작업자가 텍스처 채널을 어떻게 칠할지까지 그림 한 장씩으로 넘겼다.</p></div>
   <div class="kpi"><div><b>58 → 1 ~ 3</b><span>흩어진 FX 셰이더 → 마스터</span></div><div><b>295 → 142</b><span>Variant</span></div><div><b>4.2 → 2.5MB</b><span>셰이더 GPU 메모리</span></div></div>
   <figure class="hero-wide"><img src="img/gsr_toon_3view.jpg" alt="서브컬처 3D 툰 여성 캐릭터 정면·측면·후면 전신 렌더" width="1705" height="956" loading="lazy"><figcaption>GSR 캐릭터 전신 3면 — 직접 만든 툰 셰이더 · 외곽선 · 피부 · 헤어 이방성으로 Unity URP에서 렌더.</figcaption></figure>
-  <article class="case">
-    <div class="txt">
-      <span class="tag">GSR · 서브컬처 3D · Unity URP Forward+ · 2025.07 ~ 2026.03 <span class="who d">직접</span></span>
-      <h3>3D 툰 — 조명을 직접 계산</h3>
-      <p>Shader Graph Unlit 대상 + Custom Function(HLSL)으로 조명을 직접 계산해 그림자 단계 · 피부색 · 림을 통제했다. 외부 툰 솔루션 대신 자체 구현.</p>
-      <ul class="sm">
-        <li><b>기본(옷 · 소품)</b> — 메인 라이트 그림자맵 직접 샘플, 2단 그림자(크기 · 블렌드 두 쌍), 추가 라이트 Forward+ 루프.</li>
-        <li><b>옷 · 무기 마스크(_P)</b> — R · A = 변형 색 1 · 2(색 · 그라데이션), G 매끄러움, B 금속. 피부 · 변형 1 · 변형 2 · 기본 · 금속 5부위 스펙을 따로 조절하고, 그림자는 피부와 옷을 나눔. 무기는 R = 보석 마스크.</li>
-        <li><b>피부</b> — 랩 조명(NdotL × 0.5 + 피부색 오프셋), 얼굴 SDF 그림자(LightMaskMap R = SDF · G = 경계 · B = 스펙 · A = 발광). 피부 그림자는 램프 PSD 한 장으로 전 캐릭터를 같이 관리 — 부드럽게도, 툰처럼도.</li>
-        <li><b>헤어</b> — 이방성 하이라이트 2겹, 머리가 얼굴에 드리우는 그림자 색. 장신구(ACC) 마스크로 헤어와 장신구 그림자를 나눔.</li>
-        <li><b>눈</b> — 홍채 크기 · 색, 눈 아래 그림자, 채널별 회전 · 반짝임 애니. UV 1 = 눈동자 · 하이라이트, UV 2 = 흰자.</li>
-        <li><b>외곽선</b> — 뒤집은 껍질 + 거리 페이드, 정점 색 R · G · B = 피부 · 머리 · 옷 외곽선 색, 빛 받는 쪽은 그림자 쪽보다 얇게. 하드 엣지 메시용으로 UV3에 스무스 노말을 굽는 툴.</li>
-        <li><b>림 · 히트</b> — 부드러운 림 + 화면 깊이 3 × 3 차이 림, 히트 지점에서 퍼지는 섬광 3층. 림 값은 렌더러 기능(Global Rim Light)이 대상 셰이더 4종에 한 번에 — 색 · 세기 · 경계 · 부드러움과 리플렉션 프로브 영향까지.</li>
-        <li><b>반투명 정렬</b> — 앞머리 · 시스루 의상은 반투명 여부에 따라 머티리얼 정렬을 나눠 투명 질감이 섞이지 않게.</li>
-        <li><b>Graph → 코드</b> — Graph가 복잡해지자 Shader Graph를 .shader 코드로 뽑는 툴을 만들어 HLSL로 관리.</li>
-      </ul>
-    </div>
-    <div class="g2" style="gap:10px">
-      <figure><img src="img/gsr_toon_unity.jpg" alt="툰 여성 캐릭터 상반신 정면 Unity 화면" loading="lazy"><figcaption>Unity 플레이 화면 — 피부 랩 조명 · 헤어 이방성 · 얼굴 SDF 그림자 · 외곽선.</figcaption></figure>
-      <figure><img src="img/gsr_toon_male.jpg" alt="툰 남성 캐릭터 상반신, 붉은 재킷과 흰 갑옷" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>남성 캐릭터 — 같은 셰이더 세트로 갑옷 금속 · 천 · 피부를 나눠 표현.</figcaption></figure>
-      <figure><img src="img/gsr_sm_21.jpg" alt="외곽선용 버텍스 컬러: 빨강 피부, 초록 헤어, 파랑 옷" loading="lazy" class="crop"><figcaption>외곽선 버텍스 컬러.</figcaption></figure>
-      <figure><img src="img/gsr_sm_05.jpg" alt="얼굴 LightMaskMap 채널 규격" loading="lazy" class="crop"><figcaption>얼굴 채널 규격 — 작업자용.</figcaption></figure>
-      <figure><img src="img/gsr_sm_13.jpg" alt="헤어 노멀 텍스처 채널 규격" loading="lazy" class="crop"><figcaption>헤어 N맵 규격.</figcaption></figure>
-      <figure><img src="img/gsr_sm_16.jpg" alt="헤어 머티리얼 사용법 인스펙터 설명" loading="lazy" class="crop"><figcaption>헤어 머티리얼 사용법.</figcaption></figure>
-      <figure class="span"><video src="img/gsr_rim_global.mp4" poster="img/gsr_rim_global_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="글로벌 림라이트 값을 바꾸며 캐릭터 전신 림이 같이 바뀌는 Unity 화면"></video><figcaption>글로벌 림라이트 — 렌더러 기능 값 하나로 캐릭터 전체 림을 같이 조절.</figcaption></figure>
-      <figure><img src="img/gsr_rim_feature.jpg" alt="Global Rim Light Feature 렌더러 기능 설정 화면" loading="lazy" class="crop"><figcaption>림라이트 렌더러 기능 설정.</figcaption></figure>
-      <figure><img src="img/gsr_shader_detail.jpg" alt="얼굴 · 갑옷 금속 · 옷 근접 렌더" loading="lazy" class="crop"><figcaption>셰이더 개선 — 외곽선 · 금속 · 시스루 근접.</figcaption></figure>
-      <figure><img src="img/gsr_mask_p.jpg" alt="_P 마스크맵 채널: R 변형1, G 매끄러움, B 금속, A 변형2" loading="lazy" class="crop"><figcaption>옷 _P 마스크맵 규격 — 작업자용.</figcaption></figure>
-      <figure><img src="img/gsr_clothes_mat.jpg" alt="옷 셰이더 머티리얼 설명: 반투명 있을 때 · 없을 때" loading="lazy" class="crop"><figcaption>옷 머티리얼 사용법 — 반투명 있을 때 · 없을 때.</figcaption></figure>
-    </div>
+  <article class="toon">
+    <div class="txt"><span class="tag">GSR · 서브컬처 3D · Unity URP Forward+ · 2025.07 ~ 2026.03 <span class="who d">직접</span></span><h3>3D 툰 — 조명을 직접 계산</h3><p>Shader Graph Unlit 대상 + Custom Function(HLSL)으로 조명을 직접 계산해 그림자 단계 · 피부색 · 림을 통제했다. 외부 툰 솔루션 대신 자체 구현.</p><ul class="sm"><li><b>Graph → 코드</b> — Graph가 복잡해지자 Shader Graph를 .shader 코드로 뽑는 툴을 만들어 HLSL로 관리.</li></ul></div>
+  <div class="trow"><div class="txt"><h4>기본 · 피부 · 얼굴 그림자</h4><ul class="sm"><li><b>기본(옷 · 소품)</b> — 메인 라이트 그림자맵 직접 샘플, 2단 그림자(크기 · 블렌드 두 쌍), 추가 라이트 Forward+ 루프.</li><li><b>피부</b> — 랩 조명(NdotL × 0.5 + 피부색 오프셋), 얼굴 SDF 그림자(LightMaskMap R = SDF · G = 경계 · B = 스펙 · A = 발광). 피부 그림자는 램프 PSD 한 장으로 전 캐릭터를 같이 관리 — 부드럽게도, 툰처럼도.</li></ul></div><div class="g2" style="gap:10px"><figure><img src="img/gsr_toon_unity.jpg" alt="툰 여성 캐릭터 상반신 정면 Unity 화면" loading="lazy"><figcaption>Unity 플레이 화면 — 피부 랩 조명 · 헤어 이방성 · 얼굴 SDF 그림자 · 외곽선.</figcaption></figure><figure><img src="img/gsr_sm_05.jpg" alt="얼굴 LightMaskMap 채널 규격" loading="lazy" class="crop"><figcaption>얼굴 채널 규격 — 작업자용.</figcaption></figure></div></div>
+  <div class="trow"><div class="txt"><h4>헤어 · 눈</h4><ul class="sm"><li><b>헤어</b> — 이방성 하이라이트 2겹, 머리가 얼굴에 드리우는 그림자 색. 장신구(ACC) 마스크로 헤어와 장신구 그림자를 나눔.</li><li><b>눈</b> — 홍채 크기 · 색, 눈 아래 그림자, 채널별 회전 · 반짝임 애니. UV 1 = 눈동자 · 하이라이트, UV 2 = 흰자.</li></ul></div><div class="g2" style="gap:10px"><figure><img src="img/gsr_sm_13.jpg" alt="헤어 노멀 텍스처 채널 규격" loading="lazy" class="crop"><figcaption>헤어 N맵 규격.</figcaption></figure><figure><img src="img/gsr_sm_16.jpg" alt="헤어 머티리얼 사용법 인스펙터 설명" loading="lazy" class="crop"><figcaption>헤어 머티리얼 사용법.</figcaption></figure></div></div>
+  <div class="trow"><div class="txt"><h4>옷 · 무기 마스크 · 반투명</h4><ul class="sm"><li><b>옷 · 무기 마스크(_P)</b> — R · A = 변형 색 1 · 2(색 · 그라데이션), G 매끄러움, B 금속. 피부 · 변형 1 · 변형 2 · 기본 · 금속 5부위 스펙을 따로 조절하고, 그림자는 피부와 옷을 나눔. 무기는 R = 보석 마스크.</li><li><b>반투명 정렬</b> — 앞머리 · 시스루 의상은 반투명 여부에 따라 머티리얼 정렬을 나눠 투명 질감이 섞이지 않게.</li></ul></div><div class="g2" style="gap:10px"><figure><img src="img/gsr_mask_p.jpg" alt="_P 마스크맵 채널: R 변형1, G 매끄러움, B 금속, A 변형2" loading="lazy" class="crop"><figcaption>옷 _P 마스크맵 규격 — 작업자용.</figcaption></figure><figure><img src="img/gsr_clothes_mat.jpg" alt="옷 셰이더 머티리얼 설명: 반투명 있을 때 · 없을 때" loading="lazy" class="crop"><figcaption>옷 머티리얼 사용법 — 반투명 있을 때 · 없을 때.</figcaption></figure><figure><img src="img/gsr_toon_male.jpg" alt="툰 남성 캐릭터 상반신, 붉은 재킷과 흰 갑옷" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>남성 캐릭터 — 같은 셰이더 세트로 갑옷 금속 · 천 · 피부를 나눠 표현.</figcaption></figure></div></div>
+  <div class="trow"><div class="txt"><h4>외곽선</h4><ul class="sm"><li><b>외곽선</b> — 뒤집은 껍질 + 거리 페이드, 정점 색 R · G · B = 피부 · 머리 · 옷 외곽선 색, 빛 받는 쪽은 그림자 쪽보다 얇게. 하드 엣지 메시용으로 UV3에 스무스 노말을 굽는 툴.</li></ul></div><div class="g2" style="gap:10px"><figure><img src="img/gsr_sm_21.jpg" alt="외곽선용 버텍스 컬러: 빨강 피부, 초록 헤어, 파랑 옷" loading="lazy" class="crop"><figcaption>외곽선 버텍스 컬러.</figcaption></figure><figure><img src="img/gsr_shader_detail.jpg" alt="얼굴 · 갑옷 금속 · 옷 근접 렌더" loading="lazy" class="crop"><figcaption>셰이더 개선 — 외곽선 · 금속 · 시스루 근접.</figcaption></figure></div></div>
+  <div class="trow"><div class="txt"><h4>림 · 히트 — 렌더러 기능 하나로</h4><ul class="sm"><li><b>림 · 히트</b> — 부드러운 림 + 화면 깊이 3 × 3 차이 림, 히트 지점에서 퍼지는 섬광 3층. 림 값은 렌더러 기능(Global Rim Light)이 대상 셰이더 4종에 한 번에 — 색 · 세기 · 경계 · 부드러움과 리플렉션 프로브 영향까지.</li></ul></div><div class="g2" style="gap:10px"><figure><video src="img/gsr_rim_global.mp4" poster="img/gsr_rim_global_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="글로벌 림라이트 값을 바꾸며 캐릭터 전신 림이 같이 바뀌는 Unity 화면"></video><figcaption>글로벌 림라이트 — 렌더러 기능 값 하나로 캐릭터 전체 림을 같이 조절.</figcaption></figure><figure><img src="img/gsr_rim_feature.jpg" alt="Global Rim Light Feature 렌더러 기능 설정 화면" loading="lazy" class="crop"><figcaption>림라이트 렌더러 기능 설정.</figcaption></figure></div></div>
   </article>
 
   <div class="figs">
@@ -448,7 +449,7 @@ table{font-size:14.5px}
       </table></div>
     </div>
   </article>
-  <details><summary>그 전 셰이더 R&amp;D — 월드 커브 · 동적 스카이박스 · CRT · 홀로그램 · 물 · Blood Blend</summary>
+  <details open><summary>그 전 셰이더 R&amp;D — 월드 커브 · 동적 스카이박스 · CRT · 홀로그램 · 물 · Blood Blend</summary>
     <div class="g4">
       <figure><img src="img/old_255.jpg" alt="월드 커브 셰이더 러닝 게임 거리" loading="lazy" class="crop"><figcaption>World Curved — 러닝 게임 공간 곡률.</figcaption></figure>
       <figure><img src="img/old_273.jpg" alt="동적 스카이박스 밤" loading="lazy" class="crop"><figcaption>Dynamic SkyBox — 해 · 달 · 시간대 연동.</figcaption></figure>
@@ -973,10 +974,7 @@ table{font-size:14.5px}
   <h2>에이전트를 엔진 · DCC에 직접 연결하고, 팀원이 AI로 툴을 만들게 했다</h2>
   <p>툴 · 셰이더 · 문서 코드는 대부분 AI가 쓴다. 대신 구조 · 규격 · 허용 범위는 내가 정하고, 컴파일 · 실행 · 기기 측정으로 직접 확인한다. 돌려 보지 않은 것은 "확인"이라 쓰지 않는다.</p></div>
   <div class="kpi"><div><b>580 / 599</b><span>개인 프로젝트 커밋 중 AI 공동 작성</span></div><div><b>MCP 2종</b><span>Unity MCP 운영 · 언리얼 MCP 제작</span></div><div><b>필수 6가지</b><span>팀원이 AI로 만든 툴을 올리는 규칙</span></div></div>
-  <article class="case rev">
-    <div class="g2" style="gap:10px">
-      <figure class="span"><img src="img/design_font_editor.jpg" alt="포토샵 레이어 스타일처럼 UI 효과를 고르는 창" loading="lazy"><figcaption>UI 레이어 스타일 시스템 — 포토샵 레이어 스타일처럼 체크하고 고르는 창 하나로 UI 셰이더 여섯 종 · CommonFX를 편집.</figcaption></figure>
-    </div>
+  <article class="case" style="grid-template-columns:minmax(0,1fr)">
     <div class="txt">
       <span class="tag">회사 · 라이브팀 키링키우기 · 태스크바 키링키우기 병렬 · 2026 <span class="who d">직접</span></span>
       <h3>규칙을 MD로 만들고, 팀원이 Claude로 직접 툴 · UI를 만든다</h3>
